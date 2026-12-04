@@ -61,6 +61,7 @@ permalink: /:year/:month/:day/:title/
 port: 45678
 
 header_pages:
+  - _pages/criptomonedas.md
   - about.markdown
   - _pages/buscar.md
   - _pages/calendario.html
