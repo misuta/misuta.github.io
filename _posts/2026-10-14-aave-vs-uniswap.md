@@ -24,6 +24,8 @@ Aave y Uniswap son dos de los nombres que más se repiten cuando se habla de DeF
 
 <!--more-->
 
+> **Aviso de afiliado:** Este artículo contiene enlaces de afiliado a Kraken, Coinbase, Binance, Trezor y Keystone. Si abres una cuenta o compras a través de ellos, recibimos una pequeña comisión sin coste adicional para ti. Esto nos ayuda a mantener el blog. Gracias por tu apoyo. 🙏
+
 ## ¿Qué es Aave?
 
 Aave nació en 2017 como **ETHLend**, de la mano del emprendedor finlandés **Stani Kulechov**, y en 2020 adoptó el modelo de pools de liquidez que usa hoy. Es un protocolo de préstamos y depósitos que funciona íntegramente con contratos inteligentes.

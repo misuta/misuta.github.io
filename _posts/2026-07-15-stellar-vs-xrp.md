@@ -11,6 +11,8 @@ Stellar y XRP nacieron para resolver el mismo problema: pagos internacionales le
 
 <!--more-->
 
+> **Aviso de afiliado:** Este artículo contiene enlaces de afiliado a Kraken. Si abres una cuenta o compras a través de ellos, recibimos una pequeña comisión sin coste adicional para ti. Esto nos ayuda a mantener el blog. Gracias por tu apoyo. 🙏
+
 ## Un origen común, dos caminos distintos
 
 Stellar (XLM) y XRP comparten algo más que un objetivo: comparten cofundador. **Jed McCaleb** ayudó a crear el protocolo de Ripple antes de fundar Stellar en 2014, tras desacuerdos sobre la dirección del proyecto. Desde entonces, ambas redes han evolucionado por separado, aunque el problema que buscan resolver sigue siendo el mismo. Como ya vimos al hablar de [XRP](https://mizuta.eu/2026/05/08/que-es-xrp/) y de [Stellar](https://mizuta.eu/2026/07/13/que-es-stellar-xlm/) por separado, ahora toca ponerlos frente a frente.

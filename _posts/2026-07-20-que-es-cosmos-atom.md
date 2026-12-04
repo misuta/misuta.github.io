@@ -13,6 +13,8 @@ Si ya conoces [Polkadot](https://mizuta.eu/2026/05/29/que-es-polkadot/), es prob
 
 <!--more-->
 
+> **Aviso de afiliado:** Este artículo contiene enlaces de afiliado a Kraken. Si abres una cuenta o compras a través de ellos, recibimos una pequeña comisión sin coste adicional para ti. Esto nos ayuda a mantener el blog. Gracias por tu apoyo. 🙏
+
 ## ¿Qué es Cosmos?
 
 Cosmos es un ecosistema de blockchains independientes pero interconectadas, pensado para resolver uno de los grandes problemas del sector: la falta de comunicación entre redes. Lo fundaron **Jae Kwon** y **Ethan Buchman** a través de Tendermint Inc., y su red principal, el **Cosmos Hub**, se lanzó en 2019.

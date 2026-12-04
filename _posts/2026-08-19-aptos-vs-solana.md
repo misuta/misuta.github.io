@@ -24,6 +24,8 @@ Aptos y Solana compiten en el mismo terreno: blockchains de capa 1 pensadas para
 
 <!--more-->
 
+> **Aviso de afiliado:** Este artículo contiene enlaces de afiliado a Kraken, Coinbase y Binance. Si abres una cuenta o compras a través de ellos, recibimos una pequeña comisión sin coste adicional para ti. Esto nos ayuda a mantener el blog. Gracias por tu apoyo. 🙏
+
 ## ¿Qué es Aptos?
 
 Aptos nació en 2021 de la mano de **Mo Shaikh** y **Avery Ching**, dos ingenieros que trabajaron previamente en el equipo de Diem, el proyecto de moneda digital de Meta cancelado en 2022 por presión regulatoria. Ese equipo desarrolló el lenguaje **Move** y buena parte de la tecnología base que hoy usa Aptos. Su mainnet se lanzó en **octubre de 2022** con un fuerte respaldo de capital de riesgo.

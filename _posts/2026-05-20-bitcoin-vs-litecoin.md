@@ -61,6 +61,8 @@ Bitcoin y Litecoin comparten el mismo ADN: Litecoin nació directamente del cód
 
 <!--more-->
 
+> **Aviso de afiliado:** Este artículo contiene enlaces de afiliado a Kraken. Si abres una cuenta o compras a través de ellos, recibimos una pequeña comisión sin coste adicional para ti. Esto nos ayuda a mantener el blog. Gracias por tu apoyo. 🙏
+
 ## ¿Qué es Bitcoin?
 
 Bitcoin es la primera criptomoneda de la historia, creada en 2009 por una persona o grupo bajo el seudónimo Satoshi Nakamoto. Su objetivo: crear un sistema de dinero electrónico descentralizado, sin bancos ni intermediarios.

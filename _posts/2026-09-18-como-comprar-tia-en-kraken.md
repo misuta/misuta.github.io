@@ -13,7 +13,7 @@ Ya vimos [¿qué es Celestia (TIA)?](/2026/09/14/que-es-celestia/) y su enfoque 
 
 <!--more-->
 
-> **Aviso de afiliado:** Este artículo contiene enlaces de afiliado. Si abres una cuenta a través de ellos, recibimos una pequeña comisión sin coste adicional para ti. Esto nos ayuda a mantener el blog. Gracias por tu apoyo. 🙏
+> **Aviso de afiliado:** Este artículo contiene enlaces de afiliado a Kraken y Keystone. Si abres una cuenta o compras a través de ellos, recibimos una pequeña comisión sin coste adicional para ti. Esto nos ayuda a mantener el blog. Gracias por tu apoyo. 🙏
 
 ## Por qué Kraken para comprar TIA
 

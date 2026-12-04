@@ -11,6 +11,8 @@ Bitcoin y Cardano son dos de las criptomonedas más conocidas del mercado, pero 
 
 <!--more-->
 
+> **Aviso de afiliado:** Este artículo contiene enlaces de afiliado a Kraken. Si abres una cuenta o compras a través de ellos, recibimos una pequeña comisión sin coste adicional para ti. Esto nos ayuda a mantener el blog. Gracias por tu apoyo. 🙏
+
 ## ¿Qué es Bitcoin?
 
 Bitcoin (BTC) fue la primera criptomoneda del mundo, creada en 2009 por el misterioso Satoshi Nakamoto. Su propósito es claro y sencillo: ser **dinero digital descentralizado**, una reserva de valor fuera del control de gobiernos y bancos centrales.
@@ -106,3 +108,7 @@ Si quieres dar el siguiente paso y adquirir alguna de estas criptomonedas, puede
 ---
 
 *¿Tienes dudas sobre Bitcoin o Cardano? Déjanos saber en redes sociales. Y si aún no has leído nuestra guía sobre [qué es Cardano](/2026/05/22/que-es-cardano/), es el punto de partida ideal antes de invertir.*
+
+---
+
+*Aviso de afiliado: este artículo contiene enlaces de afiliado a Kraken. Si usas estos enlaces, recibimos una pequeña comisión sin coste adicional para ti. Solo recomendamos servicios que consideramos de calidad.*

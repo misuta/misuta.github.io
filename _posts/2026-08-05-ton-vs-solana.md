@@ -24,6 +24,8 @@ TON y Solana comparten una obsesión: la velocidad. Pero llegan a ella desde án
 
 <!--more-->
 
+> **Aviso de afiliado:** Este artículo contiene enlaces de afiliado a Kraken, Coinbase y Binance. Si abres una cuenta o compras a través de ellos, recibimos una pequeña comisión sin coste adicional para ti. Esto nos ayuda a mantener el blog. Gracias por tu apoyo. 🙏
+
 ## ¿Qué es TON?
 
 TON (The Open Network) nació en 2018 como un proyecto del propio equipo de Telegram, liderado por los hermanos Nikolai y Pavel Durov. Presiones regulatorias en Estados Unidos obligaron a Telegram a abandonar el proyecto en 2020, pero la comunidad de desarrolladores tomó el código abierto y continuó construyendo la red de forma independiente. Con el tiempo, Telegram volvió a integrar TON de forma oficial en su ecosistema de wallets y mini-apps.

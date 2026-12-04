@@ -22,7 +22,7 @@ Si ya sabes [qué es Tether (USDT)](/2026/06/29/que-es-tether-usdt/) y quieres e
 
 <!--more-->
 
-> **Aviso de afiliado:** Este artículo contiene enlaces de afiliado. Si abres una cuenta a través de ellos, recibimos una pequeña comisión sin coste adicional para ti. Esto nos ayuda a mantener el blog. Gracias por tu apoyo. 🙏
+> **Aviso de afiliado:** Este artículo contiene enlaces de afiliado a Kraken, Trezor y Keystone. Si abres una cuenta o compras a través de ellos, recibimos una pequeña comisión sin coste adicional para ti. Esto nos ayuda a mantener el blog. Gracias por tu apoyo. 🙏
 
 > ⚠️ **Si vives en España, el resto del EEE o Canadá, esta guía no te sirve:** Kraken no permite comprar USDT en esas regiones. La alternativa es USDC: sigue nuestra guía para [comprar USDC en Kraken](/2026/07/17/como-comprar-usdc-en-kraken/).
 

@@ -13,6 +13,8 @@ Ethereum y Polygon aparecen juntos constantemente en el mundo cripto, pero no so
 
 <!--more-->
 
+> **Aviso de afiliado:** Este artículo contiene enlaces de afiliado a Kraken, Coinbase y Binance. Si abres una cuenta o compras a través de ellos, recibimos una pequeña comisión sin coste adicional para ti. Esto nos ayuda a mantener el blog. Gracias por tu apoyo. 🙏
+
 ## ¿Qué es Ethereum?
 
 Ethereum (ETH) es la blockchain de contratos inteligentes más importante del mundo, lanzada en 2015 por Vitalik Buterin y un equipo de cofundadores. Es la capa base sobre la que se construye la mayor parte del ecosistema DeFi, NFT y Web3.

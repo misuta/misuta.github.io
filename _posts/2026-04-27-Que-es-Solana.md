@@ -31,6 +31,8 @@ En esta guía te lo explicamos todo, desde cero y sin tecnicismos innecesarios.
 
 <!--more-->
 
+> **Aviso de afiliado:** Este artículo contiene enlaces de afiliado a Kraken, Coinbase, Binance, Trezor y Keystone. Si abres una cuenta o compras a través de ellos, recibimos una pequeña comisión sin coste adicional para ti. Esto nos ayuda a mantener el blog. Gracias por tu apoyo. 🙏
+
 ---
 
 ## ¿Qué es Solana?

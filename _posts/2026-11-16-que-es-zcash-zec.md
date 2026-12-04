@@ -13,7 +13,7 @@ En Bitcoin todo es público: cualquiera puede ver cuánto hay en una dirección,
 
 <!--more-->
 
-> **Aviso de afiliado:** Este artículo contiene enlaces de afiliado a Keystone y Trezor. Si compras a través de ellos, recibimos una pequeña comisión sin coste adicional para ti. Esto nos ayuda a mantener el blog. Gracias por tu apoyo. 🙏
+> **Aviso de afiliado:** Este artículo contiene enlaces de afiliado a Trezor y Keystone. Si compras a través de ellos, recibimos una pequeña comisión sin coste adicional para ti. Esto nos ayuda a mantener el blog. Gracias por tu apoyo. 🙏
 
 ## El origen de Zcash
 

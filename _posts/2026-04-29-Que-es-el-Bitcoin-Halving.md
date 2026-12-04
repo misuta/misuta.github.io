@@ -16,6 +16,8 @@ En este artículo te lo explico desde cero, sin tecnicismos innecesarios.
 
 <!--more-->
 
+> **Aviso de afiliado:** Este artículo contiene enlaces de afiliado a Kraken. Si abres una cuenta o compras a través de ellos, recibimos una pequeña comisión sin coste adicional para ti. Esto nos ayuda a mantener el blog. Gracias por tu apoyo. 🙏
+
 ## La analogía del oro: por qué Bitcoin tiene límite
 
 Imagina que existe una mina de oro con una reserva finita conocida: exactamente 21 millones de pepitas. Cada vez que un minero extrae pepitas, la mina entrega una recompensa fija. Pero aquí viene la parte interesante: cada cierto número de años, esa recompensa se **reduce a la mitad**.

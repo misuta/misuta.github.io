@@ -22,6 +22,8 @@ Después de hablar de [Tether (USDT)](/2026/06/29/que-es-tether-usdt/), toca con
 
 <!--more-->
 
+> **Aviso de afiliado:** Este artículo contiene enlaces de afiliado a Kraken. Si abres una cuenta o compras a través de ellos, recibimos una pequeña comisión sin coste adicional para ti. Esto nos ayuda a mantener el blog. Gracias por tu apoyo. 🙏
+
 ## ¿Qué es USDC?
 
 USDC es una **stablecoin**: una criptomoneda cuyo valor está diseñado para mantenerse en 1 dólar estadounidense. La lanzó en 2018 **Circle**, una empresa financiera estadounidense, junto con Coinbase a través del consorcio Centre. En 2023 Centre se disolvió y desde entonces Circle es la única responsable de USDC. En 2025 Circle salió a bolsa en Nueva York.

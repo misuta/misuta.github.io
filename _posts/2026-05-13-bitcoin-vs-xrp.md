@@ -63,6 +63,8 @@ Bitcoin y XRP aparecen juntos en casi todos los rankings de criptomonedas, pero 
 
 <!--more-->
 
+> **Aviso de afiliado:** Este artículo contiene enlaces de afiliado a Kraken. Si abres una cuenta o compras a través de ellos, recibimos una pequeña comisión sin coste adicional para ti. Esto nos ayuda a mantener el blog. Gracias por tu apoyo. 🙏
+
 ## ¿Qué es Bitcoin?
 
 Bitcoin es la primera criptomoneda de la historia, creada en 2009 por una persona o grupo bajo el seudónimo Satoshi Nakamoto. Su objetivo es simple: ser un sistema de pago digital descentralizado, sin bancos ni gobiernos de por medio.
@@ -169,3 +171,7 @@ Depende de tu perfil. Bitcoin es la referencia del mercado, con mayor adopción 
 ## Conclusión
 
 Bitcoin y XRP no compiten directamente: sirven para cosas distintas. Bitcoin es la referencia del dinero digital descentralizado; XRP es una herramienta pensada para modernizar las transferencias entre instituciones financieras. Conocer las diferencias te ayuda a decidir con criterio, no por moda.
+
+---
+
+*Aviso de afiliado: este artículo contiene enlaces de afiliado a Kraken. Si usas estos enlaces, recibimos una pequeña comisión sin coste adicional para ti. Solo recomendamos servicios que consideramos de calidad.*

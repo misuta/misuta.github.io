@@ -12,6 +12,8 @@ Si has usado Ethereum y te has encontrado con comisiones altas o transacciones l
 
 <!--more-->
 
+> **Aviso de afiliado:** Este artículo contiene enlaces de afiliado a Kraken. Si abres una cuenta o compras a través de ellos, recibimos una pequeña comisión sin coste adicional para ti. Esto nos ayuda a mantener el blog. Gracias por tu apoyo. 🙏
+
 ## ¿Qué es Polygon?
 
 Polygon es un protocolo de capa 2 (*layer 2*) que se construye sobre Ethereum para mejorar su velocidad y reducir sus comisiones de transacción, sin sacrificar la seguridad de la red principal. En lugar de competir con Ethereum, Polygon funciona como una extensión: procesa transacciones fuera de la cadena principal y luego las asienta periódicamente en Ethereum.

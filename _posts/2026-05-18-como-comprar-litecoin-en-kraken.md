@@ -17,6 +17,8 @@ En esta guía te explico cómo comprar Litecoin en Kraken, uno de los exchanges 
 
 <!--more-->
 
+> **Aviso de afiliado:** Este artículo contiene enlaces de afiliado a Kraken, Trezor y Keystone. Si abres una cuenta o compras a través de ellos, recibimos una pequeña comisión sin coste adicional para ti. Esto nos ayuda a mantener el blog. Gracias por tu apoyo. 🙏
+
 ---
 
 ## ¿Por qué comprar Litecoin en Kraken?
@@ -127,3 +129,7 @@ Kraken es una de las plataformas más sólidas y fiables para comprar Litecoin, 
 
 
 > **Aviso legal:** Este artículo tiene carácter exclusivamente informativo y educativo. No constituye asesoramiento financiero, de inversión ni legal. Invertir en criptomonedas conlleva riesgos significativos, incluida la posible pérdida total del capital invertido. Consulta a un asesor financiero cualificado antes de tomar cualquier decisión de inversión. El autor no se hace responsable de las decisiones tomadas basándose en este contenido.
+
+---
+
+*Aviso de afiliado: este artículo contiene enlaces de afiliado a Kraken, Trezor y Keystone. Si usas estos enlaces, recibimos una pequeña comisión sin coste adicional para ti. Solo recomendamos servicios que consideramos de calidad.*

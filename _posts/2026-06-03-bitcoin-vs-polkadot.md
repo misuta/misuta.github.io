@@ -15,6 +15,8 @@ Bitcoin y Polkadot son dos de las criptomonedas más reconocidas del mercado, pe
 
 <!--more-->
 
+> **Aviso de afiliado:** Este artículo contiene enlaces de afiliado a Kraken, Coinbase y Binance. Si abres una cuenta o compras a través de ellos, recibimos una pequeña comisión sin coste adicional para ti. Esto nos ayuda a mantener el blog. Gracias por tu apoyo. 🙏
+
 ## ¿Qué es Bitcoin?
 
 Bitcoin (BTC) es la primera criptomoneda de la historia, creada en 2009 por el seudónimo Satoshi Nakamoto. Su propuesta es simple y poderosa: dinero digital descentralizado, sin bancos ni intermediarios. Con un suministro fijo de **21 millones de BTC**, su diseño deflacionario lo ha posicionado como el "oro digital" del siglo XXI.

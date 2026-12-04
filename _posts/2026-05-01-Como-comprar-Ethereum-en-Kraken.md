@@ -1,164 +1,152 @@
 ---
 layout: post
-title: "Cómo comprar Ethereum en Kraken: guía paso a paso"
+title: "Cómo comprar ETH en Kraken (2026): desde España y México"
 date: 2026-05-01 09:00:00 +0200
+last_modified_at: 2026-12-04
 categories: [guia]
-description: "Aprende cómo comprar Ethereum (ETH) en Kraken de forma segura y sencilla. Guía completa en español con pasos detallados, métodos de pago y consejos de self custody."
+tags: [ethereum, eth, kraken, guia, comprar-cripto, espana, mexico]
+description: "Compra Ethereum en Kraken en 5 pasos: SEPA desde España, SPEI desde México, compra rápida o Kraken Pro, qué red elegir al retirar y errores que evitar."
 image: /assets/images/ethereum-kraken-guide.webp
+author: Yukio Mizuta
+faq:
+  - question: "¿Cómo deposito dinero en Kraken desde España o desde México?"
+    answer: "Desde España y el resto de Europa, con transferencia SEPA en euros, que no tiene comisión de depósito aunque puede tardar 1-2 días hábiles; la tarjeta es instantánea pero tiene comisión. Desde México, con transferencia SPEI en pesos desde una cuenta a tu nombre: Kraken convierte los pesos a dólares automáticamente y el depósito mínimo es de 150 MXN."
+  - question: "¿Por qué red retiro mi ETH desde Kraken?"
+    answer: "Por la red que admita tu wallet o la aplicación a la que lo envías. Ethereum (la red principal) es la opción universal; las capas 2 como Arbitrum u Optimism tienen comisiones mucho más bajas, pero solo si el destino también usa esa red. Tu dirección 0x es la misma en todas, así que el error no se nota hasta que buscas el saldo."
+  - question: "¿Es mejor la compra rápida o Kraken Pro?"
+    answer: "La compra rápida es la forma más sencilla, pero su precio incluye un margen. Kraken Pro usa la misma cuenta y el mismo saldo, y te permite comprar con órdenes de mercado o límite pagando comisiones de trading más bajas. Si vas a comprar a menudo o cantidades grandes, compensa aprender a usar Kraken Pro."
+  - question: "¿Tengo que pagar impuestos por comprar Ethereum?"
+    answer: "Comprar no genera impuestos por sí solo. En España tributas cuando vendes o cambias ETH por otra cripto con ganancia (en la base del ahorro del IRPF), y si tienes más de 50.000 € en cripto en exchanges extranjeros puede que debas presentar el Modelo 721. En México las ganancias también pueden tributar. En ambos casos, consulta con un asesor fiscal."
+  - question: "¿Puedo guardar ETH en Trezor o Keystone?"
+    answer: "Sí. Los dos admiten Ethereum: Trezor desde Trezor Suite y Keystone conectado a wallets como MetaMask o Rabby. Para guardar ETH a largo plazo, una wallet de hardware es la opción más segura."
 ---
 
-Ethereum es la segunda criptomoneda más grande del mundo y la base de gran parte de las finanzas descentralizadas (DeFi), los contratos inteligentes y las aplicaciones Web3. Si ya entendiste qué es Bitcoin, Ethereum es el siguiente paso natural para explorar el ecosistema cripto.
-
-En esta guía te explicamos cómo comprar ETH en **Kraken**, uno de los exchanges más seguros y con mayor trayectoria del mercado. Y lo más importante: también te enseñamos cómo **retirar tu ETH a una wallet propia**, porque "not your keys, not your coins" aplica igual para Ethereum que para Bitcoin.
+Ethereum es la segunda criptomoneda más grande y la base de la mayor parte de las finanzas descentralizadas (DeFi). Si ya sabes [qué es Ethereum]({% post_url 2026-05-04-Que-es-Ethereum %}) y [en qué se diferencia de Bitcoin]({% post_url 2026-05-06-Bitcoin-vs-Ethereum %}), toca la parte práctica. En esta guía te explicamos cómo comprar ETH en Kraken **paso a paso desde España y desde México**, qué opción de compra te sale más barata y cómo retirarlo a tu wallet sin equivocarte de red, que es el error más caro y más común.
 
 <!--more-->
 
-## ¿Por qué Kraken para comprar Ethereum?
+> **Aviso de afiliado:** Este artículo contiene enlaces de afiliado a Kraken, Trezor y Keystone. Si abres una cuenta o compras a través de ellos, recibimos una pequeña comisión sin coste adicional para ti. Esto nos ayuda a mantener el blog. Gracias por tu apoyo. 🙏
 
-Kraken lleva operando desde 2011 y es uno de los exchanges con mejor historial de seguridad en la industria. Para alguien que está empezando, ofrece varias ventajas claras:
+## Por qué Kraken para comprar Ethereum
 
-- **Verificación KYC sencilla**: el proceso de identidad es rápido y cumple con la regulación europea.
-- **Métodos de pago variados**: transferencia bancaria SEPA, tarjeta de débito/crédito y más.
-- **Soporte 24/7**: disponible en español.
-- **Disponible en Europa y Latinoamérica**: con soporte para euros (EUR) y otras monedas locales.
+Kraken opera desde 2011, es uno de los exchanges con mejor historial de seguridad y tiene presencia regulatoria en Europa, Latinoamérica, EE. UU. y Canadá. Para comprar ETH tiene tres ventajas claras:
 
-Si todavía no tienes cuenta, puedes [registrarte en Kraken aquí](https://invite.kraken.com/JDNW/nmlddl67){:target="_blank" rel="noopener noreferrer"} — es gratuito y el proceso toma pocos minutos.
+- **Pares directos** contra euro y dólar, con mucha liquidez.
+- **Depósitos en moneda local**: SEPA en euros desde España y Europa, SPEI en pesos desde México.
+- **Varias redes para retirar ETH**: la red principal de Ethereum y capas 2 más baratas como Arbitrum u Optimism.
 
----
+## Paso 1: Crea tu cuenta
 
-## Paso 1: Crea tu cuenta en Kraken
+Entra en Kraken a través de este enlace:
 
-Entra a [kraken.com](https://invite.kraken.com/JDNW/nmlddl67){:target="_blank" rel="noopener noreferrer"} y haz clic en **"Crear cuenta"**. Necesitarás:
+👉 [**Registrarse en Kraken**](https://invite.kraken.com/JDNW/nmlddl67)
 
-- Un correo electrónico válido
-- Una contraseña segura
-- Tu país de residencia
+Regístrate con tu email y una contraseña robusta, mejor generada con un gestor de contraseñas. Activa la autenticación de dos factores (2FA) antes de depositar nada: es la primera defensa de tu cuenta.
 
-Una vez registrado, activa la **autenticación de dos factores (2FA)** desde los ajustes de seguridad. Esto es fundamental — no lo dejes para después.
+## Paso 2: Verifica tu identidad
 
----
+Kraken pide verificación de identidad (KYC) para depositar y comprar. Lo que te pedirán depende de dónde vivas:
 
-## Paso 2: Verifica tu identidad (KYC)
+- **España y resto de Europa:** DNI o pasaporte y una foto. Suele resolverse en minutos.
+- **México:** INE o pasaporte, y tu **CURP o RFC**, que también necesitarás para depositar pesos.
+- **Resto de Latinoamérica:** documento de identidad y, en algunos países, un comprobante de domicilio.
+- **EE. UU. y Canadá:** además de la documentación estándar, en EE. UU. piden el SSN o ITIN; en Canadá, según la provincia, puede que debas indicar tu categoría de inversor.
 
-Para comprar Ethereum con euros, tarjeta o moneda local necesitas completar el proceso de verificación de identidad. Kraken tiene dos niveles:
+## Paso 3: Deposita fondos
 
-- **Nivel Intermedio**: válido para la mayoría de los usuarios. Requiere nombre, dirección y documento de identidad (DNI, pasaporte o permiso de conducir). Permite compras con tarjeta y transferencia bancaria.
-- **Nivel Pro**: para volúmenes más altos. Requiere un justificante de domicilio adicional.
+### Desde España y el resto de Europa
 
-Para la mayoría de los lectores de este blog, el **nivel Intermedio** es más que suficiente.
+- **Transferencia SEPA:** sin comisión de depósito. Tarda normalmente 1-2 días hábiles. Es la mejor opción si no tienes prisa.
+- **Tarjeta:** instantánea, pero con comisión. Útil para una primera compra pequeña.
 
-El proceso de verificación suele tardar entre unos minutos y 24 horas, aunque en muchos casos es prácticamente instantáneo.
+### Desde México
 
----
+- **Transferencia SPEI en pesos:** desde la app de tu banco, con una cuenta **a tu nombre** (la CLABE tiene que estar registrada con tu CURP o RFC). El depósito mínimo es de **150 MXN** y suele llegar en unos minutos.
+- **Ojo:** Kraken **convierte automáticamente tus pesos a dólares (USD)** al recibirlos, así que comprarás ETH con el par ETH/USD. Kraken te muestra el tipo de cambio antes de confirmar.
+- Kraken te da unos datos de depósito con un plazo corto para completar la transferencia: hazla en cuanto los generes.
 
-## Paso 3: Añade un método de pago
+### Desde otros países
 
-Una vez verificada tu cuenta, ve a la sección **"Financiar"** o **"Añadir fondos"** y elige tu método preferido:
+En el resto de Latinoamérica los métodos cambian según el país. Si no hay depósito local, una alternativa habitual es depositar **USDC** desde otra plataforma y cambiarlo por ETH dentro de Kraken. Te explicamos qué es USDC en [esta guía]({% post_url 2026-07-01-que-es-usd-coin-usdc %}).
 
-- **Transferencia SEPA (recomendado para Europa)**: sin comisiones de depósito, ideal para cantidades más grandes. Los fondos llegan en 1-2 días hábiles.
-- **Tarjeta de débito/crédito**: más inmediato, pero con una comisión de alrededor del 1,5%. Aceptan Visa y Mastercard con 3D Secure.
+## Paso 4: Compra ETH (y elige cómo pagar menos)
 
-Si estás en Latinoamérica, consulta los métodos disponibles para tu país en la configuración de tu cuenta, ya que varían según la región.
+Kraken te da dos formas de comprar con la misma cuenta y el mismo saldo:
 
----
+| | Compra rápida (app de Kraken) | Kraken Pro |
+| --- | --- | --- |
+| **Facilidad** | Muy sencilla: eliges importe y confirmas | Requiere entender las órdenes |
+| **Coste** | El precio incluye un margen | Comisiones de trading más bajas |
+| **Ideal para** | Primera compra o importes pequeños | Compras frecuentes o importes grandes |
 
-## Paso 4: Compra Ethereum (ETH)
+**Con la compra rápida:** busca «Ethereum», introduce el importe en EUR o USD, revisa cuánto ETH recibirás y confirma.
 
-Con fondos en tu cuenta, el proceso es muy directo:
+**Con Kraken Pro:** busca el par **ETH/EUR** o **ETH/USD** y elige el tipo de orden:
 
-1. En el menú principal, haz clic en **"Comprar cripto"** (o "Buy crypto").
-2. En el buscador, escribe **"Ethereum"** o **"ETH"**.
-3. Introduce la cantidad en euros (o tu moneda local) que deseas gastar.
-4. Kraken te mostrará cuánto ETH recibirás y las comisiones aplicables antes de confirmar.
-5. Revisa los detalles y pulsa **"Confirmar compra"**.
+- **Orden de mercado:** compras al precio actual, al instante.
+- **Orden límite:** fijas tú el precio y la orden se ejecuta solo si el mercado llega a él. Suele tener la comisión más baja, a cambio de esperar.
 
-En cuestión de segundos, tu ETH aparecerá en tu saldo de Kraken.
+> 💡 **Compras periódicas:** si prefieres comprar poco a poco, Kraken permite programar compras recurrentes (diarias, semanales o mensuales). Es una forma sencilla de hacer DCA sin estar pendiente del precio.
 
-> **Consejo:** Si piensas comprar de forma recurrente, Kraken permite configurar **compras automáticas programadas** (diarias, semanales o mensuales) para hacer dollar-cost averaging (DCA) sin tener que estar pendiente del precio.
+## Paso 5: Retira tu ETH a tu propia wallet
 
----
+Si vas a mantener ETH a largo plazo, lo más seguro es tenerlo en una wallet cuyas claves controles tú. Aquí es donde más errores se cometen, así que vamos por partes.
 
-## Paso 5: Retira tu ETH a tu propia wallet (self custody)
+### Qué red elegir al retirar
 
-Este es el paso más importante de toda la guía, y el que muchos principiantes se saltan.
+Al retirar ETH, Kraken te pide elegir la **red**. Tu dirección (la que empieza por **0x**) es **la misma en todas**, y por eso el error es fácil: el envío llega, pero a una red donde tu wallet o tu exchange no lo están buscando.
 
-Dejar tu Ethereum en el exchange significa que **Kraken custodia tus claves privadas**, no tú. Si el exchange tiene problemas — hackeo, quiebra, bloqueo de cuenta — tu ETH podría estar en riesgo. La historia de la industria tiene suficientes ejemplos (Mt. Gox, FTX) para tomarlo en serio.
+| Red | Comisión | Cuándo usarla |
+| --- | --- | --- |
+| **Ethereum (red principal)** | La más alta | Opción universal: wallets de hardware, la mayoría de exchanges y DeFi en Ethereum |
+| **Arbitrum, Optimism y otras capas 2** | Mucho más baja | Solo si vas a usar ETH en esa red concreta y tu wallet o destino la admite |
 
-La solución es retirar tu ETH a una **wallet de autocustodia** donde solo tú controlas las claves.
+**La regla:** si tienes dudas, usa la red **Ethereum**. Antes de enviar a otro exchange, comprueba en ese exchange qué redes acepta para depositar ETH. Kraken te muestra la comisión de cada red antes de confirmar. Si quieres entender qué son las capas 2, lo explicamos en [Arbitrum vs Polygon]({% post_url 2026-08-26-arbitrum-vs-polygon %}).
 
-### Opción 1: Rabby Wallet (hot wallet para uso diario)
+### Cómo hacer el retiro
 
-[Rabby](https://rabby.io){:target="_blank" rel="noopener noreferrer"} es una wallet de software desarrollada por el equipo de DeBank. Es la alternativa más recomendada a MetaMask para usuarios de Ethereum y redes EVM, con varias ventajas clave:
+1. En tu wallet, pulsa «Recibir» en tu cuenta de Ethereum y **copia** la dirección. Nunca la escribas a mano.
+2. En Kraken, ve a **Retirar**, elige **ETH** y la **red**.
+3. Pega la dirección y comprueba que coincide **entera**, no solo el principio y el final: hay estafas que generan direcciones parecidas.
+4. **Haz un envío de prueba** con una cantidad pequeña, confirma que llega y después envía el resto.
 
-- **Simulación de transacciones**: antes de firmar cualquier operación, Rabby te muestra exactamente qué va a ocurrir — qué tokens saldrán y cuáles entrarán. Esto reduce enormemente el riesgo de firmar algo malicioso por accidente.
-- **Detección de riesgos**: analiza contratos inteligentes y te avisa si hay permisos sospechosos o aprobaciones excesivas.
-- **Multi-chain automático**: cambia de red (Ethereum, Arbitrum, Base, Polygon…) automáticamente según la aplicación que estés usando, sin tener que configurarlo manualmente.
-- **Open source**: el código es público y auditable.
+### Qué wallet usar
 
-Disponible como extensión de navegador (Chrome, Brave) y aplicación móvil. Puedes descargarla directamente desde [rabby.io](https://rabby.io){:target="_blank" rel="noopener noreferrer"} — verifica siempre que el dominio sea exactamente ese para evitar phishing.
+- **Para el día a día y DeFi:** [Rabby](https://rabby.io), una wallet de navegador y móvil de código abierto que simula cada transacción antes de firmarla y te avisa si algo es sospechoso.
+- **Para guardar a largo plazo:** una wallet de hardware.
+  - **[Trezor](https://affil.trezor.io/SH13Y):** admite Ethereum desde Trezor Suite. El Trezor Safe 3 es una buena opción para empezar.
+  - **[Keystone](https://keyst.one/?rfsn=6408359.378bf2&utm_source=refersion&utm_medium=affiliate&utm_campaign=6408359.378bf2):** wallet air-gapped por defecto (firma vía código QR); su modelo 3 Pro también habilita firmar por USB si lo prefieres, aunque el modo air-gapped es el más seguro. Funciona conectada a MetaMask o Rabby.
+  - Puedes combinar las dos cosas: usar Rabby como interfaz y firmar con Trezor o Keystone.
 
-**Rabby es ideal para**: usuarios que interactúan con DeFi, intercambian tokens o usan aplicaciones descentralizadas con regularidad.
+Te explicamos las diferencias entre wallets de hardware en nuestra guía de [mejores wallets]({% post_url 2026-04-13-Mejores-Wallets-de-Bitcoin-en-2026-Guia-para-Principiantes %}).
 
-### Opción 2: Trezor (cold wallet para almacenamiento seguro)
+## Errores comunes al comprar ETH (y cómo evitarlos)
 
-Si tu objetivo es guardar Ethereum a largo plazo y no tocarlo durante meses o años, una **hardware wallet** es la opción más segura.
+- **Retirar por la red equivocada.** Es el error más caro. Si dudas, red Ethereum.
+- **Depositar desde una cuenta que no es tuya.** En México, Kraken solo acepta SPEI desde una CLABE asociada a tu CURP o RFC; en Europa, la cuenta debe estar a tu nombre.
+- **Comprar siempre con la compra rápida.** Para importes grandes, Kraken Pro te ahorra dinero.
+- **Copiar la dirección del historial.** Copia siempre la dirección desde la pantalla de «Recibir» de tu wallet, no de transacciones anteriores.
+- **Dejarlo todo en el exchange.** Kraken es de los más sólidos, pero si no tienes tus claves, no controlas tus fondos.
 
-[Trezor](https://affil.trezor.io/aff_c?offer_id=133&aff_id=10383){:target="_blank" rel="noopener noreferrer"} es uno de los fabricantes de hardware wallets con mayor trayectoria y reputación en la industria. Sus claves privadas nunca salen del dispositivo físico, lo que las hace inmunes a virus, malware o ataques remotos.
+## ¿Y los impuestos?
 
-- **Trezor Safe 3** (recomendado para empezar) o **Trezor Safe 7** para quienes buscan una experiencia más premium: ambos son compatibles con Ethereum y miles de tokens EVM.
-- Se puede usar junto con Rabby: el hardware wallet firma las transacciones mientras Rabby gestiona la interfaz y la conexión a las dApps — una combinación especialmente sólida.
-- **Código 100% open source**, tanto el hardware como el firmware.
+Comprar ETH no genera impuestos por sí solo. Lo que tributa es la **ganancia** cuando vendes, o cuando cambias ETH por otra criptomoneda.
 
-> Una aclaración importante: deliberadamente **no recomendamos Ledger** en este blog. En 2023, Ledger anunció la función "Recover", que demostró que su firmware es técnicamente capaz de extraer la seed phrase del dispositivo y enviarla a servidores externos. Esto contradice el principio fundamental de una hardware wallet. Trezor no tiene esta capacidad, y su diseño garantiza que la seed phrase nunca abandona el dispositivo.
+- **España:** las ganancias se declaran en la base del ahorro del IRPF, y cambiar una cripto por otra también cuenta como venta. Si tienes más de 50.000 € en criptomonedas en exchanges extranjeros, puede que debas presentar el **Modelo 721**.
+- **México:** las ganancias por la venta de criptomonedas también pueden tributar ante el SAT.
 
-### Cómo retirar ETH de Kraken a tu wallet
-
-1. Copia la **dirección de recepción** de tu wallet (en Rabby o Trezor, busca "Recibir ETH" y copia la dirección).
-2. En Kraken, ve a **"Retirar"** → selecciona **Ethereum (ETH)**.
-3. Pega tu dirección de wallet, introduce la cantidad y confirma.
-4. Verifica que la dirección copiada sea correcta (compara los primeros y últimos caracteres). **Nunca introduces una dirección de memoria — siempre copia y verifica.**
-5. Confirma el retiro y espera unos minutos a que la transacción se confirme en la blockchain.
-
-> **Importante sobre redes**: Ethereum funciona en varias redes (Ethereum mainnet, Arbitrum, Base…). Al retirar desde Kraken, asegúrate de seleccionar la **red correcta** que coincida con la red de tu wallet. Si tienes dudas, usa siempre **Ethereum Mainnet** — es la más compatible y la menos propensa a errores.
-
----
-
-## Resumen: el proceso completo
-
-| Paso | Acción |
-|------|--------|
-| 1 | Crear cuenta en Kraken |
-| 2 | Verificar identidad (nivel Intermedio) |
-| 3 | Añadir fondos (SEPA o tarjeta) |
-| 4 | Comprar ETH |
-| 5 | Retirar ETH a tu wallet propia |
-
----
-
-## Preguntas frecuentes
-
-**¿Cuánto ETH puedo comprar mínimo?**
-Kraken permite compras desde aproximadamente 10 € o su equivalente en moneda local.
-
-**¿Cuánto tarda en llegar el ETH a mi wallet?**
-Una vez confirmado el retiro en Kraken, la transacción en la red Ethereum tarda habitualmente entre 1 y 5 minutos en confirmarse.
-
-**¿Tengo que retirar todo o puedo dejar algo en Kraken?**
-Depende de tu estrategia. Si vas a operar o hacer DCA activo, puede ser práctico mantener algo en el exchange. Pero si piensas guardar ETH a largo plazo, lo recomendable es tenerlo en tu propia wallet.
-
-**¿Es seguro Kraken?**
-Kraken tiene un historial de seguridad sólido desde 2011. Sin embargo, ningún exchange es 100% seguro — por eso existe el self custody.
-
----
+Las normas cambian y dependen de tu situación, así que consulta con un asesor fiscal o contador. Guarda el historial de operaciones de Kraken: lo necesitarás.
 
 ## Conclusión
 
-Comprar Ethereum en Kraken es un proceso sencillo y accesible, incluso para quienes están empezando. El exchange ofrece una interfaz clara, buena variedad de métodos de pago y es de confianza en el mercado europeo e hispanohablante.
+Comprar Ethereum en Kraken es sencillo desde España, México o el resto de Latinoamérica. Deposita por SEPA o SPEI, compra con la compra rápida o, si quieres pagar menos, con Kraken Pro, y retira tu ETH por la red correcta a una wallet propia. Si tienes dudas con la red, elige Ethereum y haz siempre un envío de prueba.
 
-Pero recuerda siempre el último paso: **mueve tu ETH a una wallet propia**. Rabby para el uso cotidiano y DeFi, Trezor para el almacenamiento a largo plazo. Ahí es donde el control real sobre tu dinero empieza.
+¿Quieres seguir explorando? Tienes todas nuestras guías en el [índice de criptomonedas](/criptomonedas/).
+
+¿Listo para empezar? Puedes abrir tu cuenta en [Kraken usando este enlace](https://invite.kraken.com/JDNW/nmlddl67).
 
 ---
 
-*⚠️ Descargo de responsabilidad: Este artículo es solo educativo e informativo. No constituye asesoramiento financiero ni de inversión. Invertir en criptomonedas conlleva riesgos significativos, incluyendo la posible pérdida total del capital invertido. Realiza siempre tu propia investigación antes de tomar cualquier decisión.*
+*Aviso de afiliado: este artículo contiene enlaces de afiliado a Kraken, Trezor y Keystone. Si usas estos enlaces, recibimos una pequeña comisión sin coste adicional para ti. Solo recomendamos servicios que consideramos de calidad.*
 
-*Este artículo contiene enlaces de afiliado. Si creas una cuenta en Kraken a través de nuestros enlaces, podemos recibir una comisión sin coste adicional para ti. Esto nos ayuda a mantener el blog activo y gratuito.*
+*Este contenido es meramente informativo y no constituye asesoramiento financiero ni fiscal. Invertir en criptomonedas conlleva riesgos.*

@@ -24,6 +24,8 @@ Celestia y Cosmos comparten más de lo que parece a primera vista —Celestia es
 
 <!--more-->
 
+> **Aviso de afiliado:** Este artículo contiene enlaces de afiliado a Kraken, Coinbase y Binance. Si abres una cuenta o compras a través de ellos, recibimos una pequeña comisión sin coste adicional para ti. Esto nos ayuda a mantener el blog. Gracias por tu apoyo. 🙏
+
 ## ¿Qué es Celestia?
 
 Celestia nació en 2019 como el proyecto de investigación **LazyLedger**, de **Mustafa Al-Bassam**, **John Adler** e **Ismail Khoffi**, y se rebautizó como Celestia en 2021. Su mainnet llegó en **octubre de 2023**.

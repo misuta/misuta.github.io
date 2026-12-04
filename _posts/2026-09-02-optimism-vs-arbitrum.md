@@ -26,6 +26,8 @@ Optimism y Arbitrum fueron los dos primeros rollups optimistas en llegar a Ether
 
 <!--more-->
 
+> **Aviso de afiliado:** Este artículo contiene enlaces de afiliado a Kraken, Coinbase y Binance. Si abres una cuenta o compras a través de ellos, recibimos una pequeña comisión sin coste adicional para ti. Esto nos ayuda a mantener el blog. Gracias por tu apoyo. 🙏
+
 ## ¿Qué es Optimism?
 
 Optimism nació en 2019 como **Plasma Group** y se reorganizó en enero de 2020 como **Optimism PBC** (hoy **OP Labs PBC**), de la mano de **Jinglan Wang**, **Ben Jones**, **Karl Floersch** y **Kevin Ho**. Su red pública abrió el 16 de diciembre de 2021, y la actualización **Bedrock** (junio de 2023) redujo significativamente sus comisiones.

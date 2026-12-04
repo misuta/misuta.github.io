@@ -14,6 +14,8 @@ Si buscas una blockchain rápida, barata y compatible con Ethereum, **Avalanche*
 
 <!--more-->
 
+> **Aviso de afiliado:** Este artículo contiene enlaces de afiliado a Kraken. Si abres una cuenta o compras a través de ellos, recibimos una pequeña comisión sin coste adicional para ti. Esto nos ayuda a mantener el blog. Gracias por tu apoyo. 🙏
+
 ## ¿Qué es Avalanche?
 
 Avalanche es una red blockchain de capa 1 (*layer 1*) diseñada para ejecutar contratos inteligentes y aplicaciones descentralizadas con una velocidad y un coste muy inferiores a los de Ethereum. Fue fundada por el profesor de la Universidad de Cornell **Emin Gün Sirer**, junto a Maofan "Ted" Yin y Kevin Sekniqi. Su mainnet se lanzó en **septiembre de 2020**.

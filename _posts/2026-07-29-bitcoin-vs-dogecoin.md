@@ -11,6 +11,8 @@ Bitcoin y Dogecoin comparten tecnología de fondo —ambos usan prueba de trabaj
 
 <!--more-->
 
+> **Aviso de afiliado:** Este artículo contiene enlaces de afiliado a Kraken. Si abres una cuenta o compras a través de ellos, recibimos una pequeña comisión sin coste adicional para ti. Esto nos ayuda a mantener el blog. Gracias por tu apoyo. 🙏
+
 ## Un origen radicalmente distinto
 
 Bitcoin nació en 2009 con un objetivo serio y explícito: convertirse en una reserva de valor descentralizada, resistente a la censura y ajena al control de bancos centrales. Como ya vimos en [nuestra guía sobre Bitcoin](/2026/04/20/bitcoin-que-es-y-como-funciona/), su diseño prioriza la escasez y la seguridad por encima de todo.

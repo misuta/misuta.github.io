@@ -15,6 +15,8 @@ Si ya conoces [Cosmos](https://mizuta.eu/2026/07/20/que-es-cosmos-atom/) y su pr
 
 <!--more-->
 
+> **Aviso de afiliado:** Este artículo contiene enlaces de afiliado a Kraken. Si abres una cuenta o compras a través de ellos, recibimos una pequeña comisión sin coste adicional para ti. Esto nos ayuda a mantener el blog. Gracias por tu apoyo. 🙏
+
 ## ¿Qué es Osmosis?
 
 Osmosis es un exchange descentralizado (DEX) construido con el **Cosmos SDK**, pensado desde el inicio para aprovechar el protocolo **IBC** y conectar liquidez entre distintas blockchains soberanas del ecosistema Cosmos. Lo lanzaron **Sunny Aggarwal** y **Dev Ojha** en junio de 2021, y hoy es una de las "zonas" más activas de todo el ecosistema.

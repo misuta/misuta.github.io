@@ -24,6 +24,8 @@ Hedera y XRP comparten un objetivo — pagos rápidos y baratos con casos de uso
 
 <!--more-->
 
+> **Aviso de afiliado:** Este artículo contiene enlaces de afiliado a Kraken, Coinbase, Binance, Trezor y Keystone. Si abres una cuenta o compras a través de ellos, recibimos una pequeña comisión sin coste adicional para ti. Esto nos ayuda a mantener el blog. Gracias por tu apoyo. 🙏
+
 ## ¿Qué es Hedera?
 
 Hedera fue creada por **Leemon Baird** y **Mance Harmon** a través de Swirlds, y abrió su mainnet pública en **septiembre de 2019**.

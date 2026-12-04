@@ -11,6 +11,8 @@ Si has oído hablar de XRP y los pagos transfronterizos, es probable que tambié
 
 <!--more-->
 
+> **Aviso de afiliado:** Este artículo contiene enlaces de afiliado a Kraken. Si abres una cuenta o compras a través de ellos, recibimos una pequeña comisión sin coste adicional para ti. Esto nos ayuda a mantener el blog. Gracias por tu apoyo. 🙏
+
 ## ¿Qué es Stellar?
 
 Stellar es una red blockchain diseñada específicamente para pagos rápidos y baratos, sobre todo transferencias internacionales y remesas. La creó en 2014 **Jed McCaleb**, cofundador de Ripple (XRP) y creador del extinto exchange Mt. Gox, junto a Joyce Kim. Tras dejar Ripple por diferencias sobre el rumbo del proyecto, McCaleb fundó la **Stellar Development Foundation (SDF)**, una organización sin ánimo de lucro que sigue impulsando el desarrollo de la red.

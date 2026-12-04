@@ -14,6 +14,8 @@ Dogecoin nació en 2013 como una broma entre programadores, pero terminó convir
 
 <!--more-->
 
+> **Aviso de afiliado:** Este artículo contiene enlaces de afiliado a Kraken. Si abres una cuenta o compras a través de ellos, recibimos una pequeña comisión sin coste adicional para ti. Esto nos ayuda a mantener el blog. Gracias por tu apoyo. 🙏
+
 ## El origen: de meme a criptomoneda
 
 Dogecoin fue creado por Billy Markus y Jackson Palmer con la idea de hacer una versión "divertida" de Bitcoin, alejada de la seriedad que rodeaba al mundo cripto en ese momento. Tomaron como base el meme "Doge", protagonizado por una perra Shiba Inu llamada Kabosu, que se había vuelto viral en internet.

@@ -13,6 +13,8 @@ Polkadot y Cosmos comparten un objetivo ambicioso: conectar blockchains entre s�
 
 <!--more-->
 
+> **Aviso de afiliado:** Este artículo contiene enlaces de afiliado a Kraken, Coinbase y Binance. Si abres una cuenta o compras a través de ellos, recibimos una pequeña comisión sin coste adicional para ti. Esto nos ayuda a mantener el blog. Gracias por tu apoyo. 🙏
+
 ## ¿Qué es Polkadot?
 
 Polkadot (DOT) fue creado por Gavin Wood, cofundador de Ethereum, y lanzado en 2020 por la Web3 Foundation. Su arquitectura se basa en una **Relay Chain** central a la que se conectan blockchains especializadas llamadas **Parachains**, que comparten la seguridad de la red principal.

@@ -26,6 +26,8 @@ En este artículo te lo explicamos desde cero.
 
 <!--more-->
 
+> **Aviso de afiliado:** Este artículo contiene enlaces de afiliado a Kraken, Coinbase y Binance. Si abres una cuenta o compras a través de ellos, recibimos una pequeña comisión sin coste adicional para ti. Esto nos ayuda a mantener el blog. Gracias por tu apoyo. 🙏
+
 ---
 
 ## El origen: ciencia antes que velocidad
@@ -207,3 +209,7 @@ Si te interesa profundizar más, te recomendamos [Bitcoin vs Cardano](/2026/05/2
 ---
 
 *⚠️ **Aviso legal:** Este artículo es meramente informativo y educativo. No constituye asesoramiento financiero ni de inversión. Las criptomonedas son activos de alto riesgo. Consulta a un asesor financiero cualificado antes de tomar decisiones de inversión.*
+
+---
+
+*Aviso de afiliado: este artículo contiene enlaces de afiliado a Kraken, Coinbase y Binance. Si usas estos enlaces, recibimos una pequeña comisión sin coste adicional para ti. Solo recomendamos servicios que consideramos de calidad.*

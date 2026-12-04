@@ -24,6 +24,8 @@ Render y Solana aparecen juntas cada vez que se habla de inteligencia artificial
 
 <!--more-->
 
+> **Aviso de afiliado:** Este artículo contiene enlaces de afiliado a Kraken, Coinbase, Binance, Trezor y Keystone. Si abres una cuenta o compras a través de ellos, recibimos una pequeña comisión sin coste adicional para ti. Esto nos ayuda a mantener el blog. Gracias por tu apoyo. 🙏
+
 ## ¿Qué es Render?
 
 Render Network nació dentro de **OTOY**, la empresa de gráficos de **Jules Urbach**, y conecta a quien necesita potencia de GPU con operadores que ponen a disposición sus tarjetas gráficas ociosas. Se anunció en 2017, su red principal llegó en 2020 y en 2023 migró a Solana.

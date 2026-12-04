@@ -28,7 +28,13 @@ faq:
 
 Compraste tus primeros Bitcoin. ¿Y ahora dónde los guardas? 
 
-Esta es la pregunta que nadie te explica bien al principio.<!--more--> Y es importante: guardar Bitcoin en el lugar equivocado es uno de los errores más costosos que puede cometer un principiante.
+Esta es la pregunta que nadie te explica bien al principio.
+
+<!--more-->
+
+> **Aviso de afiliado:** Este artículo contiene enlaces de afiliado a Kraken, Trezor y Keystone. Si abres una cuenta o compras a través de ellos, recibimos una pequeña comisión sin coste adicional para ti. Esto nos ayuda a mantener el blog. Gracias por tu apoyo. 🙏
+
+ Y es importante: guardar Bitcoin en el lugar equivocado es uno de los errores más costosos que puede cometer un principiante.
 
 En esta guía te explico qué es una wallet, qué tipos existen y cuál te conviene según tu situación, sin tecnicismos innecesarios.
 
@@ -156,3 +162,7 @@ Lo importante es dar ese primer paso: sacar tus Bitcoin del exchange y tomar el 
 ---
 
 *¿Tienes dudas sobre cómo configurar alguna de estas wallets? escríbeme directamente.*
+
+---
+
+*Aviso de afiliado: este artículo contiene enlaces de afiliado a Kraken, Trezor y Keystone. Si usas estos enlaces, recibimos una pequeña comisión sin coste adicional para ti. Solo recomendamos servicios que consideramos de calidad.*

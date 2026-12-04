@@ -21,6 +21,8 @@ Si alguna vez has oído hablar de DeFi, es probable que el nombre **Uniswap** ha
 
 <!--more-->
 
+> **Aviso de afiliado:** Este artículo contiene enlaces de afiliado a Kraken. Si abres una cuenta o compras a través de ellos, recibimos una pequeña comisión sin coste adicional para ti. Esto nos ayuda a mantener el blog. Gracias por tu apoyo. 🙏
+
 ## ¿Qué es Uniswap?
 
 Uniswap es un **exchange descentralizado** (*DEX*) construido sobre Ethereum que permite intercambiar tokens directamente desde tu cartera, sin registros, sin verificación de identidad y sin un intermediario que custodie tus fondos.

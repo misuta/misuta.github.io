@@ -24,6 +24,8 @@ Si llevas algún tiempo en el mundo de las criptomonedas, seguramente has escuch
 
 <!--more-->
 
+> **Aviso de afiliado:** Este artículo contiene enlaces de afiliado a Kraken. Si abres una cuenta o compras a través de ellos, recibimos una pequeña comisión sin coste adicional para ti. Esto nos ayuda a mantener el blog. Gracias por tu apoyo. 🙏
+
 ## ¿Qué es Litecoin?
 
 Litecoin (LTC) es una criptomoneda creada en 2011 por Charlie Lee, un ex ingeniero de Google. Nació como una versión mejorada de Bitcoin: más rápida, más barata de usar y con una mayor cantidad de monedas disponibles.

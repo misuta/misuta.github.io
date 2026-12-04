@@ -13,6 +13,8 @@ Si llevas algo de tiempo en el mundo cripto, seguramente has escuchado hablar de
 
 <!--more-->
 
+> **Aviso de afiliado:** Este artículo contiene enlaces de afiliado a Kraken, Coinbase y Binance. Si abres una cuenta o compras a través de ellos, recibimos una pequeña comisión sin coste adicional para ti. Esto nos ayuda a mantener el blog. Gracias por tu apoyo. 🙏
+
 ---
 
 ## El origen: una idea que cambió el juego
@@ -217,3 +219,7 @@ Si quieres profundizar más, te recomendamos [Bitcoin vs Ethereum](/2026/05/06/B
 ---
 
 *⚠️ **Aviso legal:** Este artículo es meramente informativo y educativo. No constituye asesoramiento financiero ni de inversión. Las criptomonedas son activos de alto riesgo. Consulta a un asesor financiero cualificado antes de tomar decisiones de inversión.*
+
+---
+
+*Aviso de afiliado: este artículo contiene enlaces de afiliado a Kraken, Coinbase y Binance. Si usas estos enlaces, recibimos una pequeña comisión sin coste adicional para ti. Solo recomendamos servicios que consideramos de calidad.*

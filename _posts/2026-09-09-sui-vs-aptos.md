@@ -24,6 +24,8 @@ Sui y Aptos comparten algo poco común en el espacio cripto: nacieron literalmen
 
 <!--more-->
 
+> **Aviso de afiliado:** Este artículo contiene enlaces de afiliado a Kraken, Coinbase y Binance. Si abres una cuenta o compras a través de ellos, recibimos una pequeña comisión sin coste adicional para ti. Esto nos ayuda a mantener el blog. Gracias por tu apoyo. 🙏
+
 ## ¿Qué es Sui?
 
 Sui nació de la mano de **Mysten Labs**, fundada en 2021 por **Evan Cheng, Sam Blackshear, Adeniyi Abiodun y George Danezis**, todos procedentes del equipo de Meta que trabajó en Diem (Novi). Sam Blackshear es además coautor original del lenguaje Move. Su mainnet se lanzó en **mayo de 2023**.

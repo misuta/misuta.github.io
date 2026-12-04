@@ -13,6 +13,8 @@ USDT y USDC son las dos stablecoins más usadas del mercado, y ya hemos hablado 
 
 <!--more-->
 
+> **Aviso de afiliado:** Este artículo contiene enlaces de afiliado a Kraken. Si abres una cuenta o compras a través de ellos, recibimos una pequeña comisión sin coste adicional para ti. Esto nos ayuda a mantener el blog. Gracias por tu apoyo. 🙏
+
 ## Para trading en exchanges
 
 USDT sigue siendo la moneda base con más pares de trading disponibles en la mayoría de exchanges, especialmente fuera de Estados Unidos. Si operas con altcoins poco comunes, es más probable que encuentres el par en USDT que en USDC.

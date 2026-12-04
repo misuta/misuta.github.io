@@ -24,6 +24,8 @@ Arbitrum y Polygon aparecen constantemente entre las soluciones más usadas para
 
 <!--more-->
 
+> **Aviso de afiliado:** Este artículo contiene enlaces de afiliado a Kraken, Coinbase y Binance. Si abres una cuenta o compras a través de ellos, recibimos una pequeña comisión sin coste adicional para ti. Esto nos ayuda a mantener el blog. Gracias por tu apoyo. 🙏
+
 ## ¿Qué es Arbitrum?
 
 Arbitrum fue desarrollado por **Offchain Labs**, fundada en 2018 por **Ed Felten**, **Steven Goldfeder** y **Harry Kalodner**. Su red principal, Arbitrum One, se lanzó en mainnet en **agosto de 2021** usando tecnología de **rollup optimista**: procesa transacciones fuera de Ethereum, las agrupa en lotes y publica los datos en la red principal, asumiéndolas válidas salvo que alguien presente una prueba de fraude durante el periodo de impugnación.

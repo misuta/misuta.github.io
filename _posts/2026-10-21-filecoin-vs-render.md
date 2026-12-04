@@ -24,6 +24,8 @@ Filecoin y Render suelen aparecer juntas en las listas de proyectos de **infraes
 
 <!--more-->
 
+> **Aviso de afiliado:** Este artículo contiene enlaces de afiliado a Kraken, Coinbase, Binance, Trezor y Keystone. Si abres una cuenta o compras a través de ellos, recibimos una pequeña comisión sin coste adicional para ti. Esto nos ayuda a mantener el blog. Gracias por tu apoyo. 🙏
+
 ## ¿Qué es Filecoin?
 
 Filecoin fue desarrollado por **Protocol Labs**, la empresa fundada por **Juan Benet** que también creó **IPFS**. Su red principal arrancó en **octubre de 2020** y funciona como un mercado abierto de almacenamiento: quien necesita guardar datos paga, y quien tiene espacio de disco lo ofrece y cobra por mantenerlo.

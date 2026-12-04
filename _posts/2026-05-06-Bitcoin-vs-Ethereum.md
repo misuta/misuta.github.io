@@ -13,6 +13,8 @@ La respuesta corta: **son herramientas distintas, diseñadas para propósitos di
 
 <!--more-->
 
+> **Aviso de afiliado:** Este artículo contiene enlaces de afiliado a Kraken, Coinbase y Binance. Si abres una cuenta o compras a través de ellos, recibimos una pequeña comisión sin coste adicional para ti. Esto nos ayuda a mantener el blog. Gracias por tu apoyo. 🙏
+
 ---
 
 ## El origen: dos problemas, dos soluciones

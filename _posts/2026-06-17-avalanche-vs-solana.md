@@ -23,6 +23,8 @@ Avalanche y Solana compiten por el mismo trono: ser la blockchain de alta veloci
 
 <!--more-->
 
+> **Aviso de afiliado:** Este artículo contiene enlaces de afiliado a Kraken, Coinbase y Binance. Si abres una cuenta o compras a través de ellos, recibimos una pequeña comisión sin coste adicional para ti. Esto nos ayuda a mantener el blog. Gracias por tu apoyo. 🙏
+
 ## ¿Qué es Avalanche?
 
 Avalanche es una red blockchain de capa 1 fundada por el profesor de Cornell **Emin Gün Sirer**, junto a Maofan "Ted" Yin y Kevin Sekniqi. Su mainnet se lanzó en **septiembre de 2020**. A diferencia de una cadena única, Avalanche se compone de tres cadenas coordinadas (X-Chain, C-Chain y P-Chain) y de **Avalanche L1s** —antes llamadas subnets— blockchains soberanas que cualquier proyecto puede lanzar con sus propias reglas.

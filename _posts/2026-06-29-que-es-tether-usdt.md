@@ -13,6 +13,8 @@ Si llevas aunque sea poco tiempo en el mundo de las criptomonedas, seguro que ha
 
 <!--more-->
 
+> **Aviso de afiliado:** Este artículo contiene enlaces de afiliado a Kraken. Si abres una cuenta o compras a través de ellos, recibimos una pequeña comisión sin coste adicional para ti. Esto nos ayuda a mantener el blog. Gracias por tu apoyo. 🙏
+
 ## ¿Qué es Tether (USDT)?
 
 Tether (USDT) es una **criptomoneda estable** o *stablecoin*, lo que significa que su valor está diseñado para mantenerse siempre igual a 1 dólar estadounidense. A diferencia de Bitcoin o Ethereum, cuyo precio sube y baja constantemente, USDT no fluctúa — o al menos, esa es su promesa.

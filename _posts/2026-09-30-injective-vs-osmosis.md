@@ -24,6 +24,8 @@ Injective y Osmosis son dos de los nombres más fuertes de las finanzas descentr
 
 <!--more-->
 
+> **Aviso de afiliado:** Este artículo contiene enlaces de afiliado a Kraken, Coinbase, Binance, Trezor y Keystone. Si abres una cuenta o compras a través de ellos, recibimos una pequeña comisión sin coste adicional para ti. Esto nos ayuda a mantener el blog. Gracias por tu apoyo. 🙏
+
 ## ¿Qué es Injective?
 
 Injective fue fundada en 2018 por **Eric Chen** y **Albert Chon**, y su mainnet se lanzó en **noviembre de 2021**, construida con el Cosmos SDK.

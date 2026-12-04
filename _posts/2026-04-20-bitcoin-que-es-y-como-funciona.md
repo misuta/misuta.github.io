@@ -14,9 +14,10 @@ redirect_from:
 Seguramente has escuchado hablar de Bitcoin en las noticias, en conversaciones con amigos o incluso en la radio. Quizás te has preguntado: *¿qué es exactamente eso?* ¿Es dinero de verdad? ¿Cómo funciona? ¿Es seguro?
 
 En este artículo vamos a intentar explicártelo de la forma más sencilla posible, estés en España, Europa o Latinoamérica. Sin tecnicismos, sin fórmulas matemáticas, con ejemplos del día a día.
+
 <!--more-->
 
-> **Aviso de afiliado:** Este artículo contiene enlaces de afiliado a Coinbase, Binance, Kraken, Trezor y Keystone. Si abres una cuenta o compras a través de ellos, recibimos una pequeña comisión sin coste adicional para ti. Esto nos ayuda a mantener el blog. Gracias por tu apoyo. 🙏
+> **Aviso de afiliado:** Este artículo contiene enlaces de afiliado a Kraken, Coinbase, Binance, Trezor y Keystone. Si abres una cuenta o compras a través de ellos, recibimos una pequeña comisión sin coste adicional para ti. Esto nos ayuda a mantener el blog. Gracias por tu apoyo. 🙏
 
 ---
 

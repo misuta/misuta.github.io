@@ -24,6 +24,8 @@ NEAR y Avalanche comparten una misma idea de fondo: la mejor forma de escalar un
 
 <!--more-->
 
+> **Aviso de afiliado:** Este artículo contiene enlaces de afiliado a Kraken, Coinbase y Binance. Si abres una cuenta o compras a través de ellos, recibimos una pequeña comisión sin coste adicional para ti. Esto nos ayuda a mantener el blog. Gracias por tu apoyo. 🙏
+
 ## ¿Qué es NEAR?
 
 NEAR Protocol nació en 2017/2018 de la mano de **Illia Polosukhin** y **Alexander Skidanov**, junto a Erik Trautman, con el objetivo de resolver el problema de escalabilidad de las blockchains más antiguas. Su mainnet se lanzó en **abril de 2021**. Desde 2023, NEAR ha reorientado buena parte de su desarrollo hacia la inteligencia artificial, posicionándose como la red pensada para que agentes de IA autónomos posean activos y ejecuten transacciones.

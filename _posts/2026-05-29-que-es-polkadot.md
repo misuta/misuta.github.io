@@ -24,6 +24,8 @@ En el mundo de las criptomonedas, la mayoría de los proyectos trabajan de forma
 
 <!--more-->
 
+> **Aviso de afiliado:** Este artículo contiene enlaces de afiliado a Kraken, Coinbase y Binance. Si abres una cuenta o compras a través de ellos, recibimos una pequeña comisión sin coste adicional para ti. Esto nos ayuda a mantener el blog. Gracias por tu apoyo. 🙏
+
 ## ¿Qué es Polkadot?
 
 Polkadot es una red blockchain de próxima generación diseñada para conectar múltiples blockchains en un único ecosistema unificado. Fue creada por **Gavin Wood**, uno de los cofundadores de Ethereum y autor del lenguaje de programación Solidity, y lanzada en 2020 por la **Web3 Foundation**.
@@ -147,3 +149,7 @@ El staking consiste en bloquear tus DOT para participar en la seguridad de la re
 ---
 
 *Este artículo es solo para fines educativos y no constituye asesoramiento financiero. Invierte siempre de acuerdo con tu situación personal y tu tolerancia al riesgo.*
+
+---
+
+*Aviso de afiliado: este artículo contiene enlaces de afiliado a Kraken, Coinbase y Binance. Si usas estos enlaces, recibimos una pequeña comisión sin coste adicional para ti. Solo recomendamos servicios que consideramos de calidad.*
