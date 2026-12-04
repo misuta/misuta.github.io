@@ -79,7 +79,7 @@ Su valor depende, por tanto, de las expectativas sobre el crecimiento de Ondo y 
 
 ## Cómo guardar ONDO de forma segura
 
-El viernes publicaremos la guía paso a paso para comprar ONDO en Kraken. Lo esencial: ONDO es un **token ERC-20**, así que se guarda en wallets compatibles con Ethereum (direcciones que empiezan por `0x`) y necesitarás un poco de ETH para pagar el gas al moverlo.
+Tienes el proceso completo en nuestra guía para [comprar ONDO en Kraken](/2026/12/04/como-comprar-ondo-en-kraken/). Lo esencial: ONDO es un **token ERC-20**, así que se guarda en wallets compatibles con Ethereum (direcciones que empiezan por `0x`) y necesitarás un poco de ETH para pagar el gas al moverlo.
 
 Para cantidades a largo plazo, lo más seguro es una wallet de hardware. Tanto [Trezor](https://affil.trezor.io/SH13Y) como [Keystone](https://keyst.one/?rfsn=6408359.378bf2&utm_source=refersion&utm_medium=affiliate&utm_campaign=6408359.378bf2) admiten Ethereum y sus tokens ERC-20. Las bases de la autocustodia te las explicamos en [mejores wallets de Bitcoin](/2026/04/13/Mejores-Wallets-de-Bitcoin-en-2026-Guia-para-Principiantes/).
 

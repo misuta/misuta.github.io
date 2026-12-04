@@ -149,7 +149,7 @@ En los dos casos, fuera del horario de la bolsa de EE. UU. la liquidez es menor 
 
 Un último matiz importante: **comprar el token ONDO no te da acciones tokenizadas**. ONDO es el token de gobernanza del ecosistema de Ondo Finance, como te explicamos en [¿Qué es Ondo Finance?](/2026/11/30/que-es-ondo-finance-ondo/). Si quieres exposición a una acción, tienes que comprar el token de esa acción.
 
-El viernes publicaremos la guía paso a paso para comprar ONDO en Kraken. Si decides guardarlo, o tus acciones tokenizadas, en tu propia wallet, [Trezor](https://affil.trezor.io/SH13Y) y [Keystone](https://keyst.one/?rfsn=6408359.378bf2&utm_source=refersion&utm_medium=affiliate&utm_campaign=6408359.378bf2) admiten Ethereum y Solana y sus tokens. Antes de retirar una acción tokenizada, comprueba que tu wallet admite ese token en concreto y la red que vas a usar.
+Si aun así quieres el token, te explicamos paso a paso cómo [comprar ONDO en Kraken](/2026/12/04/como-comprar-ondo-en-kraken/). Si decides guardarlo, o tus acciones tokenizadas, en tu propia wallet, [Trezor](https://affil.trezor.io/SH13Y) y [Keystone](https://keyst.one/?rfsn=6408359.378bf2&utm_source=refersion&utm_medium=affiliate&utm_campaign=6408359.378bf2) admiten Ethereum y Solana y sus tokens. Antes de retirar una acción tokenizada, comprueba que tu wallet admite ese token en concreto y la red que vas a usar.
 
 ## Conclusión
 
