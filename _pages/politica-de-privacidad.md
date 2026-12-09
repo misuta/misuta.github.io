@@ -1,4 +1,5 @@
 ---
+sitemap: false
 layout: page
 title: "Política de Privacidad"
 permalink: /politica-de-privacidad/

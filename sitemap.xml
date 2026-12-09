@@ -8,9 +8,7 @@ layout: null
   {% for post in site.posts %}
   <url>
     <loc>{{ post.url | prepend: site.url }}</loc>
-    {% if post.date %}
-    <lastmod>{{ post.date | date_to_xmlschema }}</lastmod>
-    {% endif %}
+    <lastmod>{{ post.last_modified_at | default: post.date | date_to_xmlschema }}</lastmod>
   </url>
   {% endfor %}
   {% assign excluded_paths = "404.html,sitemap.xml,search.json,redirects.json,feed.xml,robots.txt,calendario.json,calendario.ics" | split: "," %}

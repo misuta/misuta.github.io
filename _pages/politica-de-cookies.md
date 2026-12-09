@@ -1,4 +1,5 @@
 ---
+sitemap: false
 layout: page
 title: "Política de Cookies"
 permalink: /politica-de-cookies/
