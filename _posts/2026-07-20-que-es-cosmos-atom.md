@@ -94,7 +94,7 @@ Nunca inviertas más de lo que puedas permitirte perder.
 
 ## ¿Dónde comprar ATOM?
 
-ATOM está disponible en **Kraken**, tanto en España y el resto de Europa como en Latinoamérica, EE. UU. y Canadá, con depósitos en euros (SEPA) y pesos mexicanos (SPEI). Te lo explicamos paso a paso en nuestra guía para [comprar ATOM en Kraken]({% post_url 2026-07-24-como-comprar-atom-en-kraken %}).
+ATOM está disponible en **Kraken**, tanto en España y el resto de Europa como en Latinoamérica, EE. UU. y Canadá, con depósitos en euros (SEPA) y pesos mexicanos (SPEI). Te lo explicamos paso a paso, incluido cuándo hace falta el *memo* al retirar, en nuestra guía para [comprar ATOM en Kraken]({% post_url 2026-07-24-como-comprar-atom-en-kraken %}).
 
 👉 [Abre tu cuenta en Kraken](https://invite.kraken.com/JDNW/nmlddl67)
 
