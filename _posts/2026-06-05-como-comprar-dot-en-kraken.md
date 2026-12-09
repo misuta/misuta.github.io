@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Cómo comprar Polkadot (DOT) en Kraken (2026): compra y retiro por Asset Hub"
+seo_title: "Cómo comprar DOT en Kraken (2026): compra y retiro"
 date: 2026-06-05 06:00:00 +0200
 last_modified_at: 2026-12-09
 categories: [guia]

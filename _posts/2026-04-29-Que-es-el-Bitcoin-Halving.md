@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "¿Qué es el halving de Bitcoin? Qué pasó tras el de 2024 y cuándo es el próximo"
+seo_title: "Halving de Bitcoin: qué es y cuándo es el próximo (2028)"
 date: 2026-04-29 09:00:00 +0200
 last_modified_at: 2026-12-09
 categories: [educacion]

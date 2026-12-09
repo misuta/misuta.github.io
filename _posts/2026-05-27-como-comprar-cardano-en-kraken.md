@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Cómo comprar Cardano (ADA) en Kraken (2026): compra, staking y retiro"
+seo_title: "Cómo comprar Cardano (ADA) en Kraken (2026)"
 date: 2026-05-27 09:00:00 +0200
 last_modified_at: 2026-12-09
 categories: [guia]

@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "¿Qué es Avalanche (AVAX)? Cómo funciona y qué cambió en 2025-2026"
+seo_title: "¿Qué es Avalanche (AVAX)? Cómo funciona en 2026"
 date: 2026-06-08 06:00:00 +0200
 last_modified_at: 2026-12-09
 categories: [educacion]

@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Cómo comprar Litecoin (LTC) en Kraken (2026): desde España y México"
+seo_title: "Cómo comprar Litecoin (LTC) en Kraken (2026)"
 date: 2026-05-18 09:00:00 +0200
 last_modified_at: 2026-12-09
 categories: [guia]

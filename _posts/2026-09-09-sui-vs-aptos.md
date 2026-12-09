@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Sui vs Aptos: dos herederos de Diem, ¿en qué se diferencian de verdad?"
+seo_title: "Sui vs Aptos: dos herederos de Diem, cara a cara"
 date: 2026-09-09 06:00:00 +0200
 categories: comparativa
 tags: [sui, aptos, apt, comparativa, blockchain, criptomonedas]

@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Cómo comprar POL (antes MATIC) en Kraken (2026): red Polygon o Ethereum"
+seo_title: "Cómo comprar POL (antes MATIC) en Kraken (2026)"
 date: 2026-06-26 06:00:00 +0200
 last_modified_at: 2026-12-09
 categories: [guia]
