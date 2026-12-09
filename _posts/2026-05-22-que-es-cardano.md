@@ -1,215 +1,146 @@
 ---
 layout: post
-title: "¿Qué es Cardano? La blockchain construida sobre ciencia"
+title: "¿Qué es Cardano (ADA)? Cómo funciona y en qué punto está en 2026"
 date: 2026-05-22 09:00:00 +0200
+last_modified_at: 2026-12-09
 categories: [educacion]
-tags: [cardano, ADA, blockchain, criptomonedas, proof-of-stake]
-description: "Descubre qué es Cardano, cómo funciona su tecnología, para qué sirve el token ADA y por qué se diferencia del resto de blockchains. Guía completa en español."
+tags: [cardano, ADA, blockchain, criptomonedas, proof-of-stake, gobernanza]
+description: "Qué es Cardano y para qué sirve ADA: Ouroboros, staking sin bloqueo, la gobernanza on-chain activa desde 2025, Leios y las críticas al proyecto. Explicado en español."
 image: /assets/images/que-es-cardano.webp
 author: Yukio Mizuta
 faq:
   - question: "¿Qué es Cardano?"
-    answer: "Cardano es una blockchain de tercera generación creada en 2017 por Charles Hoskinson, cofundador de Ethereum. Se distingue por estar construida sobre investigación académica revisada por pares y por usar un mecanismo de consenso llamado Ouroboros, el primero de su tipo en ser probado matemáticamente seguro."
-  - question: "¿Para qué sirve ADA, la criptomoneda de Cardano?"
-    answer: "ADA es la criptomoneda nativa de la red Cardano. Sirve para pagar las comisiones de las transacciones en la red, hacer staking para participar en la validación de bloques y ganar recompensas, y participar en la gobernanza del protocolo."
-  - question: "¿Es Cardano mejor que Ethereum?"
-    answer: "No son directamente comparables. Cardano prioriza la seguridad formal y el desarrollo basado en investigación, mientras que Ethereum tiene un ecosistema mucho más maduro y mayor adopción. Cardano es más cauteloso en su desarrollo; Ethereum es más rápido en la adopción de nuevas funcionalidades."
-  - question: "¿Dónde puedo comprar Cardano (ADA) desde España o Latinoamérica?"
-    answer: "ADA está disponible en los principales exchanges internacionales como Kraken, Coinbase y Binance, que operan tanto en España y Europa como en la mayoría de países de Latinoamérica."
+    answer: "Cardano es una blockchain de prueba de participación lanzada en 2017 por un equipo liderado por Charles Hoskinson, cofundador de Ethereum. Permite contratos inteligentes y aplicaciones, y se distingue por basar su desarrollo en investigación académica revisada por pares."
+  - question: "¿Para qué sirve ADA?"
+    answer: "ADA es la criptomoneda de Cardano. Sirve para pagar las comisiones de la red, para hacer staking delegando en un pool sin bloquear tus fondos, y para participar en la gobernanza: votar o delegar tu voto en representantes (DReps)."
+  - question: "¿Cardano ya tiene gobernanza on-chain?"
+    answer: "Sí. Desde la actualización Plomin, en enero de 2025, los poseedores de ADA votan las propuestas de la red y el uso de su tesorería a través de representantes (DReps), un comité constitucional y los operadores de pools."
+  - question: "¿Qué es Leios?"
+    answer: "Ouroboros Leios es la gran mejora de escalabilidad de Cardano: busca multiplicar el número de transacciones que procesa la red principal. Tiene una red de pruebas pública desde junio de 2026 y su llegada a la red principal está prevista para alrededor de 2027."
   - question: "¿Es seguro invertir en Cardano?"
-    answer: "Como cualquier criptomoneda, ADA es un activo volátil que puede subir y bajar de valor de forma significativa. Cardano tiene una tecnología sólida y un equipo con credenciales académicas reconocidas, pero eso no elimina el riesgo de inversión. Nunca inviertas más de lo que estés dispuesto a perder."
+    answer: "Como cualquier criptomoneda, ADA es muy volátil y puede perder gran parte de su valor. Cardano tiene una tecnología sólida, pero su ecosistema de aplicaciones es más pequeño que el de Ethereum o Solana. Nunca inviertas más de lo que estés dispuesto a perder."
 ---
 
-Si llevas tiempo en el mundo cripto, es probable que hayas escuchado hablar de **Cardano** y su criptomoneda **ADA**. Es una de las blockchains más conocidas del ecosistema, pero también una de las más incomprendidas. Muchos la llaman "la blockchain de los académicos". Otros la critican por ser demasiado lenta en su desarrollo. ¿Qué hay de verdad en todo esto?
-
-En este artículo te lo explicamos desde cero.
+Cardano es una de las blockchains más conocidas y también una de las más debatidas. Sus defensores la ven como la más rigurosa del sector; sus críticos, como la más lenta. En 2025 dio un paso que pocas redes han dado: pasó a gobernarse **por votación de sus propios usuarios**. En este artículo te explicamos qué es Cardano, cómo funciona, en qué punto está en 2026 y qué críticas recibe.
 
 <!--more-->
 
 > **Aviso de afiliado:** Este artículo contiene enlaces de afiliado a Kraken, Coinbase y Binance. Si abres una cuenta o compras a través de ellos, recibimos una pequeña comisión sin coste adicional para ti. Esto nos ayuda a mantener el blog. Gracias por tu apoyo. 🙏
 
----
-
 ## El origen: ciencia antes que velocidad
 
-Para entender Cardano, hay que conocer a su creador: **Charles Hoskinson**, un matemático estadounidense que fue uno de los cofundadores originales de Ethereum. En 2015, Hoskinson abandonó el proyecto de Ethereum tras diferencias filosóficas con Vitalik Buterin sobre la dirección del proyecto.
+Cardano lo impulsó **Charles Hoskinson**, uno de los cofundadores de Ethereum, que dejó ese proyecto en 2014. Junto a Jeremy Wood fundó **Input Output** (IOG) y lanzó Cardano en 2017 con una idea distinta: desarrollar cada parte de la red a partir de **investigación académica revisada por pares** antes de implementarla, aunque eso llevara más tiempo.
 
-Su idea era clara: las blockchains existentes —incluida Ethereum— se habían construido rápido, sin suficiente rigor formal. Eran sistemas complejos con millones de dólares en juego, pero sin la base matemática necesaria para garantizar su seguridad de forma verificable.
-
-En 2017, junto a Jeremy Wood, fundó **IOHK** (Input Output Hong Kong) y lanzó Cardano con una promesa diferente: **construir la blockchain más correcta formalmente de la historia**, aunque eso requiriera más tiempo.
-
-Cada componente del protocolo se publica como paper académico, es revisado por pares en universidades de todo el mundo, y solo se implementa una vez superada esa revisión. Es un enfoque radicalmente distinto al de la mayoría de proyectos cripto.
-
----
+Hoy el desarrollo ya no depende solo de IOG: participan también la **Cardano Foundation**, **Emurgo** e **Intersect**, una organización de miembros que coordina el desarrollo y los presupuestos de la red.
 
 ## ¿Qué es Cardano exactamente?
 
-Cardano es una **blockchain de tercera generación** diseñada para ser una plataforma de contratos inteligentes y aplicaciones descentralizadas, similar a Ethereum, pero con un énfasis mucho mayor en la seguridad formal, la sostenibilidad y la escalabilidad.
+Cardano es una blockchain de **prueba de participación** que permite contratos inteligentes y aplicaciones descentralizadas, como Ethereum, pero con más énfasis en la verificación formal y en un desarrollo por etapas.
 
-Su criptomoneda nativa se llama **ADA**, en honor a Ada Lovelace, la matemática británica del siglo XIX considerada la primera programadora de la historia. Las unidades más pequeñas de ADA se llaman *lovelaces*, en su honor.
+Su criptomoneda se llama **ADA**, en honor a Ada Lovelace, la matemática del siglo XIX considerada la primera programadora de la historia. La unidad más pequeña se llama *lovelace*.
 
-### Las tres generaciones de blockchain
+## Cómo funciona
 
-Hoskinson describe la evolución de las blockchains en tres generaciones:
+### Ouroboros: el consenso
 
-- **Primera generación (Bitcoin):** Dinero digital descentralizado. Resuelve el problema del valor sin intermediarios, pero es poco programable.
-- **Segunda generación (Ethereum):** Añade los contratos inteligentes y las aplicaciones descentralizadas. Mucho más flexible, pero con problemas de escalabilidad y consumo energético.
-- **Tercera generación (Cardano):** Busca resolver los problemas de las dos anteriores: escalabilidad sin sacrificar descentralización, gobernanza on-chain y sostenibilidad a largo plazo.
+El mecanismo de consenso de Cardano se llama **Ouroboros**. Fue uno de los primeros protocolos de prueba de participación con una demostración matemática de seguridad publicada en conferencias académicas.
 
----
+El tiempo se divide en **épocas** de cinco días, y estas en pequeños intervalos llamados *slots*. En cada slot, la red elige al azar un pool para producir el bloque, con más probabilidad cuanto más ADA tiene delegado. No hace falta minar ni gastar grandes cantidades de energía.
 
-## ¿Cómo funciona Cardano?
+### Staking sin bloquear tus fondos
 
-### Ouroboros: el corazón del sistema
+Aquí está una de las ventajas más prácticas de Cardano: cuando **delegas tu ADA a un pool, tus monedas no salen de tu wallet** ni se bloquean. Puedes gastarlas o moverlas cuando quieras, y cambiar de pool en cualquier momento. Te explicamos cómo hacerlo, desde Kraken o desde tu wallet, en nuestra guía para [comprar Cardano en Kraken]({% post_url 2026-05-27-como-comprar-cardano-en-kraken %}).
 
-El mecanismo de consenso de Cardano se llama **Ouroboros**, y es uno de sus aspectos más destacados. Es el primer protocolo de **Prueba de Participación** (*Proof of Stake*) que ha sido probado matemáticamente seguro mediante métodos formales y publicado en conferencias académicas de primer nivel como IEEE S&P y ACM CCS.
+### Contratos inteligentes con Plutus
 
-¿Qué significa esto en la práctica? Que la seguridad de Ouroboros no es solo una afirmación del equipo — está demostrada con matemáticas verificables. Es una distinción importante en un sector donde muchos proyectos hacen promesas sin respaldo formal.
+Cardano añadió contratos inteligentes en 2021 con la actualización **Alonzo**. Se escriben en **Plutus**, basado en Haskell, un lenguaje muy usado donde los errores son caros, y también en lenguajes más accesibles que han surgido después, como Aiken.
 
-### ¿Cómo funciona Ouroboros?
+## La gobernanza: Cardano se gobierna a sí misma
 
-En Cardano, el tiempo se divide en **épocas**, que a su vez se dividen en **slots** (intervalos de tiempo). En cada slot, un validador es elegido aleatoriamente para proponer un nuevo bloque, con una probabilidad proporcional a la cantidad de ADA que tiene en staking.
+La hoja de ruta de Cardano se dividió en cinco eras: **Byron** (los cimientos), **Shelley** (descentralización y staking), **Goguen** (contratos inteligentes y tokens), **Basho** (escalabilidad) y **Voltaire** (gobernanza).
 
-Los validadores no necesitan hardware especializado ni gastar enormes cantidades de energía. Basta con tener ADA y mantener un nodo activo. Esto hace que Cardano consuma una fracción minúscula de la energía de Bitcoin.
+Con la actualización **Plomin**, en **enero de 2025**, la era Voltaire se hizo realidad: Cardano pasó a tener **gobernanza on-chain completa**. Hoy las decisiones importantes se votan en la propia red entre tres grupos:
 
-### Arquitectura en dos capas
+- **DReps** (representantes delegados): cualquier poseedor de ADA puede delegar su voto en uno, o votar él mismo.
+- **Comité constitucional**: vigila que las propuestas respeten la constitución de Cardano.
+- **Operadores de pools**: votan algunos tipos de propuestas.
 
-Cardano tiene una arquitectura única dividida en dos capas separadas:
+La gobernanza decide, entre otras cosas, cómo se gasta la **tesorería** de Cardano: en 2025 y 2026 la comunidad aprobó presupuestos anuales con decenas de propuestas para financiar el desarrollo.
 
-- **Cardano Settlement Layer (CSL):** La capa de liquidación, donde se registran las transacciones de ADA. Es la capa del "dinero".
-- **Cardano Computation Layer (CCL):** La capa de cómputo, donde se ejecutan los contratos inteligentes y las aplicaciones descentralizadas.
+> 💡 **Para quien hace staking:** desde Plomin, para retirar tus recompensas tienes que delegar tu voto en un DRep, o elegir «abstenerse» o «no confianza». Tus recompensas se siguen acumulando igual; solo necesitas elegir para cobrarlas.
 
-Separar estas dos funciones tiene una ventaja práctica: permite actualizar y mejorar cada capa de forma independiente, sin afectar a la otra. También facilita el cumplimiento regulatorio, ya que las transacciones pueden incluir metadatos opcionales que las identifiquen sin comprometer la privacidad de las que no los incluyen.
+## En qué punto está Cardano en 2026
 
----
+El foco ahora es la **escalabilidad**, la parte pendiente de la era Basho:
 
-## Plutus y los contratos inteligentes
-
-Cardano introdujo su plataforma de contratos inteligentes en 2021 con la actualización **Alonzo**. Los contratos inteligentes en Cardano se escriben en **Plutus**, un lenguaje basado en Haskell, conocido en el mundo de la programación por ser especialmente adecuado para escribir código correcto y verificable.
-
-La elección de Haskell/Plutus no es casual: es un lenguaje ampliamente usado en sistemas financieros y aplicaciones donde los errores tienen consecuencias graves. La idea es que los contratos inteligentes de Cardano sean más difíciles de explotar que los de otras plataformas.
-
----
-
-## El ecosistema de Cardano
-
-Aunque Cardano arrancó más despacio que Ethereum en la adopción de aplicaciones, su ecosistema ha crecido considerablemente desde 2021:
-
-### DeFi en Cardano
-
-Existen protocolos de intercambio descentralizado (DEX) como **Minswap** o **SundaeSwap**, y plataformas de préstamos como **Liqwid Finance**, construidos íntegramente sobre Cardano.
-
-### NFTs
-
-Cardano tiene un ecosistema de NFTs activo y peculiar: a diferencia de Ethereum, los NFTs en Cardano son activos nativos de la blockchain, lo que significa que no requieren un contrato inteligente para existir. Esto los hace más eficientes y baratos de crear.
-
-### Identidad digital y mundo real
-
-Uno de los casos de uso más ambiciosos de Cardano es la **identidad digital en países en desarrollo**. IOHK ha trabajado con el gobierno de Etiopía para crear un sistema de identidad digital para estudiantes usando la blockchain de Cardano, con más de cinco millones de registros. Es uno de los proyectos blockchain más grandes en el mundo real.
-
----
+- **Ouroboros Leios**: la gran mejora de capacidad de la red principal. Tiene una **red de pruebas pública desde junio de 2026** y su llegada a la red principal está prevista para alrededor de 2027.
+- **Hydra**: un protocolo de segunda capa, parecido en espíritu a la Lightning Network de Bitcoin, para transacciones casi instantáneas entre participantes conocidos.
+- **Midnight**: una red asociada a Cardano centrada en la privacidad de los datos.
 
 ## ADA: la criptomoneda de Cardano
 
-**ADA** es el token nativo de la red Cardano. Tiene tres usos principales:
+ADA tiene tres usos principales:
 
-1. **Pagar comisiones de transacción:** Cada operación en la red requiere una pequeña cantidad de ADA.
-2. **Staking:** Los usuarios pueden delegar su ADA a un pool de staking y recibir recompensas periódicas sin necesidad de tener un nodo propio. Es un proceso sencillo disponible directamente desde wallets como Daedalus o Yoroi.
-3. **Gobernanza:** Con la actualización **Voltaire**, los holders de ADA pueden votar sobre propuestas de mejora del protocolo, haciendo de Cardano una blockchain con gobernanza on-chain real.
+1. **Pagar comisiones** de las transacciones.
+2. **Staking**: delegar en un pool y recibir recompensas sin bloquear tus fondos.
+3. **Gobernanza**: votar propuestas o delegar tu voto en un DRep.
 
-### Oferta máxima
+La oferta máxima es de **45.000 millones de ADA**. No hay halving: las nuevas monedas salen de una reserva que se va reduciendo poco a poco y que financia las recompensas de staking y la tesorería.
 
-La oferta máxima de ADA es de **45.000 millones de tokens**. A diferencia de Bitcoin, no hay un halving programado, pero la emisión de nuevas monedas se va reduciendo progresivamente a través de las recompensas de staking.
+## Cardano frente a Ethereum
 
----
-
-## El roadmap de Cardano: cinco eras
-
-El desarrollo de Cardano está organizado en cinco fases, cada una nombrada en honor a un personaje histórico:
-
-| Era | Nombre | Objetivo |
+| | Cardano (ADA) | Ethereum (ETH) |
 | --- | --- | --- |
-| 1 | Byron | Fundación: transacciones básicas de ADA |
-| 2 | Shelley | Descentralización y staking |
-| 3 | Goguen | Contratos inteligentes y tokens nativos |
-| 4 | Basho | Escalabilidad y rendimiento |
-| 5 | Voltaire | Gobernanza y autosuficiencia |
+| **Lanzamiento** | 2017 | 2015 |
+| **Enfoque** | Investigación y verificación formal | Innovación rápida |
+| **Consenso** | Ouroboros (prueba de participación) | Prueba de participación (desde 2022) |
+| **Staking** | Sin bloqueo, delegando desde tu wallet | Con requisitos y plazos de salida |
+| **Gobernanza** | On-chain desde 2025 | Fuera de la cadena, por consenso social |
+| **Ecosistema DeFi** | Pequeño | El más grande del sector |
 
-En 2026, Cardano se encuentra en plena fase **Basho**, trabajando en soluciones de escalabilidad como **Hydra** (un protocolo de capa 2 similar a la Lightning Network de Bitcoin) y mejoras en el rendimiento de la red principal.
-
----
-
-## Cardano vs Ethereum: las diferencias clave
-
-La comparación más frecuente en el mundo cripto es entre Cardano y Ethereum. Aquí las diferencias más relevantes:
-
-| Característica | Cardano (ADA) | Ethereum (ETH) |
-| --- | --- | --- |
-| Fundación | 2017 | 2015 |
-| Enfoque | Investigación académica | Innovación rápida |
-| Consenso | Ouroboros (PoS) | Proof of Stake (desde 2022) |
-| Contratos inteligentes | Plutus (desde 2021) | Solidity (desde 2015) |
-| Ecosistema DeFi | En crecimiento | El más grande del sector |
-| Velocidad de desarrollo | Cautelosa y formal | Más rápida y experimental |
-| Energía | Muy eficiente | Muy eficiente (tras The Merge) |
-
-La diferencia fundamental no es técnica sino filosófica: Ethereum prioriza la velocidad de adopción y la experimentación; Cardano prioriza la corrección formal antes de implementar cualquier cambio.
-
----
+La diferencia de fondo es filosófica: Ethereum prioriza la velocidad de innovación; Cardano, la corrección antes de implementar.
 
 ## Críticas a Cardano
 
-Sería incompleto no mencionar las críticas más habituales al proyecto:
+**Desarrollo lento.** Cardano tardó años en tener contratos inteligentes, y Leios llega bastante después que las soluciones de escalabilidad de otras redes. Sus defensores lo llaman prudencia; sus críticos, quedarse atrás.
 
-**Desarrollo lento:** Cardano tardó años en implementar los contratos inteligentes, algo que Ethereum tenía desde 2015. Sus defensores argumentan que esa cautela es una virtud; sus críticos, que el mercado no espera.
+**Ecosistema pequeño.** Hay aplicaciones DeFi como Minswap, Liqwid o Indigo, pero el dinero y los usuarios en Cardano siguen siendo una fracción de los de Ethereum o Solana.
 
-**Ecosistema todavía pequeño:** A pesar del crecimiento, el ecosistema DeFi y de aplicaciones de Cardano sigue siendo considerablemente más pequeño que el de Ethereum o incluso Solana.
-
-**Concentración del desarrollo:** Gran parte del desarrollo depende de IOHK, la empresa de Hoskinson. Aunque existe la Cardano Foundation como organización independiente, hay quienes cuestionan la descentralización real del proyecto.
-
----
+**Peso de unos pocos actores.** Aunque la gobernanza on-chain reparte el poder, IOG, la Cardano Foundation y Emurgo siguen teniendo mucha influencia, y la participación en las votaciones no siempre es alta.
 
 ## ¿Cómo comprar Cardano (ADA)?
 
-Si después de leer esto quieres adquirir ADA, estas son las plataformas más recomendadas, reguladas y disponibles tanto en España y Europa como en Latinoamérica:
+ADA está disponible en los principales exchanges regulados, para la comunidad hispana en España, Latinoamérica, EE. UU. y Canadá:
 
-- **[Kraken](https://invite.kraken.com/JDNW/nmlddl67)** — Muy reputada en Europa, con buen soporte y excelente seguridad. *(enlace de afiliado)*
-- **[Coinbase](https://advanced.coinbase.com/join/9B4EBKZ)** — La más sencilla para principiantes. Interfaz muy limpia, disponible en español. *(enlace de afiliado)*
-- **[Binance](https://www.binance.com/referral/earn-together/refer2earn-usdc/claim?hl=en&ref=GRO_28502_IRL6V)** — El exchange con mayor volumen del mundo, muy popular en Latinoamérica. *(enlace de afiliado)*
-
-> 🔗 **Nota de transparencia:** Los enlaces anteriores son de afiliado. Si te registras a través de ellos, es posible que reciba una pequeña comisión, sin coste adicional para ti.
-
----
+- **[Kraken](https://invite.kraken.com/JDNW/nmlddl67)**: con staking de ADA en los países donde está disponible. Te lo explicamos paso a paso en nuestra guía para [comprar Cardano en Kraken]({% post_url 2026-05-27-como-comprar-cardano-en-kraken %}).
+- **[Coinbase](https://advanced.coinbase.com/join/9B4EBKZ)**: muy sencilla para principiantes.
+- **[Binance](https://www.binance.com/referral/earn-together/refer2earn-usdc/claim?hl=en&ref=GRO_28502_IRL6V)**: el exchange con más volumen del mundo.
 
 ## Preguntas frecuentes
 
 **¿Qué es Cardano?**
-Cardano es una blockchain de tercera generación creada en 2017 por Charles Hoskinson, cofundador de Ethereum. Se distingue por estar construida sobre investigación académica revisada por pares y por usar Ouroboros, el primer protocolo Proof of Stake probado matemáticamente seguro.
+Una blockchain de prueba de participación lanzada en 2017 que basa su desarrollo en investigación académica revisada por pares.
 
 **¿Para qué sirve ADA?**
-ADA es la criptomoneda nativa de Cardano. Sirve para pagar comisiones de transacción, hacer staking y ganar recompensas, y participar en la gobernanza del protocolo.
+Para pagar comisiones, hacer staking sin bloquear tus fondos y participar en la gobernanza.
 
-**¿Es Cardano mejor que Ethereum?**
-No son directamente comparables. Cardano prioriza la seguridad formal y el desarrollo basado en investigación; Ethereum tiene un ecosistema mucho más maduro. Son enfoques distintos con ventajas distintas.
+**¿Cardano ya tiene gobernanza on-chain?**
+Sí, desde la actualización Plomin de enero de 2025.
 
-**¿Dónde puedo comprar ADA desde España o Latinoamérica?**
-En exchanges como Kraken, Coinbase o Binance, disponibles tanto en España y Europa como en la mayoría de países de Latinoamérica.
+**¿Qué es Leios?**
+La gran mejora de escalabilidad de Cardano, en red de pruebas desde junio de 2026 y prevista en la red principal para alrededor de 2027.
 
 **¿Es seguro invertir en Cardano?**
-Como cualquier criptomoneda, ADA es volátil y conlleva riesgo de pérdida. Cardano tiene tecnología sólida y equipo con credenciales reconocidas, pero eso no elimina el riesgo. Nunca inviertas más de lo que estés dispuesto a perder.
-
----
+ADA es muy volátil. Nunca inviertas más de lo que estés dispuesto a perder.
 
 ## Conclusión
 
-Cardano es uno de los proyectos más singulares del ecosistema cripto. Su apuesta por el rigor académico, la verificación formal y el desarrollo pausado lo distingue radicalmente de la mayoría de blockchains. No es el proyecto más rápido ni el que tiene el ecosistema más grande, pero sí uno de los más sólidos desde el punto de vista de la ingeniería.
+Cardano es uno de los proyectos más singulares del sector: rigor académico, staking sin bloqueo y, desde 2025, una red que se gobierna por votación de sus usuarios. Su gran reto sigue siendo el mismo: atraer aplicaciones y usuarios al ritmo de sus competidores. Leios será la prueba de si su enfoque prudente acaba dando frutos.
 
-Si te interesa profundizar más, te recomendamos [Bitcoin vs Cardano](/2026/05/25/bitcoin-vs-cardano/), y si quieres comprarlo, nuestra guía para [comprar Cardano en Kraken](/2026/05/27/como-comprar-cardano-en-kraken/).
-
----
-
-*⚠️ **Aviso legal:** Este artículo es meramente informativo y educativo. No constituye asesoramiento financiero ni de inversión. Las criptomonedas son activos de alto riesgo. Consulta a un asesor financiero cualificado antes de tomar decisiones de inversión.*
+Si quieres seguir, te recomendamos [Bitcoin vs Cardano]({% post_url 2026-05-25-bitcoin-vs-cardano %}).
 
 ---
 
 *Aviso de afiliado: este artículo contiene enlaces de afiliado a Kraken, Coinbase y Binance. Si usas estos enlaces, recibimos una pequeña comisión sin coste adicional para ti. Solo recomendamos servicios que consideramos de calidad.*
+
+*Este contenido es meramente informativo y no constituye asesoramiento financiero. Invertir en criptomonedas conlleva riesgos.*

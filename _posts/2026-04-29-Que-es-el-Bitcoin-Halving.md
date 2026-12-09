@@ -1,18 +1,29 @@
 ---
 layout: post
-title: "¿Qué es el Bitcoin Halving? La cuenta regresiva del mercado"
+title: "¿Qué es el halving de Bitcoin? Qué pasó tras el de 2024 y cuándo es el próximo"
 date: 2026-04-29 09:00:00 +0200
+last_modified_at: 2026-12-09
 categories: [educacion]
 tags: [bitcoin, halving, minería, precio, oferta]
-description: "Descubre qué es el Bitcoin Halving, por qué ocurre cada cuatro años y cómo ha impactado históricamente el precio de BTC. Explicado de forma simple."
+description: "Qué es el halving de Bitcoin, por qué ocurre cada cuatro años, qué pasó tras el de abril de 2024 y cuándo será el próximo (2028). Explicado de forma sencilla."
 image: /assets/images/bitcoin-halving.webp
+author: Yukio Mizuta
 redirect_from:
   - /2026/04/29/Qu%C3%A9-es-el-Bitcoin-Halving/
+faq:
+  - question: "¿Qué es el halving de Bitcoin?"
+    answer: "Es la reducción a la mitad de la recompensa que reciben los mineros por cada bloque. Ocurre automáticamente cada 210.000 bloques, aproximadamente cada cuatro años, y hace que cada vez se creen menos bitcoins nuevos."
+  - question: "¿Cuándo es el próximo halving?"
+    answer: "Se espera hacia abril de 2028, en el bloque 1.050.000. La recompensa bajará de 3,125 a 1,5625 BTC por bloque. La fecha exacta depende de la velocidad a la que se minen los bloques."
+  - question: "¿El halving hace subir el precio de Bitcoin?"
+    answer: "Históricamente, los máximos de cada ciclo llegaron entre 12 y 18 meses después de un halving, y tras el de 2024 Bitcoin marcó su máximo en octubre de 2025. Pero el halving es solo uno de muchos factores y el pasado no garantiza el futuro."
+  - question: "¿Cuántos halvings quedan?"
+    answer: "Muchos: la recompensa seguirá dividiéndose a la mitad hasta que sea prácticamente cero, hacia el año 2140. Para entonces los mineros cobrarán solo con las comisiones de las transacciones."
 ---
 
-Si llevas aunque sea unas semanas en el mundo de Bitcoin, es probable que hayas escuchado la palabra *halving*. Se menciona en foros, en redes sociales, en artículos de análisis… pero ¿qué significa exactamente? ¿Por qué tanta gente lo considera un evento tan importante?
+Si llevas unas semanas en el mundo de Bitcoin, seguro que has oído la palabra *halving*. Se menciona en foros, en redes sociales y en casi cualquier análisis del precio. Pero ¿qué significa exactamente? ¿Por qué se le da tanta importancia? ¿Y qué pasó después del último, en abril de 2024?
 
-En este artículo te lo explico desde cero, sin tecnicismos innecesarios.
+En este artículo te lo explicamos desde cero, sin tecnicismos.
 
 <!--more-->
 
@@ -20,100 +31,93 @@ En este artículo te lo explico desde cero, sin tecnicismos innecesarios.
 
 ## La analogía del oro: por qué Bitcoin tiene límite
 
-Imagina que existe una mina de oro con una reserva finita conocida: exactamente 21 millones de pepitas. Cada vez que un minero extrae pepitas, la mina entrega una recompensa fija. Pero aquí viene la parte interesante: cada cierto número de años, esa recompensa se **reduce a la mitad**.
+Imagina una mina con una reserva conocida de exactamente 21 millones de pepitas. Cada vez que un minero extrae un lote, recibe una recompensa fija. Pero cada cierto número de años, esa recompensa se **reduce a la mitad**.
 
-Eso, en esencia, es el Bitcoin Halving.
+Eso, en esencia, es el halving.
 
-Bitcoin fue diseñado por Satoshi Nakamoto con un límite máximo de **21 millones de BTC**. Para controlar la velocidad a la que se crean nuevos bitcoins, el protocolo reduce automáticamente la recompensa que reciben los mineros cada 210.000 bloques minados, lo que equivale aproximadamente a **cada cuatro años**.
+Bitcoin se diseñó con un límite de **21 millones de BTC**. Para controlar el ritmo al que se crean, el protocolo reduce automáticamente la recompensa de los mineros cada **210.000 bloques**, que es aproximadamente **cada cuatro años**.
 
----
+## Cómo funciona la minería, en dos líneas
 
-## ¿Cómo funciona la minería de Bitcoin?
+Los mineros usan ordenadores especializados para añadir nuevos bloques de transacciones a la red. Por cada bloque reciben una recompensa en bitcoins recién creados, más las comisiones de las transacciones que incluyen.
 
-Antes de entender el halving, hay que entender brevemente cómo funciona la minería.
+Esa recompensa cumple dos funciones: **paga a los mineros por proteger la red** y **pone en circulación bitcoins nuevos** de forma controlada. El halving actúa sobre ella. Si quieres el contexto completo, lo tienes en [Bitcoin: qué es y cómo funciona]({% post_url 2026-04-20-bitcoin-que-es-y-como-funciona %}).
 
-Los mineros son personas (o empresas) que usan ordenadores potentes para verificar y registrar transacciones en la red de Bitcoin. Cada vez que confirman un bloque de transacciones, reciben una recompensa en BTC como pago por su trabajo.
+## La historia de los halvings
 
-Esta recompensa tiene dos funciones:
-1. **Incentivar** a los mineros a mantener la red segura.
-2. **Introducir nuevos bitcoins** en circulación de forma controlada.
+| Año | Bloque | Recompensa por bloque |
+| --- | --- | --- |
+| 2009 (lanzamiento) | 0 | 50 BTC |
+| 2012 (1.er halving) | 210.000 | 25 BTC |
+| 2016 (2.º halving) | 420.000 | 12,5 BTC |
+| 2020 (3.er halving) | 630.000 | 6,25 BTC |
+| 2024 (4.º halving) | 840.000 | 3,125 BTC |
+| ~2028 (5.º halving) | 1.050.000 | 1,5625 BTC |
 
-El halving actúa directamente sobre esta recompensa.
-
----
-
-## ¿Qué ocurre exactamente durante un halving?
-
-Durante un halving, la recompensa que reciben los mineros por cada bloque validado se **divide entre dos**.
-
-Así ha ido evolucionando históricamente:
-
-| Año | Recompensa por bloque |
-|-----|-----------------------|
-| 2009 (lanzamiento) | 50 BTC |
-| 2012 (1er halving) | 25 BTC |
-| 2016 (2do halving) | 12,5 BTC |
-| 2020 (3er halving) | 6,25 BTC |
-| 2024 (4to halving) | 3,125 BTC |
-
-Como puedes ver, cada vez entran menos bitcoins nuevos al mercado. Esta reducción progresiva continuará hasta aproximadamente el año **2140**, cuando se mine el último bitcoin.
-
----
+Cada vez entran menos bitcoins nuevos. Por eso, aunque ya se han minado **más de 20 millones** de los 21 millones totales, los que faltan tardarán más de un siglo en crearse: el último se minará hacia el año **2140**.
 
 ## ¿Por qué el halving importa para el precio?
 
-Aquí es donde la economía básica entra en juego: **oferta y demanda**.
+Por la ley de la oferta y la demanda. Si cada día se crean menos bitcoins nuevos y la demanda se mantiene o crece, la presión sobre el precio tiende a ser alcista.
 
-Cuando la recompensa se reduce, hay menos bitcoins nuevos disponibles cada día. Si la demanda se mantiene igual o crece, y la oferta nueva disminuye, el precio tiende a subir. Es el mismo principio que hace que los metales escasos sean valiosos.
+Históricamente, el máximo de cada ciclo llegó entre **12 y 18 meses después** de un halving. Pero conviene matizar:
 
-Históricamente, los halvings han estado seguidos de ciclos alcistas significativos. Sin embargo, es importante matizar:
-
-- El mercado es complejo y hay muchos factores en juego.
-- Los movimientos de precio no ocurren inmediatamente; suelen desplegarse a lo largo de meses.
+- El halving es un factor entre muchos: tipos de interés, regulación, entrada de grandes inversores…
+- Cada halving afecta menos que el anterior, porque los bitcoins nuevos son una parte cada vez más pequeña del total.
 - El pasado no garantiza el futuro.
 
-Lo que sí es cierto es que cada halving refuerza la **escasez programada** de Bitcoin, uno de sus atributos fundamentales como reserva de valor.
+## Qué pasó tras el halving de 2024
 
----
+El cuarto halving ocurrió en **abril de 2024**, en el bloque 840.000, y redujo la recompensa a **3,125 BTC**. El ciclo que siguió tuvo dos novedades:
+
+1. **Los ETF llegaron antes que el halving.** Los fondos cotizados de Bitcoin se aprobaron en EE. UU. en enero de 2024, y Bitcoin superó su máximo anterior *antes* del halving, algo que no había pasado nunca.
+2. **El máximo llegó a su hora.** Bitcoin superó los 100.000 dólares a finales de 2024 y marcó su **máximo histórico, por encima de los 126.000 dólares, en octubre de 2025**, unos 18 meses después del halving, dentro del patrón de ciclos anteriores. Después cayó con fuerza.
+
+¿Significa eso que el patrón se repetirá? No necesariamente. Pero muestra por qué tanta gente sigue el halving con atención.
 
 ## El halving también afecta a los mineros
 
-Una consecuencia directa del halving es que los mineros reciben menos ingresos por el mismo trabajo. Esto puede tener varios efectos:
+Tras cada halving, los mineros cobran la mitad en bitcoins por el mismo trabajo:
 
-- Los mineros menos eficientes, con costes de electricidad altos, pueden dejar de ser rentables y abandonar la red.
-- Si el precio de BTC sube lo suficiente, los mineros más eficientes compensan la reducción de recompensa.
-- A largo plazo, la red se vuelve más competitiva y sólo sobreviven los operadores más eficientes.
-
-Este proceso de selección natural hace que la red Bitcoin sea progresivamente más robusta.
-
----
+- Los menos eficientes, con electricidad cara, pueden dejar de ser rentables y apagar sus máquinas.
+- Si el precio sube lo suficiente, los más eficientes compensan la recompensa menor.
+- A largo plazo, las **comisiones de las transacciones** tendrán que pagar una parte cada vez mayor de la seguridad de la red. Es uno de los grandes debates sobre el futuro de Bitcoin.
 
 ## ¿Cuándo es el próximo halving?
 
-El último halving ocurrió en **abril de 2024**, reduciendo la recompensa a 3,125 BTC por bloque. El próximo halving se espera aproximadamente en **2028**, cuando la recompensa bajará a 1,5625 BTC.
+El quinto halving se espera hacia **abril de 2028**, en el bloque **1.050.000**. La recompensa bajará de 3,125 a **1,5625 BTC** por bloque. La fecha exacta depende de lo rápido que se minen los bloques, así que se va ajustando.
 
-Puedes seguir el conteo en tiempo real en webs como [nicehash.com/bitcoin-halving](https://www.nicehash.com/bitcoin-halving) o buscando "Bitcoin halving countdown" en tu navegador.
+Puedes seguir la cuenta atrás buscando "Bitcoin halving countdown" o en exploradores como [mempool.space](https://mempool.space).
+
+## Resumen
+
+- Bitcoin tiene un máximo de **21 millones** de unidades, y ya se han minado más de 20 millones.
+- Cada **210.000 bloques** (unos cuatro años), la recompensa de los mineros se **divide entre dos**.
+- Tras el halving de 2024, Bitcoin marcó su máximo en **octubre de 2025**, en línea con ciclos anteriores.
+- El próximo halving se espera hacia **abril de 2028**.
+
+## Preguntas frecuentes
+
+**¿Qué es el halving de Bitcoin?**
+La reducción a la mitad de la recompensa de los mineros, cada 210.000 bloques.
+
+**¿Cuándo es el próximo halving?**
+Hacia abril de 2028, en el bloque 1.050.000.
+
+**¿El halving hace subir el precio?**
+Históricamente ha precedido subidas, pero es solo uno de muchos factores.
+
+**¿Cuántos halvings quedan?**
+Seguirán hasta que la recompensa sea prácticamente cero, hacia 2140.
+
+## ¿Quieres comprar Bitcoin?
+
+Si quieres empezar, el primer paso es elegir un exchange de confianza. Nosotros recomendamos **Kraken**, disponible en España, Latinoamérica, EE. UU. y Canadá, con depósitos en euros y pesos. Te lo explicamos paso a paso en nuestra guía para [comprar Bitcoin en Kraken]({% post_url 2026-04-14-como-comprar-bitcoin-en-kraken %}).
+
+👉 [Crea tu cuenta en Kraken](https://invite.kraken.com/JDNW/nmlddl67)
 
 ---
 
-## Resumen: los puntos clave del halving
+*Aviso de afiliado: este artículo contiene enlaces de afiliado a Kraken. Si usas estos enlaces, recibimos una pequeña comisión sin coste adicional para ti. Solo recomendamos servicios que consideramos de calidad.*
 
-- Bitcoin tiene un suministro máximo de **21 millones de unidades**.
-- Cada ~4 años, la recompensa a los mineros se **divide entre dos**.
-- Esto reduce la velocidad a la que se crean nuevos BTC.
-- Históricamente, los halvings han precedido periodos de **apreciación del precio**.
-- El próximo halving está previsto para **2028**.
-
----
-
-## ¿Quieres empezar a comprar Bitcoin?
-
-Si este artículo te ha despertado el interés por invertir en Bitcoin, el primer paso es elegir un exchange de confianza. Yo uso y recomiendo **Kraken**, una plataforma con sede en Europa, con altos estándares de seguridad y disponible en español.
-
-👉 [Crea tu cuenta en Kraken](https://invite.kraken.com/JDNW/nmlddl67) y compra tus primeros satoshis de forma segura.
-
----
-
-*Aviso de transparencia: el enlace anterior es un enlace de afiliado. Si te registras a través de él, puedo recibir una comisión sin coste adicional para ti. Esto nos ayuda a mantener el blog y seguir publicando contenido gratuito.*
-
-*Aviso legal: este artículo tiene únicamente fines informativos y educativos. No constituye asesoramiento financiero ni una recomendación de inversión. Invertir en criptomonedas conlleva riesgos; consulta a un asesor financiero antes de tomar decisiones de inversión.*
+*Este contenido es meramente informativo y no constituye asesoramiento financiero. Invertir en criptomonedas conlleva riesgos.*

@@ -1,110 +1,163 @@
 ---
 layout: post
-title: "Cómo comprar Cardano (ADA) en Kraken: guía paso a paso para principiantes"
-seo_title: "Cómo comprar Cardano (ADA) en Kraken: guía paso a paso"
+title: "Cómo comprar Cardano (ADA) en Kraken (2026): compra, staking y retiro"
 date: 2026-05-27 09:00:00 +0200
+last_modified_at: 2026-12-09
 categories: [guia]
-tags: [kraken, cardano, ada, comprar, afiliado]
-author: Yukio Mizuta
+tags: [cardano, ada, kraken, guia, comprar-cripto, staking, espana, mexico]
+description: "Compra ADA en Kraken desde España o México, decide si hacer staking en Kraken o desde tu wallet y retira tu Cardano sin errores. Incluye el requisito de DRep."
 image: /assets/images/como-comprar-cardano-en-kraken.webp
-description: "Aprende a comprar Cardano (ADA) en Kraken paso a paso. Guía completa para principiantes con consejos de seguridad y enlace de registro con ventajas exclusivas."
+author: Yukio Mizuta
 faq:
-  - question: "¿Qué es Cardano (ADA)?"
-    answer: "Cardano es una blockchain de tercera generación creada por Charles Hoskinson, cofundador de Ethereum. ADA es su criptomoneda nativa, usada para pagar comisiones en la red, hacer staking y participar en la gobernanza del protocolo. Se distingue por estar construida sobre investigación académica revisada por pares."
-  - question: "¿Es seguro comprar ADA en Kraken?"
-    answer: "Sí. Kraken es uno de los exchanges más antiguos y regulados del mundo, fundado en 2011. Nunca ha sufrido un hackeo significativo y cuenta con medidas de seguridad avanzadas como autenticación en dos pasos y cifrado de fondos."
-  - question: "¿Cuánto cuesta comprar Cardano en Kraken?"
-    answer: "Las comisiones de Kraken para comprar ADA varían según el volumen mensual operado, pero para usuarios nuevos suelen estar entre el 0,25% y el 0,40% por operación. El depósito por transferencia SEPA es gratuito para usuarios europeos. Desde Latinoamérica, el depósito por tarjeta puede añadir una comisión adicional de entre el 1,5% y el 3,5%."
-  - question: "¿Cuánto es el mínimo para comprar ADA en Kraken?"
-    answer: "El mínimo por operación en Kraken es de aproximadamente 10 USD o su equivalente en tu moneda local. No necesitas comprar una cantidad entera de ADA."
-  - question: "¿Puedo comprar Cardano en Kraken desde España o Latinoamérica?"
-    answer: "Sí. Kraken está disponible en España y en la mayoría de países de Latinoamérica. Desde España y Europa puedes depositar euros por transferencia SEPA sin comisión. Desde Latinoamérica las opciones más comunes son tarjeta de crédito o débito y transferencia bancaria internacional SWIFT. También puedes comprar otra cripto en un exchange local y depositarla en Kraken."
+  - question: "¿Cómo deposito dinero en Kraken desde España o desde México?"
+    answer: "Desde España y el resto de Europa, con transferencia SEPA en euros, que no tiene comisión de depósito aunque puede tardar 1-2 días hábiles; la tarjeta es instantánea pero tiene comisión. Desde México, con transferencia SPEI en pesos desde una cuenta a tu nombre: Kraken convierte los pesos a dólares automáticamente y el depósito mínimo es de 150 MXN."
   - question: "¿Puedo hacer staking de ADA en Kraken?"
-    answer: "Sí. Kraken ofrece la posibilidad de hacer staking de ADA directamente desde la plataforma y ganar recompensas sin necesidad de gestionar una wallet propia ni un nodo. Es una opción cómoda aunque con menor rendimiento que el staking nativo en la red Cardano."
+    answer: "Sí, en los países donde Kraken ofrece staking. Es flexible (puedes retirarlo cuando quieras) y Kraken se encarga de todo, pero el rendimiento es algo menor que el del staking desde tu propia wallet porque Kraken cobra una comisión sobre las recompensas. Consulta en Kraken el porcentaje actual, que varía."
+  - question: "¿Qué es mejor, hacer staking en Kraken o desde mi wallet?"
+    answer: "Desde tu wallet: en Cardano tus ADA nunca salen de tu wallet, no hay periodo de bloqueo y te quedas las recompensas completas del pool. Kraken es más cómodo si no quieres gestionar una wallet, pero dependes del exchange."
+  - question: "¿Por qué mi wallet de Cardano me pide elegir un DRep?"
+    answer: "Desde la actualización de gobernanza de Cardano, para retirar las recompensas de staking tienes que delegar tu voto: a un representante (DRep), o elegir «abstenerse» o «no confianza». No afecta a tu pool ni a tus recompensas, que se siguen acumulando. Hay una propuesta (CIP-181) para eliminar este requisito."
+  - question: "¿Tengo que pagar impuestos por comprar Cardano?"
+    answer: "Comprar no genera impuestos por sí solo. En España tributas cuando vendes o cambias ADA por otra cripto con ganancia, y las recompensas de staking también tributan. En México las ganancias también pueden tributar. En ambos casos, consulta con un asesor fiscal."
 ---
 
-Si ya has leído nuestra guía sobre [qué es Cardano](/2026/05/22/que-es-cardano/), probablemente te estés preguntando cómo dar el siguiente paso y comprar ADA. En esta guía te explico cómo hacerlo en Kraken, uno de los exchanges más seguros y con mayor trayectoria del mercado, disponible tanto en España y Europa como en Latinoamérica.
+Cardano es una de las grandes blockchains de prueba de participación, y su token ADA tiene una ventaja que pocos aprovechan bien: el **staking** sin bloquear tus fondos. Si ya sabes [qué es Cardano]({% post_url 2026-05-22-que-es-cardano %}) y [en qué se diferencia de Bitcoin]({% post_url 2026-05-25-bitcoin-vs-cardano %}), toca la parte práctica. En esta guía te explicamos cómo comprar ADA en Kraken **paso a paso desde España y desde México**, si te conviene más el staking en Kraken o desde tu wallet, y el paso de gobernanza que hoy te pide Cardano para cobrar tus recompensas.
 
 <!--more-->
 
-> **Aviso de afiliado:** Este artículo contiene enlaces de afiliado a Kraken. Si abres una cuenta o compras a través de ellos, recibimos una pequeña comisión sin coste adicional para ti. Esto nos ayuda a mantener el blog. Gracias por tu apoyo. 🙏
+> **Aviso de afiliado:** Este artículo contiene enlaces de afiliado a Kraken, Trezor y Keystone. Si abres una cuenta o compras a través de ellos, recibimos una pequeña comisión sin coste adicional para ti. Esto nos ayuda a mantener el blog. Gracias por tu apoyo. 🙏
 
-## ¿Por qué comprar ADA en Kraken?
+## Por qué Kraken para comprar ADA
 
-Kraken es un exchange fundado en 2011, con más de una década de operación sin hackeos significativos. Entre sus ventajas destacan:
+Kraken opera desde 2011 y tiene presencia regulatoria en Europa, Latinoamérica, EE. UU. y Canadá. Para comprar ADA tiene tres ventajas claras:
 
-- **Regulación en Europa y Estados Unidos** — opera bajo supervisión de autoridades financieras en múltiples países.
-- **Depósito SEPA gratuito** — si estás en España o Europa, puedes ingresar euros sin pagar comisión.
-- **Staking de ADA disponible** — puedes ganar recompensas sobre tu Cardano sin salir de la plataforma.
-- **Comisiones competitivas** — entre las más bajas del mercado para usuarios nuevos.
-- **Interfaz en español** — disponible tanto en web como en la app móvil.
+- **Pares directos** contra euro y dólar.
+- **Depósitos en moneda local**: SEPA en euros desde España y Europa, SPEI en pesos desde México.
+- **Staking flexible de ADA** en los países donde está disponible, sin periodos de bloqueo.
 
-Si aún no tienes cuenta, puedes abrirla aquí: [Registrarse en Kraken](https://invite.kraken.com/JDNW/2bz45mfj)
+## Paso 1: Crea tu cuenta
 
-## Paso 1: Crea tu cuenta en Kraken
+Entra en Kraken a través de este enlace:
 
-Ve a [Kraken](https://invite.kraken.com/JDNW/2bz45mfj) y haz clic en **"Crear cuenta"**. Necesitarás un correo electrónico y una contraseña segura.
+👉 [**Registrarse en Kraken**](https://invite.kraken.com/JDNW/nmlddl67)
 
-Una vez registrado, recibirás un email de verificación. Confírmalo antes de continuar.
+Regístrate con tu email y una contraseña robusta, mejor generada con un gestor de contraseñas. Activa la autenticación de dos factores (2FA) antes de depositar nada: es la primera defensa de tu cuenta.
 
-## Paso 2: Verifica tu identidad (KYC)
+## Paso 2: Verifica tu identidad
 
-Para poder depositar fondos y operar, Kraken exige verificar tu identidad. Es un proceso regulado por ley que normalmente tarda entre unos minutos y 48 horas.
+Kraken pide verificación de identidad (KYC) para depositar y comprar. Lo que te pedirán depende de dónde vivas:
 
-Necesitarás:
+- **España y resto de Europa:** DNI o pasaporte y una foto. Suele resolverse en minutos.
+- **México:** INE o pasaporte, y tu **CURP o RFC**, que también necesitarás para depositar pesos.
+- **Resto de Latinoamérica:** documento de identidad y, en algunos países, un comprobante de domicilio.
+- **EE. UU. y Canadá:** además de la documentación estándar, en EE. UU. piden el SSN o ITIN; en Canadá, según la provincia, puede que debas indicar tu categoría de inversor, lo que puede limitar cuánto ADA puedes comprar.
 
-- **Documento de identidad** (pasaporte, DNI, cédula nacional o permiso de conducir según tu país)
-- **Un selfie** con el documento
+## Paso 3: Deposita fondos
 
-Ve a tu perfil → **Verificación** y sigue los pasos. Una vez aprobado, podrás depositar fondos.
+### Desde España y el resto de Europa
 
-## Paso 3: Deposita fondos en tu cuenta
+- **Transferencia SEPA:** sin comisión de depósito. Tarda normalmente 1-2 días hábiles. Es la mejor opción si no tienes prisa.
+- **Tarjeta:** instantánea, pero con comisión. Útil para una primera compra pequeña.
 
-Con la cuenta verificada, ve a **Finanzas → Depositar** y elige tu moneda.
+### Desde México
 
-**Desde España y Europa:** La opción más económica es la **transferencia SEPA en euros**, que no tiene comisión en Kraken. Solo necesitas hacer una transferencia bancaria normal a la cuenta que te indica Kraken con tu código de referencia. El dinero suele llegar en **1 a 2 días hábiles**.
+- **Transferencia SPEI en pesos:** desde la app de tu banco, con una cuenta **a tu nombre** (la CLABE tiene que estar registrada con tu CURP o RFC). El depósito mínimo es de **150 MXN** y suele llegar en unos minutos.
+- **Ojo:** Kraken **convierte automáticamente tus pesos a dólares (USD)** al recibirlos, así que comprarás ADA con el par ADA/USD. Kraken te muestra el tipo de cambio antes de confirmar.
 
-**Desde Latinoamérica:** Puedes depositar usando **tarjeta de crédito o débito** (disponible en la mayoría de países, con comisión de entre 1,5% y 3,5%) o mediante **transferencia SWIFT**. Otra opción es comprar una cripto estable como USDT en un exchange local y depositarla directamente en Kraken sin necesidad de transferencia bancaria internacional.
+### Desde otros países
 
-## Paso 4: Compra Cardano (ADA)
+En el resto de Latinoamérica los métodos cambian según el país. Si no hay depósito local, una alternativa habitual es depositar **USDC** desde otra plataforma y cambiarlo por ADA dentro de Kraken. Te explicamos cómo en nuestra guía para [comprar USDC en Kraken]({% post_url 2026-07-17-como-comprar-usdc-en-kraken %}).
 
-Una vez tengas fondos en tu cuenta:
+## Paso 4: Compra ADA (y elige cómo pagar menos)
 
-1. Ve a **Comprar cripto** o busca el mercado **ADA/EUR** (o **ADA/USD** si depositaste en dólares)
-2. Introduce la cantidad en tu moneda que quieres invertir
-3. Elige **Orden de mercado** si quieres comprar al precio actual, o **Orden límite** si prefieres fijar un precio máximo
-4. Revisa el resumen de la operación y confirma
+Kraken te da dos formas de comprar con la misma cuenta y el mismo saldo:
 
-Si usas una orden de mercado, tendrás tu ADA disponible en segundos. Si usas una orden límite, la compra se ejecutará automáticamente cuando el precio alcance el valor que hayas fijado, lo que puede tardar minutos, horas o no ejecutarse si el precio nunca llega a ese nivel.
+| | Compra rápida (app de Kraken) | Kraken Pro |
+| --- | --- | --- |
+| **Facilidad** | Muy sencilla: eliges importe y confirmas | Requiere entender las órdenes |
+| **Coste** | El precio incluye un margen | Comisiones de trading más bajas |
+| **Ideal para** | Primera compra o importes pequeños | Compras frecuentes o importes grandes |
 
-## Paso 5 (opcional): Haz staking de tu ADA
+**Con la compra rápida:** busca «Cardano», introduce el importe en EUR o USD, revisa cuánto ADA recibirás y confirma.
 
-Una de las ventajas de Cardano es que permite hacer **staking** — es decir, poner tus ADA a trabajar para validar transacciones en la red y recibir recompensas a cambio.
+**Con Kraken Pro:** busca el par **ADA/EUR** o **ADA/USD** y elige el tipo de orden:
 
-Kraken facilita este proceso sin que tengas que gestionar nada técnico:
+- **Orden de mercado:** compras al precio actual, al instante.
+- **Orden límite:** fijas tú el precio y la orden se ejecuta solo si el mercado llega a él. Suele tener la comisión más baja, a cambio de esperar.
 
-1. Ve a **Ganar** o **Staking** en el menú de Kraken
-2. Busca **ADA** en la lista de activos disponibles
-3. Activa el staking con un solo clic
+## Paso 5: Decide dónde hacer staking
 
-Las recompensas se acreditan automáticamente en tu cuenta. Ten en cuenta que Kraken aplica una comisión sobre las recompensas de staking, por lo que el rendimiento efectivo será algo menor que el staking nativo en la red Cardano.
+Con ADA puedes ganar recompensas por ayudar a asegurar la red. Tienes dos caminos:
 
-## ¿Debo guardar mi ADA en Kraken o en una wallet propia?
+| | Staking en Kraken | Staking desde tu wallet |
+| --- | --- | --- |
+| **Dónde están tus ADA** | En Kraken | En tu wallet, nunca salen de ella |
+| **Bloqueo** | Flexible | Ninguno: puedes gastar tus ADA cuando quieras |
+| **Rendimiento** | Algo menor (Kraken cobra una comisión) | Las recompensas completas del pool |
+| **Dificultad** | Un clic | Elegir un pool y firmar una transacción |
+| **Disponibilidad** | Según tu país | En todo el mundo |
 
-Si vas a operar con frecuencia o quieres aprovechar el staking de Kraken, dejarlo en el exchange es cómodo. Pero si piensas guardar ADA a largo plazo, te recomiendo transferirlo a una **wallet propia**.
+**En Kraken:** ve a la sección de **Ganar** (*Earn*), busca ADA y actívalo. Kraken muestra el porcentaje anual actual, que varía con la red.
 
-Con una wallet propia, las claves privadas son tuyas y nadie más puede acceder a tus fondos. Además, con una wallet compatible con Cardano puedes hacer staking directamente en la red y obtener un rendimiento algo superior.
+**Desde tu wallet:** en Cardano el staking es especialmente sencillo y seguro. **Delegas tus ADA a un pool, pero siguen en tu wallet**: no se bloquean ni se mueven, y puedes cambiar de pool cuando quieras. Lo haces desde wallets como Lace, Eternl o Yoroi, y también con una wallet de hardware conectada a ellas.
 
-> Puedes leer nuestra guía de [mejores wallets de Bitcoin para principiantes](/2026/04/13/Mejores-Wallets-de-Bitcoin-en-2026-Guia-para-Principiantes/) para entender los diferentes tipos de wallets disponibles.
+### El paso de gobernanza: elegir un DRep
+
+Desde que Cardano activó su gobernanza on-chain, **para retirar tus recompensas de staking tienes que delegar tu voto**. Tienes tres opciones:
+
+- **Delegar a un DRep** (representante) que vote en tu nombre en las propuestas de la red.
+- **Abstenerte.**
+- **Votar «no confianza».**
+
+No afecta a tu pool ni a cuánto ganas: las recompensas se siguen acumulando aunque no elijas nada, solo no podrás retirarlas hasta hacerlo. La mayoría de wallets te lo piden en una pantalla aparte. Hay una propuesta de mejora, la CIP-181, para eliminar este requisito, así que conviene revisarlo si lees esto más adelante.
+
+## Paso 6: Retira tu ADA a tu propia wallet
+
+### Cómo hacer el retiro
+
+1. En tu wallet, pulsa «Recibir» y **copia** la dirección. Las direcciones de Cardano empiezan por **addr1** y son largas. Nunca la escribas a mano.
+2. En Kraken, ve a **Retirar** y elige **ADA**.
+3. Pega la dirección y comprueba que coincide **entera**, no solo el principio y el final: hay estafas que generan direcciones parecidas.
+4. **Haz un envío de prueba** con una cantidad pequeña, confirma que llega y después envía el resto.
+
+> 💡 **Ojo con las direcciones «stake1».** En Cardano también existen direcciones de staking, que empiezan por **stake1**. Esas no sirven para recibir ADA: usa siempre la dirección **addr1** de la pantalla «Recibir».
+
+### Qué wallet usar
+
+- **Para el día a día y el staking:** Lace, Eternl o Yoroi, wallets de Cardano con staking y selección de DRep integrados.
+- **Para guardar a largo plazo:** una wallet de hardware.
+  - **[Trezor](https://affil.trezor.io/SH13Y):** admite Cardano y su staking desde Trezor Suite. El Trezor Safe 3 es una buena opción para empezar.
+  - **[Keystone](https://keyst.one/?rfsn=6408359.378bf2&utm_source=refersion&utm_medium=affiliate&utm_campaign=6408359.378bf2):** wallet air-gapped por defecto (firma vía código QR); su modelo 3 Pro también habilita firmar por USB si lo prefieres, aunque el modo air-gapped es el más seguro. Funciona conectada a wallets de Cardano como Eternl.
+
+Te explicamos las diferencias entre wallets de hardware en nuestra guía de [mejores wallets]({% post_url 2026-04-13-Mejores-Wallets-de-Bitcoin-en-2026-Guia-para-Principiantes %}).
+
+## Errores comunes al comprar ADA (y cómo evitarlos)
+
+- **Enviar a una dirección stake1.** Para recibir ADA, siempre addr1.
+- **Creer que el staking bloquea tus ADA.** En Cardano, desde tu wallet, no: puedes moverlos cuando quieras.
+- **No elegir DRep y pensar que no ganas nada.** Las recompensas se acumulan igual; solo necesitas elegir para retirarlas.
+- **Depositar desde una cuenta bancaria que no es tuya.** En México, Kraken solo acepta SPEI desde una CLABE asociada a tu CURP o RFC; en Europa, la cuenta debe estar a tu nombre.
+- **Comprar siempre con la compra rápida.** Para importes grandes, Kraken Pro te ahorra dinero.
+
+## ¿Y los impuestos?
+
+Comprar ADA no genera impuestos por sí solo. Lo que tributa es la **ganancia** cuando vendes, o cuando cambias ADA por otra criptomoneda.
+
+- **España:** las ganancias se declaran en la base del ahorro del IRPF, y cambiar una cripto por otra también cuenta como venta. Las **recompensas de staking** también tributan. Si tienes más de 50.000 € en criptomonedas en exchanges extranjeros, puede que debas presentar el **Modelo 721**.
+- **México:** las ganancias por la venta de criptomonedas también pueden tributar ante el SAT.
+
+Las normas cambian y dependen de tu situación, así que consulta con un asesor fiscal o contador. Guarda el historial de operaciones y de recompensas de Kraken: lo necesitarás.
 
 ## Conclusión
 
-Comprar Cardano en Kraken es un proceso sencillo que cualquier persona puede completar en menos de una hora, incluso sin experiencia previa. Los pasos son los mismos que para cualquier otra criptomoneda: crear cuenta, verificar identidad, depositar fondos y comprar.
+Comprar ADA en Kraken es sencillo desde España, México o el resto de Latinoamérica. Deposita por SEPA o SPEI, compra con la compra rápida o con Kraken Pro, y decide dónde hacer staking: en Kraken si quieres comodidad, o desde tu propia wallet si quieres el rendimiento completo sin soltar tus claves. Y si tu wallet te pide un DRep, ya sabes por qué.
 
-Si esta guía te ha sido útil, puedes apoyar el blog usando el enlace de afiliado para registrarte en Kraken:
+¿Quieres seguir explorando? Tienes todas nuestras guías en el [índice de criptomonedas](/criptomonedas/).
 
-👉 [Abrir cuenta en Kraken](https://invite.kraken.com/JDNW/nmlddl67)
+¿Listo para empezar? Puedes abrir tu cuenta en [Kraken usando este enlace](https://invite.kraken.com/JDNW/nmlddl67).
 
 ---
 
-*Este artículo tiene fines exclusivamente educativos y no constituye asesoramiento financiero. Invertir en criptomonedas conlleva riesgos. Invierte solo lo que estés dispuesto a perder.*
+*Aviso de afiliado: este artículo contiene enlaces de afiliado a Kraken, Trezor y Keystone. Si usas estos enlaces, recibimos una pequeña comisión sin coste adicional para ti. Solo recomendamos servicios que consideramos de calidad.*
+
+*Este contenido es meramente informativo y no constituye asesoramiento financiero ni fiscal. Invertir en criptomonedas conlleva riesgos.*

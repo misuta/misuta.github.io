@@ -1,135 +1,148 @@
 ---
 layout: post
-title: "Cómo comprar Litecoin (LTC) en Kraken: guía paso a paso"
-description: "Aprende cómo comprar Litecoin en Kraken de forma segura y sencilla. Guía completa para principiantes en España, Europa y Latinoamérica."
+title: "Cómo comprar Litecoin (LTC) en Kraken (2026): desde España y México"
 date: 2026-05-18 09:00:00 +0200
-categories: [guias, kraken]
-tags: [litecoin, LTC, kraken, comprar criptomonedas, guía principiantes]
+last_modified_at: 2026-12-09
+categories: [guia]
+tags: [litecoin, ltc, kraken, guia, comprar-cripto, espana, mexico]
+description: "Compra Litecoin en Kraken en 5 pasos: SEPA desde España, SPEI desde México, compra rápida o Kraken Pro, cómo retirar LTC sin perderlo y por qué evitar MWEB."
 image: /assets/images/como-comprar-litecoin-en-kraken.webp
 author: Yukio Mizuta
+faq:
+  - question: "¿Cómo deposito dinero en Kraken desde España o desde México?"
+    answer: "Desde España y el resto de Europa, con transferencia SEPA en euros, que no tiene comisión de depósito aunque puede tardar 1-2 días hábiles; la tarjeta es instantánea pero tiene comisión. Desde México, con transferencia SPEI en pesos desde una cuenta a tu nombre: Kraken convierte los pesos a dólares automáticamente y el depósito mínimo es de 150 MXN."
+  - question: "¿Puedo enviar LTC a Kraken desde una dirección MWEB?"
+    answer: "No. Kraken no acredita los depósitos de Litecoin enviados por MWEB (MimbleWimble Extension Blocks), la función de privacidad opcional de Litecoin, y esos fondos pueden perderse. Envía siempre desde una dirección normal de Litecoin."
+  - question: "¿Es mejor la compra rápida o Kraken Pro?"
+    answer: "La compra rápida es la forma más sencilla, pero su precio incluye un margen. Kraken Pro usa la misma cuenta y el mismo saldo, y te permite comprar con órdenes de mercado o límite pagando comisiones de trading más bajas. Si vas a comprar a menudo o cantidades grandes, compensa aprender a usar Kraken Pro."
+  - question: "¿Dónde guardo mis Litecoin?"
+    answer: "Para cantidades pequeñas o si vas a vender pronto, puedes dejarlos en Kraken. Para guardarlos a largo plazo, lo más seguro es una wallet de hardware: Trezor admite Litecoin desde Trezor Suite y Keystone lo admite con su firmware multimoneda."
+  - question: "¿Tengo que pagar impuestos por comprar Litecoin?"
+    answer: "Comprar no genera impuestos por sí solo. En España tributas cuando vendes o cambias LTC por otra cripto con ganancia, y si tienes más de 50.000 € en cripto en exchanges extranjeros puede que debas presentar el Modelo 721. En México las ganancias también pueden tributar. En ambos casos, consulta con un asesor fiscal."
 ---
 
-> **Nota de transparencia:** Este artículo contiene enlaces de afiliado a Kraken, Trezor y Keystone. Si te registras o compras a través de ellos, puedo recibir una comisión sin coste adicional para ti. Esto nos ayuda a seguir creando contenido educativo gratuito.
-
-Litecoin (LTC) es una de las criptomonedas más veteranas y consolidadas del mercado. Creada en 2011 por Charlie Lee, fue diseñada para ser más rápida y accesible que Bitcoin, y sigue siendo una de las opciones preferidas por muchos inversores en España, Europa y Latinoamérica.
-
-En esta guía te explico cómo comprar Litecoin en Kraken, uno de los exchanges más seguros y con mayor trayectoria del mundo.
+Litecoin es una de las criptomonedas más veteranas: funciona desde 2011 y está pensada para pagos rápidos y baratos. Si ya sabes [qué es Litecoin]({% post_url 2026-05-15-que-es-litecoin %}) y [en qué se diferencia de Bitcoin]({% post_url 2026-05-20-bitcoin-vs-litecoin %}), toca la parte práctica. En esta guía te explicamos cómo comprar LTC en Kraken **paso a paso desde España y desde México**, cómo pagar menos al comprar y cómo retirarlo a tu wallet sin caer en el error que hace perder Litecoin en los exchanges: los envíos por MWEB.
 
 <!--more-->
 
 > **Aviso de afiliado:** Este artículo contiene enlaces de afiliado a Kraken, Trezor y Keystone. Si abres una cuenta o compras a través de ellos, recibimos una pequeña comisión sin coste adicional para ti. Esto nos ayuda a mantener el blog. Gracias por tu apoyo. 🙏
 
----
+## Por qué Kraken para comprar Litecoin
 
-## ¿Por qué comprar Litecoin en Kraken?
+Kraken opera desde 2011, el mismo año en que nació Litecoin, y tiene presencia regulatoria en Europa, Latinoamérica, EE. UU. y Canadá. Para comprar LTC tiene tres ventajas claras:
 
-Kraken es una de las plataformas de intercambio de criptomonedas más respetadas desde su fundación en 2011. Entre sus ventajas destacan:
+- **Pares directos** contra euro y dólar.
+- **Depósitos en moneda local**: SEPA en euros desde España y Europa, SPEI en pesos desde México.
+- **Reglas claras para los retiros**: te indica qué tipo de dirección acepta, algo importante con Litecoin, como verás en el paso 5.
 
-- **Alta seguridad:** Kraken nunca ha sufrido un hackeo importante y tiene un historial impecable.
-- **Regulado:** Opera bajo estrictos marcos regulatorios en Europa y otras regiones.
-- **Comisiones competitivas:** Sus tarifas se encuentran entre las más bajas del sector.
-- **Soporte en español:** Ideal para usuarios en España y Latinoamérica.
-- **Amplia liquidez:** Puedes comprar y vender LTC sin problemas de mercado.
+## Paso 1: Crea tu cuenta
 
----
+Entra en Kraken a través de este enlace:
 
-## Paso 1: Crea tu cuenta en Kraken
+👉 [**Registrarse en Kraken**](https://invite.kraken.com/JDNW/nmlddl67)
 
-Lo primero es registrarte en la plataforma. Es un proceso rápido y gratuito.
+Regístrate con tu email y una contraseña robusta, mejor generada con un gestor de contraseñas. Activa la autenticación de dos factores (2FA) antes de depositar nada: es la primera defensa de tu cuenta.
 
-👉 [Regístrate en Kraken aquí](https://invite.kraken.com/JDNW/nmlddl67)
+## Paso 2: Verifica tu identidad
 
-Durante el registro necesitarás:
+Kraken pide verificación de identidad (KYC) para depositar y comprar. Lo que te pedirán depende de dónde vivas:
 
-- Una dirección de correo electrónico válida
-- Una contraseña segura
-- Aceptar los términos y condiciones
+- **España y resto de Europa:** DNI o pasaporte y una foto. Suele resolverse en minutos.
+- **México:** INE o pasaporte, y tu **CURP o RFC**, que también necesitarás para depositar pesos.
+- **Resto de Latinoamérica:** documento de identidad y, en algunos países, un comprobante de domicilio.
+- **EE. UU. y Canadá:** además de la documentación estándar, en EE. UU. piden el SSN o ITIN; en Canadá, según la provincia, puede que debas indicar tu categoría de inversor.
 
-Recibirás un correo de confirmación. Haz clic en el enlace para activar tu cuenta.
+## Paso 3: Deposita fondos
 
----
+### Desde España y el resto de Europa
 
-## Paso 2: Verifica tu identidad (KYC)
+- **Transferencia SEPA:** sin comisión de depósito. Tarda normalmente 1-2 días hábiles. Es la mejor opción si no tienes prisa.
+- **Tarjeta:** instantánea, pero con comisión. Útil para una primera compra pequeña.
 
-Para poder comprar criptomonedas en Kraken, es necesario completar el proceso de verificación de identidad, conocido como KYC (*Know Your Customer*). Esto es obligatorio por regulación en Europa y la mayoría de países de Latinoamérica.
+### Desde México
 
-Para el nivel básico necesitarás:
+- **Transferencia SPEI en pesos:** desde la app de tu banco, con una cuenta **a tu nombre** (la CLABE tiene que estar registrada con tu CURP o RFC). El depósito mínimo es de **150 MXN** y suele llegar en unos minutos.
+- **Ojo:** Kraken **convierte automáticamente tus pesos a dólares (USD)** al recibirlos, así que comprarás LTC con el par LTC/USD. Kraken te muestra el tipo de cambio antes de confirmar.
 
-- **Nombre completo y fecha de nacimiento**
-- **País de residencia**
-- **Número de teléfono**
-- **Documento de identidad** (DNI, pasaporte o documento nacional según tu país)
+### Desde otros países
 
-La verificación suele completarse en cuestión de minutos para documentos estándar. Una vez aprobada, ya puedes empezar a operar.
+En el resto de Latinoamérica los métodos cambian según el país. Si no hay depósito local, una alternativa habitual es depositar **USDC** desde otra plataforma y cambiarlo por LTC dentro de Kraken. Te explicamos cómo en nuestra guía para [comprar USDC en Kraken]({% post_url 2026-07-17-como-comprar-usdc-en-kraken %}).
 
----
+## Paso 4: Compra LTC (y elige cómo pagar menos)
 
-## Paso 3: Deposita fondos en tu cuenta
+Kraken te da dos formas de comprar con la misma cuenta y el mismo saldo:
 
-Antes de comprar Litecoin necesitas fondos en tu cuenta. Kraken acepta varios métodos de depósito:
+| | Compra rápida (app de Kraken) | Kraken Pro |
+| --- | --- | --- |
+| **Facilidad** | Muy sencilla: eliges importe y confirmas | Requiere entender las órdenes |
+| **Coste** | El precio incluye un margen | Comisiones de trading más bajas |
+| **Ideal para** | Primera compra o importes pequeños | Compras frecuentes o importes grandes |
 
-| Método | Disponibilidad | Tiempo | Comisión |
-|---|---|---|---|
-| Transferencia bancaria (SEPA) | Europa | 1–2 días hábiles | Gratuita |
-| Tarjeta de débito/crédito | Global | Inmediato | ~1.5% |
-| Transferencia wire | Global | 2–5 días | Variable |
-| Criptomonedas | Global | ~10–30 min | Red |
+**Con la compra rápida:** busca «Litecoin», introduce el importe en EUR o USD, revisa cuánto LTC recibirás y confirma.
 
-Para usuarios en España y Europa, la **transferencia SEPA** es la opción más económica. Para usuarios en Latinoamérica, la tarjeta de crédito o el depósito en criptomonedas suelen ser las alternativas más prácticas.
+**Con Kraken Pro:** busca el par **LTC/EUR** o **LTC/USD** y elige el tipo de orden:
 
-Para depositar, ve a **Fondos → Depositar**, selecciona tu moneda (EUR, USD, etc.) y sigue las instrucciones según el método elegido.
+- **Orden de mercado:** compras al precio actual, al instante.
+- **Orden límite:** fijas tú el precio y la orden se ejecuta solo si el mercado llega a él. Suele tener la comisión más baja, a cambio de esperar.
 
----
+> 💡 **Compras periódicas:** Kraken permite programar compras recurrentes (diarias, semanales o mensuales). Es una forma sencilla de hacer DCA sin estar pendiente del precio.
 
-## Paso 4: Compra Litecoin (LTC)
+## Paso 5: Retira tu LTC a tu propia wallet
 
-Con los fondos ya disponibles en tu cuenta, es momento de comprar LTC.
+Si vas a mantener LTC a largo plazo, lo más seguro es tenerlo en una wallet cuyas claves controles tú. Con Litecoin hay un detalle que no tienen otras criptos: **MWEB**.
 
-1. En el menú principal, haz clic en **Comprar Criptomonedas** o ve a **Comerciar → Mercados**.
-2. Busca el par **LTC/EUR** o **LTC/USD** según tu moneda depositada.
-3. Elige el tipo de orden:
-   - **Orden de mercado:** Compra al precio actual de forma inmediata. Ideal para principiantes.
-   - **Orden limitada:** Estableces el precio al que quieres comprar. Más control, pero puede que no se ejecute de inmediato.
-4. Introduce el importe en euros (o dólares) que deseas invertir, o la cantidad de LTC que quieres adquirir.
-5. Revisa el resumen de la operación (precio, comisión, total).
-6. Confirma la compra.
+### Qué es MWEB y por qué importa
 
-¡Listo! Tu Litecoin aparecerá en tu cartera de Kraken en cuestión de segundos.
+MWEB (*MimbleWimble Extension Blocks*) es una función de privacidad **opcional** de Litecoin, activa desde 2022, que oculta los importes de las transacciones. Algunas wallets la ofrecen como una «cuenta privada» con direcciones que empiezan por **ltcmweb1**.
 
----
+El problema: los exchanges regulados no la admiten. **Kraken no acredita los depósitos de LTC enviados por MWEB, y esos fondos pueden perderse.** Por eso:
 
-## Paso 5: Asegura tus Litecoin (opcional pero recomendado)
+- **Para enviar LTC a Kraken**, usa siempre tu saldo normal de Litecoin, nunca el saldo MWEB de tu wallet.
+- **Para retirar desde Kraken**, usa una dirección normal de tu wallet, que empieza por **ltc1**, **L** o **M**.
 
-Si planeas mantener tu LTC a largo plazo, considera transferirlo a una **cartera externa** (wallet) que controles tú. Las opciones más populares son:
+### Cómo hacer el retiro
 
-- **[Trezor](https://affil.trezor.io/SH13Y)** o **[Keystone](https://keyst.one/?rfsn=6408359.378bf2&utm_source=refersion&utm_medium=affiliate&utm_campaign=6408359.378bf2)** (hardware wallets): La opción más segura para grandes cantidades.
-- **Exodus o Trust Wallet** (software wallets): Fáciles de usar y gratuitas.
+1. En tu wallet, pulsa «Recibir» en tu cuenta de Litecoin y **copia** la dirección. Nunca la escribas a mano.
+2. En Kraken, ve a **Retirar** y elige **LTC**.
+3. Pega la dirección y comprueba que coincide **entera**, no solo el principio y el final: hay estafas que generan direcciones parecidas.
+4. **Haz un envío de prueba** con una cantidad pequeña, confirma que llega y después envía el resto.
 
-Recuerda la regla de oro del mundo cripto: **"Not your keys, not your coins"**. Si el exchange sufre algún problema, tener tus propias claves privadas te protege.
+Litecoin genera un bloque cada 2,5 minutos, así que el envío suele confirmarse en pocos minutos y con una comisión baja.
 
----
+### Qué wallet usar
 
-## Consejos para comprar Litecoin de forma inteligente
+- **[Trezor](https://affil.trezor.io/SH13Y):** admite Litecoin desde Trezor Suite. El Trezor Safe 3 es una buena opción para empezar.
+- **[Keystone](https://keyst.one/?rfsn=6408359.378bf2&utm_source=refersion&utm_medium=affiliate&utm_campaign=6408359.378bf2):** wallet air-gapped por defecto (firma vía código QR); su modelo 3 Pro también habilita firmar por USB si lo prefieres, aunque el modo air-gapped es el más seguro. Admite Litecoin con su firmware multimoneda.
 
-- **No inviertas más de lo que puedas permitirte perder.** Las criptomonedas son activos volátiles.
-- **Considera el DCA (Dollar Cost Averaging):** Comprar una cantidad fija de forma periódica reduce el impacto de la volatilidad.
-- **Infórmate sobre la fiscalidad en tu país.** En España y en muchos países de Latinoamérica, las ganancias con criptomonedas están sujetas a impuestos.
-- **Activa la autenticación de dos factores (2FA)** en tu cuenta de Kraken para mayor seguridad.
+Te explicamos las diferencias entre wallets de hardware en nuestra guía de [mejores wallets]({% post_url 2026-04-13-Mejores-Wallets-de-Bitcoin-en-2026-Guia-para-Principiantes %}).
 
----
+## Errores comunes al comprar LTC (y cómo evitarlos)
 
-## ¿Listo para empezar?
+- **Depositar en Kraken desde el saldo MWEB.** Es el error más caro con Litecoin: el depósito no se acredita.
+- **Depositar desde una cuenta bancaria que no es tuya.** En México, Kraken solo acepta SPEI desde una CLABE asociada a tu CURP o RFC; en Europa, la cuenta debe estar a tu nombre.
+- **Comprar siempre con la compra rápida.** Para importes grandes, Kraken Pro te ahorra dinero.
+- **Copiar la dirección del historial.** Copia siempre la dirección desde la pantalla de «Recibir» de tu wallet, no de transacciones anteriores.
+- **Dejarlo todo en el exchange.** Si no tienes tus claves, no controlas tus fondos.
 
-Kraken es una de las plataformas más sólidas y fiables para comprar Litecoin, tanto si estás en España, en el resto de Europa o en Latinoamérica. Su interfaz es intuitiva, sus tarifas son competitivas y su historial de seguridad habla por sí solo.
+## ¿Y los impuestos?
 
-👉 [Abre tu cuenta en Kraken y compra tus primeros Litecoin](https://invite.kraken.com/JDNW/nmlddl67)
+Comprar LTC no genera impuestos por sí solo. Lo que tributa es la **ganancia** cuando vendes, o cuando cambias LTC por otra criptomoneda.
 
----
+- **España:** las ganancias se declaran en la base del ahorro del IRPF, y cambiar una cripto por otra también cuenta como venta. Si tienes más de 50.000 € en criptomonedas en exchanges extranjeros, puede que debas presentar el **Modelo 721**.
+- **México:** las ganancias por la venta de criptomonedas también pueden tributar ante el SAT.
 
+Las normas cambian y dependen de tu situación, así que consulta con un asesor fiscal o contador. Guarda el historial de operaciones de Kraken: lo necesitarás.
 
+## Conclusión
 
-> **Aviso legal:** Este artículo tiene carácter exclusivamente informativo y educativo. No constituye asesoramiento financiero, de inversión ni legal. Invertir en criptomonedas conlleva riesgos significativos, incluida la posible pérdida total del capital invertido. Consulta a un asesor financiero cualificado antes de tomar cualquier decisión de inversión. El autor no se hace responsable de las decisiones tomadas basándose en este contenido.
+Comprar Litecoin en Kraken es sencillo desde España, México o el resto de Latinoamérica. Deposita por SEPA o SPEI, compra con la compra rápida o, si quieres pagar menos, con Kraken Pro, y retira tu LTC a una dirección normal de tu wallet. Y recuerda la regla propia de Litecoin: nada de MWEB cuando envías a un exchange.
+
+¿Quieres seguir explorando? Tienes todas nuestras guías en el [índice de criptomonedas](/criptomonedas/).
+
+¿Listo para empezar? Puedes abrir tu cuenta en [Kraken usando este enlace](https://invite.kraken.com/JDNW/nmlddl67).
 
 ---
 
 *Aviso de afiliado: este artículo contiene enlaces de afiliado a Kraken, Trezor y Keystone. Si usas estos enlaces, recibimos una pequeña comisión sin coste adicional para ti. Solo recomendamos servicios que consideramos de calidad.*
+
+*Este contenido es meramente informativo y no constituye asesoramiento financiero ni fiscal. Invertir en criptomonedas conlleva riesgos.*
