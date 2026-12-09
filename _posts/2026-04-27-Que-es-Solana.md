@@ -1,10 +1,11 @@
 ---
 layout: post
-title: "¿Qué es Solana y cómo funciona? Guía completa para principiantes"
-description: "Descubre qué es Solana, cómo funciona su tecnología Proof of History, para qué sirve el token SOL y cómo comprar tu primera SOL paso a paso."
-date: 2026-04-27
+title: "¿Qué es Solana (SOL)? Cómo funciona y qué cambió con Alpenglow"
+description: "Qué es Solana y para qué sirve SOL: cómo funciona, qué cambió con Alpenglow en 2026, los ETF de Solana, su ecosistema, sus riesgos y cómo comprarlo."
+date: 2026-04-27 06:00:00 +0200
+last_modified_at: 2026-12-09
 categories: [educacion]
-tags: [solana, SOL, blockchain, criptomonedas, DeFi, proof-of-history]
+tags: [solana, SOL, blockchain, criptomonedas, DeFi, alpenglow]
 author: Yukio Mizuta
 image: /assets/images/que-es-solana.webp
 redirect_from:
@@ -12,229 +13,129 @@ redirect_from:
   - /criptomonedas/educacion/2026/04/27/Que-es-Solana.html
 faq:
   - question: "¿Qué es Solana?"
-    answer: "Solana es una blockchain de capa 1, lanzada en 2020 por Anatoly Yakovenko, diseñada para procesar miles de transacciones por segundo con comisiones mínimas. Su token nativo es SOL."
-  - question: "¿Qué es el Proof of History?"
-    answer: "El Proof of History (Prueba de Historia) es el mecanismo que usa Solana para ordenar las transacciones en el tiempo. Funciona como un reloj criptográfico: cada evento queda marcado con un sello de tiempo verificable, así los validadores no necesitan coordinarse constantemente para saber qué ocurrió primero. Se combina con Proof of Stake para asegurar la red."
+    answer: "Solana es una blockchain de capa 1, lanzada en 2020 por Anatoly Yakovenko, diseñada para procesar muchas transacciones por segundo con comisiones de fracciones de céntimo. Su token nativo es SOL."
+  - question: "¿Qué es Alpenglow?"
+    answer: "Alpenglow es el nuevo sistema de consenso de Solana, activado en la red principal el 21 de octubre de 2026. Sustituyó al sistema de votación que Solana usaba desde 2020 y está diseñado para que las transacciones queden confirmadas de forma definitiva en alrededor de 150 milisegundos."
+  - question: "¿Hay ETF de Solana?"
+    answer: "Sí. En octubre de 2025 empezaron a cotizar en EE. UU. los primeros ETF al contado de Solana, como el de Bitwise (BSOL) y el de Grayscale (GSOL), que además hacen staking de los SOL que tienen."
   - question: "¿Qué es mejor, Solana o Ethereum?"
-    answer: "Depende del uso. Solana es más rápida y tiene comisiones mucho más bajas. Ethereum tiene el ecosistema más grande y maduro, más validadores y un historial de estabilidad más sólido. Muchos usuarios usan ambas redes según lo que necesiten."
-  - question: "¿Para qué sirve SOL?"
-    answer: "SOL es el token nativo de Solana. Se usa para pagar las comisiones de las transacciones, para hacer staking y ayudar a validar la red a cambio de recompensas, y para participar en la gobernanza del protocolo."
+    answer: "Depende del uso. Solana es más rápida y barata en su propia red. Ethereum tiene el ecosistema más grande, más validadores y un historial de estabilidad más largo, y escala sobre todo mediante capas 2. Muchos usuarios usan las dos."
   - question: "¿Dónde puedo comprar SOL?"
-    answer: "SOL está disponible en los principales exchanges, como Kraken, Coinbase y Binance, accesibles para la comunidad hispana en España, Latinoamérica, EE. UU. y Canadá. Para guardarlo a largo plazo, lo recomendable es moverlo a una wallet propia como Phantom o una hardware wallet."
+    answer: "En exchanges como Kraken, Coinbase o Binance, disponibles para la comunidad hispana en España, Latinoamérica, EE. UU. y Canadá. Tenemos una guía paso a paso para comprar SOL en Kraken."
 ---
 
-Si llevas algún tiempo en el mundo de las criptomonedas, seguramente has escuchado hablar de **Solana**. Es una de las blockchains más activas del ecosistema crypto y el nombre de su token nativo, **SOL**, aparece constantemente entre las criptomonedas más buscadas a nivel mundial.
-
-Pero, ¿qué es exactamente Solana? ¿Por qué genera tanto interés? ¿Y cómo se compara con Bitcoin o Ethereum?
-
-En esta guía te lo explicamos todo, desde cero y sin tecnicismos innecesarios.
+**Solana** es una de las blockchains más usadas del mundo: millones de transacciones al día, comisiones de fracciones de céntimo y un ecosistema enorme de aplicaciones, stablecoins y tokens. En 2025 llegaron sus primeros ETF en EE. UU., y en **octubre de 2026** cambió su sistema de consenso con **Alpenglow**, la mayor actualización de su historia. En esta guía te explicamos qué es Solana, cómo funciona, qué ha cambiado y qué riesgos tiene.
 
 <!--more-->
 
 > **Aviso de afiliado:** Este artículo contiene enlaces de afiliado a Kraken, Coinbase, Binance, Trezor y Keystone. Si abres una cuenta o compras a través de ellos, recibimos una pequeña comisión sin coste adicional para ti. Esto nos ayuda a mantener el blog. Gracias por tu apoyo. 🙏
 
----
-
 ## ¿Qué es Solana?
 
-**Solana es una blockchain de capa 1, lanzada en 2020 por Anatoly Yakovenko, diseñada para procesar miles de transacciones por segundo con comisiones mínimas. Su token nativo es SOL.**
+Solana es una **blockchain de capa 1**, como Bitcoin o [Ethereum]({% post_url 2026-05-04-Que-es-Ethereum %}): una red base, no una solución construida encima de otra. La lanzó en 2020 **Anatoly Yakovenko**, un ingeniero que había trabajado en Qualcomm, con un objetivo claro: que una blockchain pudiera ser tan rápida y barata como un sistema de pagos tradicional.
 
-"Capa 1" significa que es una red base, como lo son Bitcoin o [Ethereum](/2026/05/04/Que-es-Ethereum/), y no una solución construida encima de otra blockchain. Su objetivo es claro: ser extremadamente rápida y barata de usar.
+Su token nativo es **SOL**. Detrás del desarrollo están la Solana Foundation y varias empresas independientes, como **Anza** (que mantiene el software Agave) y **Jump Crypto** (que desarrolla Firedancer, un segundo software de validador).
 
-Yakovenko, un ingeniero con experiencia en Qualcomm, planteó Solana como una red capaz de competir en velocidad con los sistemas de pago tradicionales.
+## El problema que intenta resolver
 
-Hoy, Solana es el hogar de miles de aplicaciones descentralizadas, desde protocolos financieros hasta videojuegos y mercados de NFTs.
+Las blockchains más descentralizadas procesan pocas transacciones por segundo. Bitcoin hace unas pocas; la red principal de Ethereum, unas decenas. Ethereum soluciona eso con capas 2 que funcionan por encima. Solana eligió otro camino: **hacer muy rápida la propia red base**, para que todas las aplicaciones compartan el mismo estado sin puentes entre redes.
 
----
+## Cómo funciona Solana
 
-## ¿Por qué existe Solana? El problema que viene a resolver
+### Proof of History: el reloj de Solana
 
-Para entender Solana, primero hay que entender el problema que intenta resolver.
+La innovación con la que nació Solana fue el **Proof of History** (prueba de historia): un registro criptográfico del paso del tiempo que actúa como un reloj común. Cada evento queda marcado con un sello de tiempo verificable, así que los validadores no tienen que ponerse de acuerdo constantemente sobre qué ocurrió primero. Eso le permitió procesar bloques cada unos 400 milisegundos.
 
-Las blockchains tradicionales como Bitcoin y Ethereum tienen una limitación importante: **no escalan bien**. A medida que más personas las usan, se vuelven más lentas y las comisiones por transacción suben.
+### Prueba de participación
 
-Ethereum, por ejemplo, puede procesar alrededor de 15 transacciones por segundo. Bitcoin, incluso menos. Para contexto, Visa procesa en promedio unas 1,700 transacciones por segundo.
+Para asegurar la red, Solana usa **prueba de participación**: los validadores bloquean SOL como garantía y reciben recompensas por verificar transacciones. Cualquiera puede **delegar** sus SOL a un validador y recibir parte de esas recompensas sin gestionar un servidor.
 
-Solana nació para cerrar esa brecha. Su arquitectura permite procesar miles de transacciones por segundo, con comisiones que suelen ser fracciones de centavo.
+### Alpenglow: el gran cambio de 2026
 
----
+El **21 de octubre de 2026**, Solana activó **Alpenglow**, su nuevo sistema de consenso. Sustituyó al sistema de votación que usaba desde su lanzamiento en 2020, en el que los votos de los validadores eran transacciones dentro de la propia blockchain. Con Alpenglow, el objetivo es que una transacción quede **confirmada de forma definitiva en unos 150 milisegundos**, frente a los varios segundos de antes.
 
-## ¿Cómo funciona Solana? La tecnología detrás
+Para el usuario no cambia nada que tenga que hacer: las wallets y las aplicaciones siguen funcionando igual. Lo que cambia es la rapidez con la que un pago es irreversible, algo importante para pagos y trading.
 
-Aquí viene la parte más interesante. Solana introduce una innovación técnica que la diferencia de otras blockchains: el **Proof of History (PoH)**, o Prueba de Historia.
+## Para qué se usa Solana
 
-### Proof of History (PoH): el reloj de Solana
+- **Stablecoins y pagos:** Solana es una de las redes más usadas para mover USDC y otras stablecoins.
+- **DeFi:** exchanges descentralizados como Jupiter y Raydium, préstamos y trading.
+- **Tokens y memecoins:** crear un token cuesta muy poco, lo que ha atraído mucha actividad especulativa.
+- **Activos del mundo real:** fondos y otros instrumentos financieros tokenizados.
+- **Videojuegos y NFT:** gracias a sus comisiones bajas.
 
-En una blockchain convencional, los nodos de la red necesitan comunicarse constantemente entre sí para ponerse de acuerdo sobre qué transacción ocurrió primero. Ese proceso de coordinación consume tiempo y recursos.
+## SOL: el token de Solana
 
-Solana resuelve esto de una forma elegante: crea un **registro criptográfico del tiempo** que actúa como un reloj descentralizado. Cada evento en la red queda marcado con un sello de tiempo verificable, lo que significa que los nodos no necesitan coordinarse para saber el orden de las transacciones — simplemente lo leen del registro.
+SOL tiene tres usos principales:
 
-Piénsalo así: en lugar de que todos los participantes de una reunión tengan que llegar a un acuerdo sobre qué pasó primero, existe una grabación oficial del evento que todos pueden consultar.
+1. **Pagar comisiones** de las transacciones. Una parte se quema.
+2. **Staking:** delegar SOL a un validador para asegurar la red y recibir recompensas.
+3. **Gobernanza:** los validadores votan los cambios importantes del protocolo, como hicieron con Alpenglow.
 
-### Proof of Stake (PoS): la seguridad de la red
+Desde **octubre de 2025**, en EE. UU. también se puede invertir en SOL a través de **ETF al contado**, como el de Bitwise (BSOL) y el de Grayscale (GSOL), que además hacen staking de sus SOL.
 
-Solana combina el Proof of History con el **Proof of Stake (Prueba de Participación)** para asegurar la red. En este sistema:
+### Dónde guardar SOL
 
-- Los **validadores** son los nodos que verifican y aprueban transacciones.
-- Para convertirse en validador, se debe **hacer staking** — es decir, bloquear una cantidad de SOL como garantía.
-- A cambio, los validadores reciben recompensas en SOL.
-- Si un validador actúa de forma deshonesta, pierde su SOL bloqueado.
+- **Phantom** o **Solflare:** wallets de Solana para el día a día, con staking integrado.
+- **[Trezor](https://affil.trezor.io/SH13Y):** admite Solana desde Trezor Suite. El Trezor Safe 3 es una buena opción para empezar.
+- **[Keystone](https://keyst.one/?rfsn=6408359.378bf2&utm_source=refersion&utm_medium=affiliate&utm_campaign=6408359.378bf2):** wallet air-gapped por defecto (firma vía código QR); su modelo 3 Pro también habilita firmar por USB si lo prefieres, aunque el modo air-gapped es el más seguro. Funciona conectada a wallets como Solflare.
 
-Este mecanismo crea incentivos económicos para que los participantes de la red actúen de forma honesta.
+Te explicamos las diferencias en nuestra guía de [mejores wallets]({% post_url 2026-04-13-Mejores-Wallets-de-Bitcoin-en-2026-Guia-para-Principiantes %}).
 
-### La combinación ganadora
+## Solana frente a Ethereum
 
-La fusión de PoH + PoS es lo que le da a Solana su capacidad de procesar miles de transacciones por segundo con costos mínimos. No es magia — es arquitectura bien diseñada.
-
----
-
-## ¿Para qué se usa Solana?
-
-La velocidad y el bajo costo de Solana la convierten en una plataforma ideal para muchos casos de uso:
-
-### DeFi (Finanzas Descentralizadas)
-
-Solana alberga algunos de los protocolos DeFi más activos del ecosistema crypto. Los usuarios pueden prestar, pedir prestado, hacer trading y generar rendimientos sin intermediarios como bancos o brokers.
-
-### NFTs y arte digital
-
-La red fue hogar de una explosión de mercados de NFTs gracias a sus bajas comisiones. Crear o comprar un NFT en Solana cuesta una fracción de lo que costaría en Ethereum.
-
-### Gaming y mundos virtuales
-
-Los juegos blockchain que requieren miles de microtransacciones encuentran en Solana un entorno ideal. Las comisiones casi nulas hacen viable la economía dentro del juego.
-
-### Pagos y stablecoins
-
-Solana es una de las redes más usadas para transferir stablecoins como USDC. Su velocidad la hace práctica para pagos del día a día.
-
-### Aplicaciones del mundo real
-
-Instituciones financieras y empresas están comenzando a construir sobre Solana para tokenizar activos del mundo real, como bonos, inmuebles o materias primas.
-
----
-
-## SOL: el token nativo de Solana
-
-**SOL** es la criptomoneda nativa de la red Solana. Tiene tres funciones principales:
-
-1. **Pagar comisiones de transacción** — Cada operación en la red requiere una pequeña cantidad de SOL como fee.
-2. **Staking** — Los usuarios pueden bloquear SOL para ayudar a validar la red y recibir recompensas a cambio.
-3. **Gobernanza** — Los holders de SOL pueden participar en decisiones sobre el futuro del protocolo.
-
-### ¿Dónde guardar SOL?
-
-Para almacenar SOL necesitas una **wallet compatible con Solana**. Las más populares son:
-
-- **Phantom** — La wallet más usada en el ecosistema Solana. Disponible como extensión de navegador y app móvil.
-- **Solflare** — Otra opción popular con soporte para staking.
-- **[Keystone 3 Pro](https://keyst.one/?rfsn=6408359.378bf2&utm_source=refersion&utm_medium=affiliate&utm_campaign=6408359.378bf2)** — Hardware wallet air-gapped (funciona con códigos QR, sin cables) compatible con Solana. *(enlace de afiliado)*
-- **[Trezor](https://affil.trezor.io/SH13Y)** — Hardware wallet de código abierto. *(enlace de afiliado)*
-
-Si quieres comparar opciones de hardware wallet, lo explicamos en nuestra guía de [mejores wallets](/2026/04/13/Mejores-Wallets-de-Bitcoin-en-2026-Guia-para-Principiantes/).
-
----
-
-## Solana vs Ethereum: ¿cuál es mejor?
-
-Esta es quizás la comparación más frecuente en el mundo crypto. La respuesta honesta es: **depende de para qué**.
-
-| | **Solana** | **Ethereum** |
+| | Solana | Ethereum |
 | --- | --- | --- |
-| Velocidad | Miles de TPS | ~15-30 TPS (L1) |
-| Comisiones | Fracciones de centavo | Variables, pueden ser altas |
-| Ecosistema | Creciendo rápido | El más maduro y grande |
-| Descentralización | Menor cantidad de validadores | Mayor distribución |
-| Lenguaje de contratos | Rust, C | Solidity |
-| Historial de outages | Ha tenido varios | Más estable históricamente |
+| **Cómo escala** | Red base muy rápida | Red base más lenta + capas 2 |
+| **Comisiones** | Fracciones de céntimo | Bajas en momentos tranquilos, suben con la demanda |
+| **Confirmación definitiva** | ~150 ms con Alpenglow (objetivo) | ~13 minutos en la red principal |
+| **Ecosistema** | Muy activo, mucho trading y stablecoins | El más grande y maduro |
+| **Validadores** | Menos y con hardware exigente | Muchos más y más repartidos |
+| **Estabilidad histórica** | Varias caídas entre 2021 y 2024 | Sin caídas de la red principal |
 
-Ethereum tiene el ecosistema más maduro, la mayor liquidez y la mayor cantidad de desarrolladores. Solana tiene la ventaja en velocidad y costos.
+No son rivales directos para todo: muchos usuarios usan las dos. También comparamos Solana con [Avalanche]({% post_url 2026-06-17-avalanche-vs-solana %}), [Aptos]({% post_url 2026-08-19-aptos-vs-solana %}), [TON]({% post_url 2026-08-05-ton-vs-solana %}) y [Render]({% post_url 2026-10-07-render-vs-solana %}).
 
-Muchos usuarios y proyectos usan ambas redes según sus necesidades. No son necesariamente rivales — son herramientas distintas.
+## Riesgos
 
-También comparamos Solana con otras redes de alto rendimiento: [Avalanche vs Solana](/2026/06/17/avalanche-vs-solana/), [Aptos vs Solana](/2026/08/19/aptos-vs-solana/), [TON vs Solana](/2026/08/05/ton-vs-solana/) y [Render vs Solana](/2026/10/07/render-vs-solana/).
+- **Caídas de la red:** Solana se detuvo varias veces entre 2021 y 2024. Desde entonces ha sido mucho más estable, pero es su crítica histórica.
+- **Cambio de consenso reciente:** Alpenglow es una actualización enorme y muy nueva. Además, Firedancer, el segundo software de validador, no estaba listo para Alpenglow cuando se activó, así que la red depende de nuevo sobre todo de un solo software.
+- **Validadores con hardware caro:** eso limita quién puede participar y concentra la red más que en Ethereum o Bitcoin.
+- **Especulación:** gran parte de la actividad son memecoins y trading, que pueden desaparecer rápido.
+- **Volatilidad:** SOL puede caer con fuerza en poco tiempo. Nunca inviertas más de lo que puedas permitirte perder.
 
----
+## ¿Cómo comprar SOL?
 
-## Riesgos a considerar antes de invertir en Solana
+SOL está disponible en los principales exchanges, para la comunidad hispana en España, Latinoamérica, EE. UU. y Canadá:
 
-Como con cualquier criptomoneda, invertir en SOL conlleva riesgos reales que debes conocer:
+- **[Kraken](https://invite.kraken.com/JDNW/nmlddl67):** con depósitos en euros (SEPA) y pesos mexicanos (SPEI). Te lo explicamos paso a paso, incluida la red al retirar, en nuestra guía para [comprar SOL en Kraken]({% post_url 2026-04-28-como-comprar-sol-en-kraken %}).
+- **[Coinbase](https://advanced.coinbase.com/join/9B4EBKZ):** muy sencilla para principiantes.
+- **[Binance](https://www.binance.com/referral/earn-together/refer2earn-usdc/claim?hl=en&ref=GRO_28502_IRL6V):** el exchange con más volumen del mundo.
 
-**Historial de interrupciones de red**
-Solana ha sufrido varios outages a lo largo de su historia — períodos en los que la red se detuvo completamente. Aunque el equipo ha trabajado para mejorar la estabilidad, esto ha generado críticas legítimas sobre su confiabilidad.
-
-**Concentración de validadores**
-La red tiene una cantidad relativamente pequeña de validadores comparada con Ethereum o Bitcoin. Esto puede ser un punto de vulnerabilidad desde el punto de vista de la descentralización.
-
-**Volatilidad del precio**
-SOL, como toda criptomoneda, puede experimentar caídas drásticas de precio en períodos cortos. Nunca inviertas más de lo que puedas permitirte perder.
-
-**Competencia**
-El espacio de blockchains de alto rendimiento es competitivo. Proyectos como Ethereum (con sus soluciones de capa 2), Avalanche o [Sui](/2026/09/07/que-es-sui/) también buscan el mismo mercado.
-
----
-
-## ¿Cómo comprar Solana (SOL)?
-
-Si después de entender qué es Solana quieres adquirir SOL, el proceso es sencillo a través de un exchange centralizado. Si quieres el paso a paso completo, lo tienes en nuestra guía [Cómo comprar SOL en Kraken](/2026/04/28/como-comprar-sol-en-kraken/).
-
-### Paso 1: Elige un exchange confiable
-
-Las plataformas más reconocidas donde puedes comprar SOL son:
-
-- **[Coinbase](https://advanced.coinbase.com/join/9B4EBKZ)** — Ideal para principiantes, muy fácil de usar. *(enlace de afiliado)*
-- **[Binance](https://www.binance.com/referral/earn-together/refer2earn-usdc/claim?hl=en&ref=GRO_28502_IRL6V)** — El exchange con mayor volumen del mundo, más opciones avanzadas. *(enlace de afiliado)*
-- **[Kraken](https://invite.kraken.com/JDNW/nmlddl67)** — Conocido por su seguridad y reputación. *(enlace de afiliado)*
-
-### Paso 2: Crea y verifica tu cuenta
-
-Necesitarás proporcionar tu correo electrónico, crear una contraseña y verificar tu identidad (KYC) con un documento oficial. Este proceso suele tardar entre unos minutos y 24 horas.
-
-### Paso 3: Deposita fondos
-
-Puedes depositar dinero fiat (dólares, euros, etc.) mediante transferencia bancaria o tarjeta de crédito/débito.
-
-### Paso 4: Compra SOL
-
-Busca el par SOL/USD (o SOL/EUR), introduce la cantidad que deseas comprar y confirma la transacción.
-
-### Paso 5: Considera mover tu SOL a una wallet propia
-
-Para mayor seguridad, especialmente si planeas mantener SOL a largo plazo, considera transferirlo a una wallet como Phantom o un hardware wallet. En crypto existe un dicho: *"not your keys, not your coins"* — si no controlas las llaves privadas, no controlas realmente tus monedas.
-
----
-
-## Preguntas frecuentes sobre Solana
+## Preguntas frecuentes
 
 **¿Qué es Solana?**
-Solana es una blockchain de capa 1, lanzada en 2020 por Anatoly Yakovenko, diseñada para procesar miles de transacciones por segundo con comisiones mínimas. Su token nativo es SOL.
+Una blockchain de capa 1, lanzada en 2020, diseñada para procesar muchas transacciones con comisiones mínimas. Su token es SOL.
 
-**¿Qué es el Proof of History?**
-Es el mecanismo que usa Solana para ordenar las transacciones en el tiempo. Funciona como un reloj criptográfico: cada evento queda marcado con un sello de tiempo verificable, así los validadores no necesitan coordinarse constantemente para saber qué ocurrió primero. Se combina con Proof of Stake para asegurar la red.
+**¿Qué es Alpenglow?**
+El nuevo sistema de consenso de Solana, activo desde el 21 de octubre de 2026, que busca confirmar las transacciones en unos 150 milisegundos.
+
+**¿Hay ETF de Solana?**
+Sí, en EE. UU. desde octubre de 2025, como BSOL (Bitwise) y GSOL (Grayscale).
 
 **¿Qué es mejor, Solana o Ethereum?**
-Depende del uso. Solana es más rápida y tiene comisiones mucho más bajas. Ethereum tiene el ecosistema más grande y maduro, más validadores y un historial de estabilidad más sólido. Muchos usuarios usan ambas redes según lo que necesiten.
-
-**¿Para qué sirve SOL?**
-Para pagar las comisiones de las transacciones, hacer staking y ayudar a validar la red a cambio de recompensas, y participar en la gobernanza del protocolo.
+Depende del uso: Solana es más rápida y barata en su red base; Ethereum tiene más ecosistema y descentralización.
 
 **¿Dónde puedo comprar SOL?**
-En los principales exchanges, como [Kraken](https://invite.kraken.com/JDNW/nmlddl67), [Coinbase](https://advanced.coinbase.com/join/9B4EBKZ) y [Binance](https://www.binance.com/referral/earn-together/refer2earn-usdc/claim?hl=en&ref=GRO_28502_IRL6V), accesibles para la comunidad hispana en España, Latinoamérica, EE. UU. y Canadá. Para guardarlo a largo plazo, lo recomendable es moverlo a una wallet propia como Phantom o una hardware wallet.
-
----
+En Kraken, Coinbase o Binance. Tenemos una guía para comprar SOL en Kraken.
 
 ## Conclusión
 
-Solana es una de las blockchains más innovadoras y activas del ecosistema crypto. Su combinación de velocidad, bajas comisiones y un ecosistema en crecimiento la posicionan como un jugador importante en el futuro de las finanzas descentralizadas y las aplicaciones web3.
+Solana apostó por hacer muy rápida su propia red y lo ha conseguido: hoy es una de las blockchains con más uso del mundo. Con Alpenglow da otro salto en velocidad, aunque todavía tiene que demostrar en el día a día que es tan estable como rápida. Si te interesa, entiende bien sus riesgos antes de invertir.
 
-¿Es perfecta? No. Tiene sus riesgos y sus críticos tienen puntos válidos. Pero su tecnología es genuinamente interesante y su adopción — tanto de usuarios como de instituciones — sigue creciendo.
-
-Si quieres profundizar más en el ecosistema crypto, te recomendamos también leer nuestra guía sobre **[¿Qué es Bitcoin y cómo funciona?](/2026/04/20/bitcoin-que-es-y-como-funciona/)** — la criptomoneda que lo inició todo.
+Si estás empezando, te recomendamos leer antes [¿Qué es la blockchain?]({% post_url 2026-04-22-Que-es-la-Blockchain-y-por-que-importa-en-el-mundo-cripto %}).
 
 ---
 
-*¿Te fue útil esta guía? Compártela con alguien que esté comenzando en el mundo crypto. Y si tienes preguntas, déjalas en el correo.*
+*Aviso de afiliado: este artículo contiene enlaces de afiliado a Kraken, Coinbase, Binance, Trezor y Keystone. Si usas estos enlaces, recibimos una pequeña comisión sin coste adicional para ti. Solo recomendamos servicios que consideramos de calidad.*
 
-*Aviso de afiliado: este artículo contiene enlaces de afiliado. Si te registras o compras a través de ellos, recibimos una pequeña comisión sin coste adicional para ti.*
-
-*Este post es únicamente educativo y no constituye asesoramiento financiero. Siempre haz tu propia investigación antes de invertir.*
+*Este contenido es meramente informativo y no constituye asesoramiento financiero. Invertir en criptomonedas conlleva riesgos.*

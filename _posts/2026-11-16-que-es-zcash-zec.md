@@ -1,15 +1,27 @@
 ---
 layout: post
-title: "¿Qué es Zcash (ZEC)?"
+title: "¿Qué es Zcash (ZEC)? Privacidad opcional, NU7 y riesgos (2026)"
 date: 2026-11-16 06:00:00 +0100
-categories: Educación
+last_modified_at: 2026-12-09
+categories: [educacion]
 tags: [zcash, zec, privacidad, zk-snarks, monedas-de-privacidad, criptomonedas]
 author: Yukio Mizuta
 image: /assets/images/que-es-zcash-zec.webp
 description: "Qué es Zcash (ZEC): la moneda de privacidad opcional basada en zk-SNARKs. Direcciones transparentes y blindadas, viewing keys, la actualización NU7 y sus riesgos."
+faq:
+  - question: "¿Qué es Zcash?"
+    answer: "Zcash (ZEC) es una criptomoneda lanzada en 2016 que toma la base de Bitcoin (21 millones de monedas, minería y halvings) y añade privacidad opcional: con direcciones blindadas puedes enviar dinero sin revelar quién envía, quién recibe ni cuánto."
+  - question: "¿Zcash es totalmente anónimo?"
+    answer: "No por defecto. Zcash tiene direcciones transparentes, que funcionan como en Bitcoin, y blindadas, que ocultan los datos. La privacidad depende de usar direcciones blindadas y de no mezclar de forma predecible fondos transparentes y blindados."
+  - question: "¿Qué son las viewing keys?"
+    answer: "Son claves de solo lectura que permiten enseñar tus transacciones blindadas a quien tú elijas, como un asesor fiscal o un auditor, sin que pueda mover tus fondos."
+  - question: "¿Qué cambió con NU7?"
+    answer: "NU7, activada el 6 de noviembre de 2026, redujo el tiempo entre bloques de 75 a 25 segundos sin cambiar la emisión ni el máximo de 21 millones, y añadió un mecanismo que retira de la circulación parte de las comisiones para pagar a los mineros en el futuro."
+  - question: "¿Puedo guardar Zcash en una wallet de hardware?"
+    answer: "Sí. Keystone admite ZEC transparente con su firmware multimoneda y ZEC blindado con su firmware Cypherpunk. Trezor, por ahora, solo admite direcciones transparentes."
 ---
 
-En Bitcoin todo es público: cualquiera puede ver cuánto hay en una dirección, de dónde vino y a dónde fue. Es una garantía de transparencia, pero también un problema de privacidad. Zcash nació para ofrecer lo mismo que Bitcoin (un suministro fijo de 21 millones y minería), con una diferencia clave: puedes enviar dinero **sin revelar quién envía, quién recibe ni cuánto**. Si te falta la base, empieza por [Bitcoin: qué es y cómo funciona](/2026/04/20/bitcoin-que-es-y-como-funciona/); aquí te explicamos qué es Zcash, cómo funciona y qué riesgos tiene, estés en España, Europa o Latinoamérica.
+En Bitcoin todo es público: cualquiera puede ver cuánto hay en una dirección, de dónde vino y a dónde fue. Es una garantía de transparencia, pero también un problema de privacidad. Zcash nació para ofrecer lo mismo que Bitcoin (un suministro fijo de 21 millones y minería), con una diferencia clave: puedes enviar dinero **sin revelar quién envía, quién recibe ni cuánto**. Si te falta la base, empieza por [Bitcoin: qué es y cómo funciona]({% post_url 2026-04-20-bitcoin-que-es-y-como-funciona %}) y [¿Qué es la blockchain?]({% post_url 2026-04-22-Que-es-la-Blockchain-y-por-que-importa-en-el-mundo-cripto %}); aquí te explicamos qué es Zcash, cómo funciona y qué riesgos tiene.
 
 <!--more-->
 
