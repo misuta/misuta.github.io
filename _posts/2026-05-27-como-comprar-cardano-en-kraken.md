@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Cómo comprar Cardano (ADA) en Kraken: guía paso a paso para principiantes"
+seo_title: "Cómo comprar Cardano (ADA) en Kraken: guía paso a paso"
 date: 2026-05-27 09:00:00 +0200
 categories: [guia]
 tags: [kraken, cardano, ada, comprar, afiliado]

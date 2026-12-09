@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Aptos vs Solana: Move y paralelismo optimista frente a Proof of History"
+seo_title: "Aptos vs Solana: Move frente a Proof of History"
 date: 2026-08-19 06:00:00 +0200
 categories: comparativa
 tags: [aptos, solana, apt, sol, comparativa, blockchain, criptomonedas]

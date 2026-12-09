@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Optimism vs Arbitrum: dos rollups optimistas, ¿en qué se diferencian de verdad?"
+seo_title: "Optimism vs Arbitrum: ¿en qué se diferencian de verdad?"
 date: 2026-09-02 06:00:00 +0200
 categories: comparativa
 tags: [optimism, arbitrum, op, arb, comparativa, blockchain, criptomonedas, layer2]

@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Aave vs Uniswap: préstamos descentralizados frente a intercambio descentralizado"
+seo_title: "Aave vs Uniswap: préstamos frente a intercambio descentralizado"
 date: 2026-10-14 06:00:00 +0200
 categories: comparativa
 tags: [aave, uniswap, uni, defi, dex, prestamos, comparativa, criptomonedas]

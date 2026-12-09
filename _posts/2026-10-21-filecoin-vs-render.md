@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Filecoin vs Render: almacenamiento descentralizado frente a computación GPU"
+seo_title: "Filecoin vs Render: almacenamiento frente a computación GPU"
 date: 2026-10-21 06:00:00 +0200
 categories: comparativa
 tags: [filecoin, fil, render, rndr, depin, almacenamiento, gpu, comparativa, criptomonedas]

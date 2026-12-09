@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Arbitrum vs Polygon: rollup optimista frente a sidechain, ¿cuál escala mejor a Ethereum?"
+seo_title: "Arbitrum vs Polygon: rollup optimista frente a sidechain"
 date: 2026-08-26 06:00:00 +0200
 categories: comparativa
 tags: [arbitrum, polygon, arb, pol, comparativa, blockchain, criptomonedas, layer2]

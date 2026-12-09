@@ -9,7 +9,13 @@
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   {%- unless page.url contains 'sitemap' -%}
-   {% seo %}
+    {%- comment -%} En los posts el <title> va sin el sufijo del sitio (Bing pide < 70 caracteres); seo_title permite acortarlo sin tocar el H1 {%- endcomment -%}
+    {%- if page.layout == 'post' -%}
+    <title>{{ page.seo_title | default: page.title | escape }}</title>
+    {% seo title=false %}
+    {%- else -%}
+    {% seo %}
+    {%- endif -%}
     {%- feed_meta -%}
     {%- comment -%} ?v= cambia en cada build para que el navegador no use un CSS viejo en caché {%- endcomment -%}
     <link rel="stylesheet" href="{{ "/assets/main.css" | relative_url }}?v={{ site.time | date: '%s' }}">

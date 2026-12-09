@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Celestia vs Cosmos: disponibilidad de datos frente a appchains soberanas"
+seo_title: "Celestia vs Cosmos: disponibilidad de datos frente a appchains"
 date: 2026-09-16 06:00:00 +0200
 categories: comparativa
 tags: [celestia, tia, cosmos, atom, comparativa, blockchain, criptomonedas]
