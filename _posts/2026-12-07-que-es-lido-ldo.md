@@ -87,6 +87,8 @@ Ambos son **tokens ERC-20**, así que se guardan en wallets compatibles con Ethe
 
 Para cantidades a largo plazo, lo más seguro es una wallet de hardware. Tanto [Trezor](https://affil.trezor.io/SH13Y) como [Keystone](https://keyst.one/?rfsn=6408359.378bf2&utm_source=refersion&utm_medium=affiliate&utm_campaign=6408359.378bf2) admiten Ethereum y sus tokens. Las bases de la autocustodia te las explicamos en [mejores wallets de Bitcoin](/2026/04/13/Mejores-Wallets-de-Bitcoin-en-2026-Guia-para-Principiantes/).
 
+Si quieres comprar LDO, te explicamos cómo [comprar LDO en Kraken](/2026/12/11/como-comprar-ldo-en-kraken/) paso a paso.
+
 ## Riesgos a considerar
 
 - **Contratos inteligentes:** tu ETH depende del código de Lido. Está muy auditado, pero un fallo podría causar pérdidas.

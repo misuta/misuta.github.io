@@ -153,7 +153,7 @@ Si te decides por Lido, guarda tu stETH o wstETH en una wallet de hardware: [Tre
 
 Lido y Kraken te dan acceso a las mismas recompensas de Ethereum, pero con filosofías opuestas. **Lido** te deja la custodia, cobra menos (10 %) y convierte tu staking en un token líquido que puedes usar en DeFi, a cambio de asumir riesgos de contratos inteligentes y de mercado. **Kraken** lo simplifica todo y te devuelve siempre tu ETH 1:1, a cambio de confiar en el exchange, pagar una comisión más alta (25 %) y no poder mover tu ETH mientras está en staking.
 
-Y recuerda: hacer staking con Lido no es lo mismo que comprar **LDO**, su token de gobernanza. El viernes te explicamos paso a paso cómo comprar LDO en Kraken y en qué se diferencia de hacer staking.
+Y recuerda: hacer staking con Lido no es lo mismo que comprar **LDO**, su token de gobernanza. Te explicamos paso a paso [cómo comprar LDO en Kraken](/2026/12/11/como-comprar-ldo-en-kraken/) y en qué se diferencia de hacer staking.
 
 ---
 
