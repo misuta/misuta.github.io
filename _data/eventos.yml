@@ -1,4 +1,9 @@
 # _data/eventos.yml — Calendario cripto y macro (Mizuta's Blog)
+# v6 · 15 dic 2026 · Revisión semanal del 13 dic aplicada:
+#   - Financiación EE.UU. (11 dic): contexto actualizado (prórroga hasta el 19 mar 2027, sin cierre)
+#   - ONDO: título y contexto (~1.940 M según Tokenomist; fuentes difieren en fecha y cantidad)
+#   - Glamsterdam Hoodi: fuente → anuncio oficial del 1 dic
+#   - Nuevos: Glamsterdam en mainnet (26 ene, provisional) y fin de la financiación de EE.UU. (19 mar)
 # v5 · 8 dic 2026 · Revisión semanal del 6 dic aplicada:
 #   - ESMA stablecoins: provisional (fecha calculada: tres meses desde la opinión del 8 oct 2026)
 #   - Brasil: confirmado (Voto BCB 82/2026, art. 5); contexto corregido (todos en S4 hasta jun 2028)
@@ -99,7 +104,7 @@
   importancia: media
   activos: [BTC, USD]
   estado: confirmado
-  contexto: "La ley de financiación temporal vence este día; si no se aprueba otra, habría cierre del Gobierno y se retrasarían los datos oficiales y las revisiones de ETFs de la SEC."
+  contexto: "El Congreso aprobó a última hora otra prórroga hasta el 19 de marzo de 2027, así que no hubo cierre del Gobierno."
   fuente: https://ofr.harvard.edu/news/2026/09/congress-extends-government-funding-through-december-11
 
 - id: 2026-12-15-arb-unlock
@@ -120,7 +125,7 @@
   activos: [ETH]
   estado: confirmado
   contexto: "Último ensayo general de Glamsterdam antes de la red principal; si sale bien, los desarrolladores podrán fijar la fecha de mainnet (no antes de mediados de enero)."
-  fuente: https://blog.ethereum.org/en
+  fuente: https://blog.ethereum.org/2026/12/01/glamsterdam-hoodi-reschedule
 
 - id: 2026-12-17-bce
   titulo: "Decisión de tipos del BCE + proyecciones"
@@ -234,13 +239,13 @@
   fuente: https://defillama.com/unlocks/arbitrum
 
 - id: 2027-01-17-ondo-unlock
-  titulo: "Desbloqueo anual de ONDO (~17 % del suministro)"
+  titulo: "Desbloqueo anual de ONDO (~1.940 M de tokens)"
   fecha: 2027-01-17T17:25:00Z
   categoria: cripto
   importancia: alta
   activos: [ONDO]
   estado: provisional
-  contexto: "Uno de los desbloqueos más grandes del trimestre (~1.710 M de tokens, cerca de un tercio de lo que circula); históricamente estos eventos presionan el precio. Algunas fuentes lo sitúan el 18 de enero."
+  contexto: "Uno de los desbloqueos más grandes del trimestre (cerca de un tercio de lo que circula, según Tokenomist); históricamente estos eventos presionan el precio. Las fuentes difieren en la fecha (17 o 18 de enero) y en la cantidad."
   fuente: https://defillama.com/unlocks/ondo-finance
 
 - id: 2027-01-18-genius-act
@@ -264,6 +269,17 @@
   estado: confirmado
   contexto: "Primera decisión del Banco de Japón de 2027, con nuevas previsiones de inflación; una subida de tipos puede deshacer el carry trade del yen."
   fuente: https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm
+
+- id: 2027-01-26-glamsterdam-mainnet
+  titulo: "Glamsterdam se activa en la red principal de Ethereum"
+  fecha: 2027-01-26
+  todo_el_dia: true
+  categoria: cripto
+  importancia: alta
+  activos: [ETH]
+  estado: provisional
+  contexto: "Gran actualización de Ethereum. Los desarrolladores mantienen el 26 de enero como objetivo si Hoodi sale bien; la Fundación Ethereum aún no ha publicado la época ni la hora."
+  fuente: https://blog.ethereum.org/2026/12/01/glamsterdam-hoodi-reschedule
 
 - id: 2027-01-27-fomc
   titulo: "Decisión de tipos de la Fed (FOMC)"
@@ -357,6 +373,17 @@
   contexto: "Al día siguiente de la Fed; con nuevas proyecciones económicas del BCE."
   fuente: https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html
 
+- id: 2027-03-19-financiacion-eeuu
+  titulo: "Fin de la financiación temporal del Gobierno de EE.UU."
+  fecha: 2027-03-19
+  todo_el_dia: true
+  categoria: macro
+  importancia: media
+  activos: [BTC, USD]
+  estado: confirmado
+  contexto: "Vence la prórroga aprobada en diciembre; si no se aprueba otra, habría cierre del Gobierno y se retrasarían los datos oficiales."
+  fuente: https://www.appropriations.senate.gov/imo/media/doc/further_continuing_appropriations_act_2027_section_by_section.pdf
+
 - id: 2027-03-26-deribit-trimestral
   titulo: "Vencimiento trimestral de opciones en Deribit"
   fecha: 2027-03-26T08:00:00Z
@@ -426,6 +453,6 @@
 
 # ═══════════════════════════════ SIN FECHA (seguimiento) ═══════════════════════════════
 # No se publican hasta tener fecha. Se revisan en el mantenimiento semanal.
-# - Ethereum Glamsterdam: mainnet sin fecha (no antes de mediados de enero de 2027; Hoodi el 15 dic, ya en el calendario). Fuente: https://ethereum.org/roadmap/glamsterdam/
+# - Ethereum Glamsterdam: mainnet en el calendario como provisional (26 ene 2027, objetivo de los desarrolladores); falta época y hora oficial. Fuente: https://blog.ethereum.org/2026/12/01/glamsterdam-hoodi-reschedule
 # - Ethereum Hegotá: previsto para 2027.
 # - Plazos nacionales de DAC8 para exchanges (p. ej., Estonia y Chipre: junio de 2027); añadir el de España cuando Hacienda lo publique.
