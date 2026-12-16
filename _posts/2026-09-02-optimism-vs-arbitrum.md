@@ -16,14 +16,16 @@ faq:
   - question: "¿OP o ARB tienen suministro máximo limitado?"
     answer: "OP parte de un suministro inicial de 4.294.967.296 tokens, con una inflación anual aprobada por la Token House (en torno al 2%), por lo que no tiene techo fijo. ARB sí tiene un máximo de 10.000 millones de tokens, aunque la Arbitrum DAO puede emitir hasta un 2% adicional al año."
   - question: "¿Para qué sirve cada token?"
-    answer: "Ninguno de los dos se usa para pagar gas: en ambas redes el gas se paga en ETH. OP sirve para votar en la Token House y participar en el Optimism Collective. ARB sirve para votar en la Arbitrum DAO y elegir el comité de seguridad."
+    answer: "Ninguno de los dos se usa para pagar gas: en ambas redes el gas se paga en ETH. OP sirve para votar en la Token House y participar en el Optimism Collective, y desde febrero de 2026 Optimism destina el 50 % de los ingresos de la Superchain a recomprarlo, como piloto de un año. ARB sirve para votar en la Arbitrum DAO y elegir el comité de seguridad."
   - question: "¿Cuál tiene el ecosistema más grande?"
-    answer: "Arbitrum concentra hoy más valor bloqueado (TVL) y actividad DeFi, con protocolos como GMX y Uniswap muy activos. Optimism destaca por la Superchain: su OP Stack es la base de cadenas como Base (Coinbase), además de programas como el RPGF que financian herramientas e infraestructura del ecosistema Ethereum en general."
+    answer: "Arbitrum concentra hoy más valor bloqueado (TVL) y actividad DeFi, con protocolos como GMX y Uniswap muy activos. Optimism destaca por la Superchain: su OP Stack es la base de cadenas como Unichain (Uniswap), World Chain o Soneium (Sony); Base, la red de Coinbase y la mayor de la Superchain, la abandonó en 2026 para usar un software propio. También destaca por programas como el RPGF que financian herramientas e infraestructura del ecosistema Ethereum en general."
   - question: "¿Cuál es mejor para invertir, OP o ARB?"
     answer: "Depende de tu tesis. OP apuesta por la Superchain y un modelo de gobernanza y financiación de bienes públicos poco común. ARB apuesta por ser el rollup dominante en TVL y actividad DeFi con un modelo de gobernanza más simple. Ninguna decisión de inversión está exenta de riesgo: investiga bien antes de invertir, tanto si estás en España/Europa, Latinoamérica o en la comunidad hispana de EE.UU. y Canadá."
 ---
 
 Optimism y Arbitrum fueron los dos primeros rollups optimistas en llegar a Ethereum, y hoy siguen siendo los principales referentes de esta tecnología. Comparten la misma base técnica, pero han tomado caminos distintos en gobernanza, tokenomics y ecosistema. Si te preguntas cuál encaja mejor en tu cartera, aquí tienes la comparación sin rodeos.
+
+*Actualizado en diciembre de 2026.*
 
 <!--more-->
 
@@ -39,6 +41,7 @@ Optimism nació en 2019 como **Plasma Group** y se reorganizó en enero de 2020 
 - Token OP: gobernanza y participación en el Optimism Collective (gas en ETH)
 - Suministro inicial: 4.294.967.296 OP, con inflación anual aprobada por gobernanza
 - Base tecnológica de la Superchain vía OP Stack
+- Recompra de OP con el 50 % de los ingresos de la Superchain (piloto desde febrero de 2026)
 
 ## ¿Qué es Arbitrum?
 
@@ -60,8 +63,8 @@ Arbitrum fue desarrollado por **Offchain Labs**, fundada en 2018 por **Ed Felten
 | **Gobernanza** | Bicameral: Token House + Citizens' House | Una cámara: Arbitrum DAO |
 | **Financiación de bienes públicos** | Retroactive Public Goods Funding (RPGF) | No tiene un programa equivalente |
 | **Suministro** | ~4.294.967.296 iniciales + inflación variable | 10.000M (hasta +2%/año vía DAO) |
-| **Ecosistema técnico propio** | OP Stack / Superchain (Base, Unichain, etc.) | Arbitrum Nova, Arbitrum Orbit |
-| **Uso del token nativo** | Solo gobernanza (gas en ETH) | Solo gobernanza (gas en ETH) |
+| **Ecosistema técnico propio** | OP Stack / Superchain (Unichain, World Chain, Soneium…) | Arbitrum Nova, Arbitrum Orbit |
+| **Uso del token nativo** | Gobernanza; recompras con ingresos de la Superchain desde 2026 (gas en ETH) | Solo gobernanza (gas en ETH) |
 
 ## La clave diferencial: gobernanza y financiación de bienes públicos
 
@@ -81,13 +84,13 @@ Aquí está la diferencia que más importa entender antes de comparar cualquier 
 
 **Arbitrum** concentra hoy más actividad DeFi y valor bloqueado que Optimism, con protocolos como GMX y Uniswap muy activos en su red, además de aplicaciones de NFTs y juegos.
 
-**Optimism**, por su parte, ha convertido su OP Stack en la base técnica de toda una familia de redes —la Superchain—, entre ellas Base (Coinbase), Unichain (Uniswap) y otras cadenas de empresas como Sony ó Worldcoin. El RPGF ha financiado además herramientas de desarrollo, infraestructura y proyectos educativos que benefician al ecosistema Ethereum en general, más allá de la propia red de Optimism.
+**Optimism**, por su parte, ha convertido su OP Stack en la base técnica de toda una familia de redes, la Superchain, entre ellas Unichain (Uniswap), Soneium (Sony) o World Chain. Su miembro más grande era Base, la red de Coinbase, pero en febrero de 2026 anunció que pasaba a un software propio y dejaba de compartir ingresos con Optimism. El RPGF ha financiado además herramientas de desarrollo, infraestructura y proyectos educativos que benefician al ecosistema Ethereum en general, más allá de la propia red de Optimism.
 
 ## ¿Para qué tipo de inversor es cada uno?
 
 **Optimism es para ti si:**
 
-- Te interesa la narrativa de la Superchain y su expansión vía OP Stack
+- Te interesa la Superchain y su apuesta por la interoperabilidad entre cadenas, aun después de la salida de Base
 - Valoras un modelo de gobernanza más elaborado y la financiación de bienes públicos
 - No te importa un modelo de inflación variable en lugar de un techo fijo
 
@@ -113,6 +116,6 @@ No hay un ganador definitivo. La elección depende de si priorizas la narrativa 
 
 ---
 
-*Este artículo contiene enlaces de afiliado. Si realizas una compra a través de ellos, podemos recibir una comisión sin coste adicional para ti. Consulta nuestra [política de afiliados](/afiliados).*
+*Aviso de afiliado: este artículo contiene enlaces de afiliado a Kraken, Coinbase y Binance. Si usas estos enlaces, recibimos una pequeña comisión sin coste adicional para ti. Solo recomendamos servicios que consideramos de calidad.*
 
-*El contenido de este blog es puramente educativo y no constituye asesoramiento financiero. Invertir en criptomonedas implica riesgos significativos; consulta a un profesional antes de tomar decisiones de inversión.*
+*Este contenido es meramente informativo y no constituye asesoramiento financiero. Invertir en criptomonedas conlleva riesgos.*

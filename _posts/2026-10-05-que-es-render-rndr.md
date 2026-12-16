@@ -1,14 +1,17 @@
 ---
 layout: post
-title: "¿Qué es Render (RNDR)?"
+title: "¿Qué es Render (RENDER)? Red de GPU para 3D e IA"
 date: 2026-10-05 06:00:00 +0200
 categories: Educación
 author: Yukio Mizuta
 image: /assets/images/que-es-render-rndr.webp
-description: "Descubre qué es Render (RNDR), la red descentralizada de computación GPU para renderizado e IA, cómo funciona su token RENDER y su modelo de quema y emisión."
+description: "Qué es Render (RENDER): la red de GPU para renderizado 3D e IA en Solana, de RNDR a RENDER, su modelo de quema y emisión y sus riesgos."
+tags: [render, rndr, solana, gpu, ia, depin, criptomonedas]
 ---
 
 Renderizar una escena en 3D o entrenar un modelo de inteligencia artificial exige una enorme potencia de GPU, y millones de tarjetas gráficas pasan buena parte del día sin hacer nada. Render propone conectar esa capacidad ociosa con quien la necesita, pagando en cripto. Te contamos cómo funciona, para toda la comunidad hispana.
+
+*Actualizado en diciembre de 2026.*
 
 <!--more-->
 
@@ -33,6 +36,8 @@ Render es un mercado descentralizado de cómputo GPU con dos lados:
 
 Así, un creador accede a potencia de cómputo sin depender de una única nube centralizada, y los dueños de hardware obtienen ingresos por capacidad que de otro modo no usarían. El renderizado es, además, una tarea muy adecuada para este modelo: un trabajo grande se puede dividir en muchas piezas que se procesan en paralelo en distintas máquinas.
 
+La red ha crecido mucho en tamaño. En 2025 lanzó **Dispersed**, una plataforma que agrupa su capacidad de GPU para cargas de IA y cómputo general. En abril de 2026, la gobernanza aprobó (RNP-023) integrar **Salad Network** como subred, lo que añadió unas 60.000 GPUs de consumo. Aun así, en el segundo trimestre de 2026 la demanda superó a la capacidad disponible, algo que no ocurría desde 2018.
+
 ## El token RENDER
 
 RENDER cumple varias funciones dentro de la red:
@@ -43,13 +48,15 @@ RENDER cumple varias funciones dentro de la red:
 
 Su modelo económico se llama **Burn-and-Mint Equilibrium (BME)**: los pagos por trabajos completados se queman, y se emite RENDER nuevo para recompensar a los operadores según un calendario decreciente. La idea es que la oferta del token quede ligada al uso real de la red: a más demanda de cómputo, más quema.
 
+Las emisiones se reducen cada año según el calendario. En diciembre de 2026 los poseedores aprobaron la RNP-025, que fija las emisiones del cuarto año en 4,56 millones de RENDER, frente a los 5,9 millones del tercero (cerca de un 23 % menos).
+
 Este diseño se aprobó mediante la propia gobernanza de la red (RNP-001), igual que la migración a Solana. Las reglas económicas pueden seguir ajustándose por nuevas propuestas, así que conviene consultar la documentación oficial para conocer los parámetros vigentes.
 
 ## Casos de uso
 
-Render nació para el renderizado 3D, la animación y los efectos visuales, y ese sigue siendo su núcleo: artistas independientes y estudios que necesitan potencia de GPU bajo demanda sin comprar ni mantener su propio hardware.
+Render nació para el renderizado 3D, la animación y los efectos visuales, y ese sigue siendo su núcleo: artistas independientes y estudios que necesitan potencia de GPU bajo demanda sin comprar ni mantener su propio hardware. La red superó los 82 millones de fotogramas renderizados en septiembre de 2026, e incluso hay cortometrajes premiados hechos íntegramente en ella.
 
-Con el tiempo, la red se ha ampliado a otras cargas de trabajo de GPU, como la inferencia y el entrenamiento de modelos de inteligencia artificial. Es un movimiento lógico: la demanda de GPUs para IA ha crecido enormemente y las redes de cómputo descentralizado buscan su hueco en ese mercado. Esto sitúa a Render en un terreno donde también compite [Solana](/2026/04/27/Que-es-Solana/) como infraestructura, algo que exploraremos en nuestro próximo artículo.
+Con el tiempo, la red se ha ampliado a otras cargas de trabajo de GPU, como la inferencia y el entrenamiento de modelos de inteligencia artificial; según estimaciones del sector, la IA ya supone una parte creciente de su actividad. Es un movimiento lógico: la demanda de GPUs para IA ha crecido enormemente y las redes de cómputo descentralizado buscan su hueco en ese mercado. Esto sitúa a Render en un terreno donde también compite [Solana](/2026/04/27/Que-es-Solana/) como infraestructura, algo que exploraremos en nuestro próximo artículo.
 
 ## Render frente a la nube tradicional
 
@@ -69,3 +76,5 @@ Render compite con otras redes de cómputo descentralizado, como io.net o Akash,
 ## Conclusión
 
 Render plantea una forma distinta de acceder a potencia de GPU: un mercado abierto donde creadores y dueños de hardware se conectan directamente, con un token ligado al uso de la red. Es un proyecto a seguir de cerca en la intersección entre cripto, renderizado e inteligencia artificial.
+
+Te explicamos sus diferencias con [Solana](/2026/10/07/render-vs-solana/) y con [Filecoin](/2026/10/21/filecoin-vs-render/), y paso a paso [cómo comprar RENDER en Kraken](/2026/10/09/como-comprar-render-en-kraken/). En EE. UU., además, Coinbase lo admite desde julio de 2026.
