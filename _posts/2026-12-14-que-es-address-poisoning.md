@@ -65,7 +65,7 @@ Es la regla de oro. Copia siempre la dirección **desde la fuente**: la pantalla
 
 ### 2. Usa una libreta de direcciones o lista de retiro
 
-En **Kraken**, para retirar a una dirección nueva primero tienes que **añadirla con una etiqueta y confirmarla** por email. Una vez guardada, eliges la dirección de esa lista por su nombre («Mi Trezor», «Keystone ahorro») en lugar de pegarla cada vez. Si además activas el **Global Settings Lock**, nadie puede añadir nuevas direcciones de retiro a tu cuenta mientras esté activo. Muchas wallets también tienen libreta de contactos: guarda ahí tus direcciones de confianza una sola vez, comprobándolas bien.
+En **Kraken**, para retirar a una dirección nueva primero tienes que **añadirla con una etiqueta y confirmarla** por email. Una vez guardada, eliges la dirección de esa lista por su nombre («Mi Trezor», «Keystone ahorro») en lugar de pegarla cada vez. Si además activas el **Global Settings Lock**, nadie puede añadir nuevas direcciones de retiro a tu cuenta mientras esté activo; te explicamos cómo configurarlo en nuestra guía para [proteger tu cuenta de Kraken](/2026/12/18/como-proteger-tu-cuenta-de-kraken/). Muchas wallets también tienen libreta de contactos: guarda ahí tus direcciones de confianza una sola vez, comprobándolas bien.
 
 ### 3. Comprueba la dirección completa, no solo el principio y el final
 
@@ -98,7 +98,7 @@ Las transacciones en blockchain **no se pueden revertir**, pero si actúas rápi
 
 El address poisoning no necesita robarte nada: solo que copies la dirección equivocada. Por eso la defensa es sobre todo un hábito: **copia siempre la dirección desde la fuente, nunca desde el historial, y compruébala entera**, también en la pantalla de tu wallet de hardware. Usa listas de retiro y libretas de direcciones, y desconfía de cualquier transacción que no reconozcas.
 
-¿Trezor o Keystone para verificar cada envío en su pantalla? El miércoles los ponemos cara a cara.
+¿Trezor o Keystone para verificar cada envío en su pantalla? Los ponemos cara a cara en nuestra comparativa [Trezor vs Keystone](/2026/12/16/trezor-vs-keystone/).
 
 ---
 

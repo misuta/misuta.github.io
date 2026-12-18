@@ -144,7 +144,7 @@ Si quieres comparar más opciones, tienes nuestra guía de [mejores wallets](/20
 
 Puedes ver los modelos actuales en las webs de [Trezor](https://affil.trezor.io/aff_c?offer_id=399&aff_id=10383) y [Keystone](https://keyst.one/?rfsn=6408359.378bf2&utm_source=refersion&utm_medium=affiliate&utm_campaign=6408359.378bf2).
 
-El viernes cerramos la semana de seguridad con una guía para proteger tu cuenta de Kraken paso a paso.
+Y si todavía guardas parte de tus criptos en un exchange, te explicamos paso a paso cómo [proteger tu cuenta de Kraken](/2026/12/18/como-proteger-tu-cuenta-de-kraken/).
 
 ---
 
