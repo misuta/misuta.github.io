@@ -1,4 +1,8 @@
 # _data/eventos.yml — Calendario cripto y macro (Mizuta's Blog)
+# v7 · 20 dic 2026 · Revisión semanal del 20 dic aplicada:
+#   - Glamsterdam mainnet: hora 14:40:23 UTC (época 505.600, consensus-specs v1.7.0); sigue provisional
+#   - Glamsterdam Hoodi: contexto en pasado (se activó y finalizó el 15 dic)
+#   - Deribit 25 dic: contexto con el interés abierto (~10.060 M$)
 # v6 · 15 dic 2026 · Revisión semanal del 13 dic aplicada:
 #   - Financiación EE.UU. (11 dic): contexto actualizado (prórroga hasta el 19 mar 2027, sin cierre)
 #   - ONDO: título y contexto (~1.940 M según Tokenomist; fuentes difieren en fecha y cantidad)
@@ -124,7 +128,7 @@
   importancia: media
   activos: [ETH]
   estado: confirmado
-  contexto: "Último ensayo general de Glamsterdam antes de la red principal; si sale bien, los desarrolladores podrán fijar la fecha de mainnet (no antes de mediados de enero)."
+  contexto: "Último ensayo general antes de mainnet. Se activó y finalizó bloques con normalidad, aunque con más slots perdidos de lo habitual."
   fuente: https://blog.ethereum.org/2026/12/01/glamsterdam-hoodi-reschedule
 
 - id: 2026-12-17-bce
@@ -155,7 +159,7 @@
   importancia: alta
   activos: [BTC, ETH]
   estado: confirmado
-  contexto: "Vencimiento de fin de año, con mucho interés abierto y poca liquidez por Navidad; suele traer volatilidad."
+  contexto: "Vencimiento de fin de año, con unos 10.060 M$ de interés abierto en BTC y poca liquidez por Navidad; suele traer volatilidad."
   fuente: https://support.deribit.com/hc/en-us/articles/25944688876957-Contract-Introduction-Policy
 
 - id: 2026-12-30-actas-fomc
@@ -272,13 +276,12 @@
 
 - id: 2027-01-26-glamsterdam-mainnet
   titulo: "Glamsterdam se activa en la red principal de Ethereum"
-  fecha: 2027-01-26
-  todo_el_dia: true
+  fecha: 2027-01-26T14:40:23Z
   categoria: cripto
   importancia: alta
   activos: [ETH]
   estado: provisional
-  contexto: "Gran actualización de Ethereum. Los desarrolladores mantienen el 26 de enero como objetivo si Hoodi sale bien; la Fundación Ethereum aún no ha publicado la época ni la hora."
+  contexto: "Gran actualización de Ethereum, prevista en la época 505.600. Hoodi salió bien; falta el anuncio oficial de la Fundación Ethereum y las versiones de los clientes para mainnet."
   fuente: https://blog.ethereum.org/2026/12/01/glamsterdam-hoodi-reschedule
 
 - id: 2027-01-27-fomc
@@ -453,6 +456,6 @@
 
 # ═══════════════════════════════ SIN FECHA (seguimiento) ═══════════════════════════════
 # No se publican hasta tener fecha. Se revisan en el mantenimiento semanal.
-# - Ethereum Glamsterdam: mainnet en el calendario como provisional (26 ene 2027, objetivo de los desarrolladores); falta época y hora oficial. Fuente: https://blog.ethereum.org/2026/12/01/glamsterdam-hoodi-reschedule
+# - Ethereum Glamsterdam: mainnet en el calendario como provisional (26 ene 2027, época 505.600, 14:40:23 UTC); falta el anuncio de la Fundación Ethereum y versiones de clientes para mainnet. Fuente: https://blog.ethereum.org/2026/12/01/glamsterdam-hoodi-reschedule
 # - Ethereum Hegotá: previsto para 2027.
 # - Plazos nacionales de DAC8 para exchanges (p. ej., Estonia y Chipre: junio de 2027); añadir el de España cuando Hacienda lo publique.
