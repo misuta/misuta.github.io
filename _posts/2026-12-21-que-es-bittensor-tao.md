@@ -37,7 +37,7 @@ Como Bitcoin, TAO tuvo un **lanzamiento justo**: no hubo preminado ni tokens res
 
 Bittensor no es una sola IA, sino un conjunto de **subredes**: cada una es un mercado independiente dedicado a una tarea concreta, como generar texto, entrenar modelos, servir modelos de IA abiertos (inferencia), hacer predicciones o alquilar GPU. Cada subred define sus propias reglas para medir la calidad del trabajo.
 
-A finales de 2026 hay **128 subredes**, que es el límite actual (hay planes para ampliarlo a 256). Para crear una nueva hay que pagar en TAO, y cuando no quedan huecos libres, la red da de baja a la que tiene peor valoración en el mercado (las subredes recién creadas tienen unos meses de inmunidad).
+Desde el 23 de noviembre de 2026 caben hasta **160 subredes** (antes, 128). Para crear una nueva hay que pagar en TAO, y cuando no quedan huecos libres, la red da de baja a la que tiene peor valoración en el mercado (las subredes recién creadas tienen unos meses de inmunidad).
 
 ### Mineros y validadores
 
@@ -87,6 +87,7 @@ El TAO nativo vive en la cadena Subtensor, con direcciones que empiezan por `5`,
 ## Riesgos a considerar
 
 - **Gobernanza y concentración.** Según la propia documentación de Bittensor, mientras dura la transición un pequeño grupo de miembros de la Opentensor Foundation (el «triunvirato») mantiene permisos especiales junto a un senado de validadores. En **abril de 2026**, Covenant AI, uno de los equipos de subredes más conocidos, anunció que dejaba Bittensor y acusó a Jacob Steeves de concentrar el control de la red; Steeves negó las acusaciones. TAO cayó en torno a un 15 % tras el anuncio.
+- **Seguridad.** En **julio de 2024**, un atacante coló código malicioso en la versión 6.12.2 del paquete oficial de Python y robó claves privadas. Desaparecieron unos **32.000 TAO**, cerca de 8 millones de dólares de entonces, y la Opentensor Foundation detuvo las transacciones de la red mientras investigaba.
 - **Complejidad.** dTAO, los tokens alfa y los pools de liquidez hacen que Bittensor sea difícil de entender, y cada actualización cambia las reglas del juego.
 - **Tokens alfa.** Pueden ser muy volátiles y poco líquidos, y si una subred se da de baja, su token puede perder casi todo su valor.
 - **Calidad real del trabajo.** Las subredes dependen de que sus reglas de evaluación premien el trabajo útil y no a quien sepa aprovecharlas.
